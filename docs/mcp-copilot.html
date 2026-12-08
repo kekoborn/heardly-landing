@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Помощник на звонке — Heardly</title>
+<meta name="description" content="Во время разговора чат подсказывает вопросы и следующие шаги по скрипту: готовому (продажи, custdev, интервью) или вашему.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <button class="d-burger" type="button" aria-label="Разделы / Sections"><i></i></button>
+    <a class="d-brand" href="../"><img src="img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Документация</span><span lang="en">Docs</span></span></a>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell">
+  <nav class="d-side" aria-label="Разделы документации"></nav>
+
+  <main class="d-main">
+    <div class="d-eyebrow"><span lang="ru">MCP / Чаты</span><span lang="en">MCP / Chats</span></div>
+    <h1><span lang="ru">Помощник на звонке</span><span lang="en">Call copilot</span></h1>
+    <p class="d-lede"><span lang="ru">Во время разговора чат подсказывает вопросы и следующие шаги по скрипту: готовому (продажи, custdev, интервью) или вашему.</span><span lang="en">During a conversation the chat suggests questions and next steps from a script: a ready-made one (sales, custdev, interview) or your own.</span></p>
+
+
+    <h2 id="toggle"><span lang="ru">Включите в Heardly</span><span lang="en">Turn it on in Heardly</span></h2>
+    <div lang="ru">
+      <p>Откройте Настройки → Система и включите «Живой звонок в чатах». Приложение само привяжет ваш Mac по лицензии, отдельный вход в Heardly не нужен. Выключатель — это пауза: привязка остаётся, чаты просто перестают видеть звонок.</p>
+      <p>Строка с переключателем есть в Heardly 1.9.16 и новее.</p>
+    </div>
+    <div lang="en">
+      <p>Open Settings → System and turn on “Live call in chats”. The app links your Mac itself through your licence; no separate sign-in in Heardly is needed. The switch is a pause: the link stays, the chats just stop seeing the call.</p>
+      <p>The switch is in Heardly 1.9.16 and newer.</p>
+    </div>
+    <figure lang="ru">
+      <img src="img/mcp-settings.png" alt="Настройки Heardly, раздел «Система»: переключатель «Живой звонок в чатах» и строка «Отвязать чаты»">
+      <figcaption><span lang="ru">Настройки → Система: переключатель и кнопка «Отвязать».</span><span lang="en">Settings → System: the switch and the Unlink button.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-settings-en.png" alt="Heardly settings, the System section: the Live call in chats switch and the Unlink chats row">
+      <figcaption><span lang="ru">Настройки → Система: переключатель и кнопка «Отвязать».</span><span lang="en">Settings → System: the switch and the Unlink button.</span></figcaption>
+    </figure>
+    <div class="note tip">
+      <b><span lang="ru">Сначала подключите чат</span><span lang="en">Connect a chat first</span></b>
+      <p><span lang="ru">Один раз добавьте Heardly в <a href="mcp-claude.html">Claude</a> или <a href="mcp-chatgpt.html">ChatGPT</a>: после этого всё ниже работает в любом чате этого приложения.</span><span lang="en">Add Heardly once in <a href="mcp-claude.html">Claude</a> or <a href="mcp-chatgpt.html">ChatGPT</a>: after that everything below works in any chat of that app.</span></p>
+    </div>
+
+    <h2 id="start"><span lang="ru">Запустите помощника</span><span lang="en">Start an assistant</span></h2>
+    <ol class="steps">
+      <li>
+        <b><span lang="ru">Начните звонок</span><span lang="en">Start a call</span></b>
+        <div lang="ru"><p>Запустите запись в Heardly, как обычно: <a href="live.html">запись звонка</a>.</p></div>
+        <div lang="en"><p>Start a recording in Heardly as usual: <a href="live.html">recording a call</a>.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Позовите Heardly в чате</span><span lang="en">Call Heardly in the chat</span></b>
+        <div lang="ru"><p>Напишите <code>@Heardly</code> в ChatGPT или Claude — откроется карточка с расшифровкой.</p></div>
+        <div lang="en"><p>Type <code>@Heardly</code> in ChatGPT or Claude and the transcript card opens.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Выберите помощника</span><span lang="en">Pick an assistant</span></b>
+        <div lang="ru"><p>Помощник слушает звонок и подсказывает вопросы по скрипту. Как его запустить в вашем клиенте — в таблице ниже.</p></div>
+        <div lang="en"><p>The assistant listens to the call and suggests questions from the script. How to start it in your client is in the table below.</p></div>
+      </li>
+    </ol>
+    <figure lang="ru">
+      <img src="img/mcp-copilot.png" alt="Чат: просьба запустить помощника на звонке для продаж и карточка Heardly Live с подсказкой">
+      <figcaption><span lang="ru">Помощник запущен: карточка показывает расшифровку и подсказку.</span><span lang="en">The assistant is running: the card shows the transcript and a hint.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-copilot-en.png" alt="A chat: a request to start the sales call assistant and a Heardly Live card with a hint">
+      <figcaption><span lang="ru">Помощник запущен: карточка показывает расшифровку и подсказку.</span><span lang="en">The assistant is running: the card shows the transcript and a hint.</span></figcaption>
+    </figure>
+    <table class="ref">
+      <tr>
+        <th><span lang="ru">Клиент</span><span lang="en">Client</span></th>
+        <th><span lang="ru">Как запустить</span><span lang="en">How to start</span></th>
+      </tr>
+      <tr><td>Claude Code</td><td><span lang="ru">Команда <code>/mcp__heardly__sales</code> (также <code>custdev</code>, <code>interview</code>).</span><span lang="en">The command <code>/mcp__heardly__sales</code> (also <code>custdev</code>, <code>interview</code>).</span></td></tr>
+      <tr><td>claude.ai, Claude Desktop</td><td><span lang="ru">Меню «+» → Heardly → выбрать помощника.</span><span lang="en">The “+” menu → Heardly → pick an assistant.</span></td></tr>
+      <tr><td>ChatGPT</td><td><span lang="ru">Напишите: «запусти помощника на звонке, продажи».</span><span lang="en">Write: “start the call assistant, sales”.</span></td></tr>
+    </table>
+    <div class="note warn">
+      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <p><span lang="ru">Из таблицы на живом сервере проверен только Claude Code. Остальные способы собраны по описанию клиентов и могут выглядеть иначе в вашей версии; Claude Desktop и Codex у нас не проверялись.</span><span lang="en">From this table only Claude Code was verified on the live server. The other ways follow the clients’ descriptions and may look different in your version; Claude Desktop and Codex have not been tested by us.</span></p>
+    </div>
+
+    <h2 id="loop"><span lang="ru">Как помощник слушает</span><span lang="en">How the assistant listens</span></h2>
+    <div lang="ru">
+      <p>Помощник работает циклом: вызывает инструмент <code>listen_to_call</code>, тот ждёт до 25 секунд новых реплик и возвращает только новые, а чат отвечает подсказкой и слушает дальше. Предел длины одного хода у каждого клиента свой, поэтому долгий ход может оборваться. Если так вышло, запустите помощника снова.</p>
+    </div>
+    <div lang="en">
+      <p>The assistant works in a loop: it calls the <code>listen_to_call</code> tool, which waits up to 25 seconds for new lines and returns only the new ones, and the chat answers with a hint and keeps listening. Each client has its own limit on how long one turn may run, so a long turn can be cut off. If that happens, just start the assistant again.</p>
+    </div>
+
+    <h2 id="script"><span lang="ru">Свой скрипт</span><span lang="en">Your own script</span></h2>
+    <div lang="ru">
+      <p>Напишите в чате «сохрани мой скрипт продаж» и вставьте текст. Скрипт сохранится на сервере за вашим аккаунтом (до 20 скриптов, до 12 000 знаков каждый), появится в списке помощников и сразу пригодится на следующем звонке. Менеджеры получают его, когда входят под тем же аккаунтом; общих рабочих пространств для команды пока нет. Удалить скрипт: «удали мой скрипт продаж» (инструмент <code>delete_call_script</code>).</p>
+    </div>
+    <div lang="en">
+      <p>Write “save my sales script” in the chat and paste the text. The script is stored on the server under your account (up to 20 scripts, 12,000 characters each), appears in the assistant list and is ready for the next call. Managers get it when they sign in under the same account; there are no shared team workspaces yet. To delete a script: “delete my sales script” (the <code>delete_call_script</code> tool).</p>
+    </div>
+
+    <h2 id="privacy"><span lang="ru">Приватность</span><span lang="en">Privacy</span></h2>
+    <div lang="ru">
+      <ul>
+        <li>На сервер уходит только <b>текст</b> звонка; звук остаётся на Mac, распознавание локальное.</li>
+        <li>Текст хранится в отдельном хранилище на вашего владельца: последние три звонка, до 400 000 знаков. Больше ничего не хранится; чужие записи оттуда прочитать нельзя.</li>
+        <li>Текст, который чат прочитал, обрабатывается самим ChatGPT или Claude по правилам их провайдера.</li>
+        <li>«Отвязать чаты» в настройках Heardly сразу отзывает доступ всех подключённых чатов и стирает копию последних звонков с сервера. Чтобы подключить снова, добавьте Heardly в чате заново.</li>
+      </ul>
+      <p>Предупредите собеседников о записи так же, как и при обычной <a href="live.html">записи звонка</a>.</p>
+    </div>
+    <div lang="en">
+      <ul>
+        <li>Only the call’s <b>text</b> goes to the server; audio stays on your Mac and recognition is local.</li>
+        <li>The text lives in a separate store for you as the owner: the last three calls, up to 400,000 characters. Nothing else is stored, and other people’s records cannot be read from it.</li>
+        <li>Text that a chat reads is processed by ChatGPT or Claude under their provider’s rules.</li>
+        <li>“Unlink chats” in Heardly settings immediately revokes the access of every connected chat and erases the copy of the last calls from the server. To connect again, add Heardly in the chat once more.</li>
+      </ul>
+      <p>Tell the other side about the recording, just as with an ordinary <a href="live.html">call recording</a>.</p>
+    </div>
+
+    <h2 id="fix"><span lang="ru">Если не получается</span><span lang="en">If it does not work</span></h2>
+    <ul lang="ru">
+      <li><b>Чат пишет «not authenticated» или просит войти.</b> Пройдите вход заново: <a href="mcp-claude.html#login">код и окно на Mac</a>. Нужен он после «Отвязать чаты» и когда кончилась подписка.</li>
+      <li><b>Звонка не видно.</b> Heardly запущен, запись идёт, переключатель «Живой звонок в чатах» включён? Если Mac спит или приложение закрыто, карточка не обновляется; через полторы минуты тишины запись считается оконченной.</li>
+      <li><b>Помощник замолчал посреди звонка.</b> Ход оборвался по лимиту клиента — запустите помощника снова.</li>
+    </ul>
+    <ul lang="en">
+      <li><b>The chat says “not authenticated” or asks to sign in.</b> Sign in again: <a href="mcp-claude.html#login">the code and the window on your Mac</a>. You need it after “Unlink chats” and when your subscription ends.</li>
+      <li><b>The call is not visible.</b> Is Heardly running, a recording going and “Live call in chats” on? If the Mac is asleep or the app is closed, the card does not update; after a minute and a half of silence the recording counts as ended.</li>
+      <li><b>The assistant went quiet in the middle of a call.</b> The turn was cut off by the client’s limit — start the assistant again.</li>
+    </ul>
+
+
+    <nav class="d-updown" aria-label="Соседние страницы"></nav>
+  </main>
+
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
+    <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="docs.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

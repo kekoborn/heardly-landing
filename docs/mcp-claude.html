@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подключить Claude — Heardly</title>
+<meta name="description" content="Добавьте адрес Heardly в claude.ai, Claude Desktop или Claude Code, сверьте короткий код в окне на Mac — и можно писать @Heardly.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <button class="d-burger" type="button" aria-label="Разделы / Sections"><i></i></button>
+    <a class="d-brand" href="../"><img src="img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Документация</span><span lang="en">Docs</span></span></a>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell">
+  <nav class="d-side" aria-label="Разделы документации"></nav>
+
+  <main class="d-main">
+    <div class="d-eyebrow"><span lang="ru">MCP / Чаты</span><span lang="en">MCP / Chats</span></div>
+    <h1><span lang="ru">Подключить Claude</span><span lang="en">Connect Claude</span></h1>
+    <p class="d-lede"><span lang="ru">Добавьте адрес Heardly в claude.ai, Claude Desktop или Claude Code, сверьте короткий код в окне на Mac — и можно писать @Heardly.</span><span lang="en">Add the Heardly address to claude.ai, Claude Desktop or Claude Code, compare the short code in the window on your Mac, and you can type @Heardly.</span></p>
+
+
+    <figure class="vid" lang="ru"><video autoplay muted loop playsinline preload="metadata" poster="video/mcp-claude.webp" aria-label="Подключение Claude: добавить коннектор, вставить адрес, сверить код, разрешить в Heardly, написать @Heardly." width="1230" height="705"><source src="video/mcp-claude.mp4" type="video/mp4"></video><figcaption>Подключение Claude: добавить коннектор, вставить адрес, сверить код, разрешить в Heardly, написать @Heardly.</figcaption></figure>
+    <figure class="vid" lang="en"><video autoplay muted loop playsinline preload="metadata" poster="video/mcp-claude-en.webp" aria-label="Connecting Claude: add a connector, paste the address, compare the code, allow in Heardly, type @Heardly." width="1230" height="705"><source src="video/mcp-claude-en.mp4" type="video/mp4"></video><figcaption>Connecting Claude: add a connector, paste the address, compare the code, allow in Heardly, type @Heardly.</figcaption></figure>
+
+    <div class="note pro">
+      <b><span lang="ru">Перед началом</span><span lang="en">Before you start</span></b>
+      <p><span lang="ru">Нужны Heardly 1.9.16 или новее с активной подпиской <a href="pricing.html">Pro</a> и включённый переключатель «Живой звонок в чатах» (<a href="mcp-copilot.html#toggle">где он</a>). Адрес сервера: <code>https://live.heardly.pro/mcp</code>.</span><span lang="en">You need Heardly 1.9.16 or newer with an active <a href="pricing.html">Pro</a> subscription and the “Live call in chats” switch on (<a href="mcp-copilot.html#toggle">where it is</a>). The server address: <code>https://live.heardly.pro/mcp</code>.</span></p>
+    </div>
+
+    <h2 id="web"><span lang="ru">claude.ai и Claude Desktop</span><span lang="en">claude.ai and Claude Desktop</span></h2>
+    <ol class="steps">
+      <li>
+        <b><span lang="ru">Откройте настройки коннекторов</span><span lang="en">Open the connector settings</span></b>
+        <div lang="ru"><p>Настройки → Коннекторы → «Добавить свой коннектор».</p></div>
+        <div lang="en"><p>Settings → Connectors → “Add custom connector”.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
+        <div lang="ru"><p>В поле «Название» напишите Heardly, в поле адреса вставьте <code>https://live.heardly.pro/mcp</code> и подтвердите.</p></div>
+        <div lang="en"><p>Type Heardly in the Name field, paste <code>https://live.heardly.pro/mcp</code> into the address field and confirm.</p></div>
+      </li>
+    </ol>
+    <figure lang="ru">
+      <img src="img/mcp-claude-connector.png" alt="Окно «Добавить свой коннектор» в настройках Claude: название Heardly и вставленный адрес сервера">
+      <figcaption><span lang="ru">Окно добавления своего коннектора: название и адрес.</span><span lang="en">The custom connector dialog: a name and the address.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-claude-connector-en.png" alt="The Add custom connector dialog in Claude settings: the name Heardly and the pasted server address">
+      <figcaption><span lang="ru">Окно добавления своего коннектора: название и адрес.</span><span lang="en">The custom connector dialog: a name and the address.</span></figcaption>
+    </figure>
+    <div lang="ru">
+      <p>То же из терминала: <code>claude mcp add --web heardly https://live.heardly.pro/mcp</code> (нужен платный план Claude).</p>
+    </div>
+    <div lang="en">
+      <p>The same from a terminal: <code>claude mcp add --web heardly https://live.heardly.pro/mcp</code> (needs a paid Claude plan).</p>
+    </div>
+
+    <h2 id="code"><span lang="ru">Claude Code</span><span lang="en">Claude Code</span></h2>
+    <ol class="steps">
+      <li>
+        <b><span lang="ru">Добавьте сервер</span><span lang="en">Add the server</span></b>
+        <pre><code>claude mcp add --scope user --transport http heardly https://live.heardly.pro/mcp</code></pre>
+        <div lang="ru"><p>Без <code>--scope user</code> сервер появится только в папке текущего проекта.</p></div>
+        <div lang="en"><p>Without <code>--scope user</code> the server shows up only in the current project folder.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Войдите</span><span lang="en">Sign in</span></b>
+        <div lang="ru"><p>В Claude Code выполните <code>/mcp</code>, выберите heardly и нажмите Authenticate.</p></div>
+        <div lang="en"><p>In Claude Code run <code>/mcp</code>, pick heardly and choose Authenticate.</p></div>
+      </li>
+    </ol>
+    <figure lang="ru">
+      <img src="img/mcp-claude-code.png" alt="Терминал: команда claude mcp add, затем /mcp и пункт Authenticate для heardly">
+      <figcaption><span lang="ru">Команда добавления и вход через /mcp.</span><span lang="en">The add command and signing in through /mcp.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-claude-code-en.png" alt="A terminal: the claude mcp add command, then /mcp with the Authenticate option for heardly">
+      <figcaption><span lang="ru">Команда добавления и вход через /mcp.</span><span lang="en">The add command and signing in through /mcp.</span></figcaption>
+    </figure>
+    <div class="note tip">
+      <b><span lang="ru">Другие клиенты</span><span lang="en">Other clients</span></b>
+      <p><span lang="ru">Команды для Codex, Hermes и VS Code собраны на странице <a href="mcp.html#url">Heardly в ChatGPT и Claude</a>.</span><span lang="en">Commands for Codex, Hermes and VS Code are on the <a href="mcp.html#url">Heardly in ChatGPT and Claude</a> page.</span></p>
+    </div>
+
+    <h2 id="login"><span lang="ru">Вход: код и окно на Mac</span><span lang="en">Sign-in: the code and the window on your Mac</span></h2>
+    <div lang="ru">
+      <p>Почты и пароля нет. После добавления адреса (или после Authenticate) откроется браузер.</p>
+    </div>
+    <div lang="en">
+      <p>There is no email or password. After you add the address (or choose Authenticate) a browser opens.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <b><span lang="ru">Найдите код на странице</span><span lang="en">Find the code on the page</span></b>
+        <div lang="ru"><p>Страница «Подтвердите в Heardly» показывает короткий код, например <code>7K4-M9X</code>. Страница сейчас только на русском.</p></div>
+        <div lang="en"><p>The “Подтвердите в Heardly” (Confirm in Heardly) page shows a short code, for example <code>7K4-M9X</code>. The page is currently in Russian only.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Сверьте код в Heardly</span><span lang="en">Compare the code in Heardly</span></b>
+        <div lang="ru"><p>На Mac появится окно «Claude просит доступ к живым звонкам» с тем же кодом. Если код совпал, нажмите «Разрешить». Если нет или вы ничего не подключали, нажмите «Отклонить» и закройте страницу.</p></div>
+        <div lang="en"><p>A window on your Mac says “Claude asks for access to live calls” and shows a code. If it matches, press Allow. If it does not, or you did not connect anything, press Deny and close the page.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Вернитесь в чат</span><span lang="en">Return to the chat</span></b>
+        <div lang="ru"><p>Страница в браузере перейдёт дальше сама. Напишите <code>@Heardly</code> во время звонка.</p></div>
+        <div lang="en"><p>The browser page moves on by itself. Type <code>@Heardly</code> during a call.</p></div>
+      </li>
+    </ol>
+    <figure lang="ru">
+      <img src="img/mcp-browser-code.png" alt="Страница «Подтвердите в Heardly» в браузере с крупным кодом 7K4-M9X">
+      <figcaption><span lang="ru">Страница в браузере: код для сверки.</span><span lang="en">The browser page: the code to compare.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-browser-code-en.png" alt="The Confirm in Heardly page in a browser with a large code 7K4-M9X (the page is in Russian)">
+      <figcaption><span lang="ru">Страница в браузере: код для сверки.</span><span lang="en">The browser page: the code to compare.</span></figcaption>
+    </figure>
+    <figure lang="ru">
+      <img src="img/mcp-allow.png" alt="Окно Heardly на Mac: Claude просит доступ к живым звонкам, код 7K4-M9X, кнопки «Отклонить» и «Разрешить»">
+      <figcaption><span lang="ru">Окно Heardly на Mac. Разрешайте, только если код совпадает.</span><span lang="en">The Heardly window on the Mac. Allow only if the code matches.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-allow-en.png" alt="The Heardly window on a Mac: Claude asks for access to live calls, code 7K4-M9X, Deny and Allow buttons">
+      <figcaption><span lang="ru">Окно Heardly на Mac. Разрешайте, только если код совпадает.</span><span lang="en">The Heardly window on the Mac. Allow only if the code matches.</span></figcaption>
+    </figure>
+    <figure lang="ru">
+      <img src="img/mcp-live-card.png" alt="Чат: сообщение @Heardly и карточка Heardly Live со статусом записи, репликами и блоком подсказок">
+      <figcaption><span lang="ru">Результат: карточка живого звонка прямо в чате.</span><span lang="en">The result: the live call card right in the chat.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-live-card-en.png" alt="A chat with the message @Heardly and a Heardly Live card showing the recording status, call lines and a hints block">
+      <figcaption><span lang="ru">Результат: карточка живого звонка прямо в чате.</span><span lang="en">The result: the live call card right in the chat.</span></figcaption>
+    </figure>
+    <p lang="ru" class="d-small">Снимки нарисованы для документации: интерфейс упрощён, реплики вымышлены.</p>
+    <p lang="en" class="d-small">The images are drawn for the docs: the interface is simplified and the lines are made up.</p>
+
+    <div class="note warn">
+      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <p><span lang="ru">Проверено на живом сервере только подключение Claude Code (вход, чтение звонка, завершение записи, отвязка). Остальные команды и шаги собраны по справке самих клиентов и у нас не запускались: названия пунктов меню в вашей версии приложения могут отличаться.</span><span lang="en">On the live server we have verified only the Claude Code connection (sign-in, reading a call, the end of a recording, unlinking). The other commands and steps follow the clients' own help and have not been run by us: menu names in your version of the app may differ.</span></p>
+    </div>
+
+    <h2 id="fix"><span lang="ru">Если не получается</span><span lang="en">If it does not work</span></h2>
+    <ul lang="ru">
+      <li><b>«Not authenticated» или просит войти.</b> Выполните <code>/mcp</code> → heardly → Authenticate ещё раз. Если вы нажимали «Отвязать чаты» или кончилась подписка, вход нужен заново.</li>
+      <li><b>Окно на Mac не появилось.</b> Heardly должен быть запущен, а переключатель «Живой звонок в чатах» включён. Нажмите «Открыть Heardly» на странице в браузере.</li>
+      <li><b>Карточка пишет, что записи нет или обновлений нет.</b> Heardly не запущен, Mac спит или запись не идёт. Начните запись в Heardly; остановленный звонок остаётся доступным для вопросов.</li>
+    </ul>
+    <ul lang="en">
+      <li><b>“Not authenticated”, or it asks to sign in.</b> Run <code>/mcp</code> → heardly → Authenticate again. If you pressed “Unlink chats” or your subscription ended, you need to sign in anew.</li>
+      <li><b>No window on the Mac.</b> Heardly must be running with the “Live call in chats” switch on. Press “Открыть Heardly” (Open Heardly) on the browser page.</li>
+      <li><b>The card says there is no recording or no updates.</b> Heardly is not running, the Mac is asleep or nothing is recording. Start a recording in Heardly; a stopped call stays available for questions.</li>
+    </ul>
+
+
+    <nav class="d-updown" aria-label="Соседние страницы"></nav>
+  </main>
+
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
+    <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="docs.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

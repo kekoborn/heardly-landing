@@ -21,6 +21,12 @@
       { f: "live.html",        ru: "Запись звонка без бота",  en: "Recording a call, no bot" },
       { f: "live-window.html", ru: "Окно живой расшифровки",  en: "The live window" }
     ]},
+    { ru: "MCP / Чаты", en: "MCP / Chats", items: [
+      { f: "mcp.html",         ru: "Heardly в ChatGPT и Claude", en: "Heardly in ChatGPT and Claude" },
+      { f: "mcp-claude.html",  ru: "Подключить Claude",          en: "Connect Claude" },
+      { f: "mcp-chatgpt.html", ru: "Подключить ChatGPT",         en: "Connect ChatGPT" },
+      { f: "mcp-copilot.html", ru: "Помощник на звонке",         en: "Call copilot" }
+    ]},
     { ru: "Файлы", en: "Files", items: [
       { f: "files.html", ru: "Расшифровка аудио и видео", en: "Transcribing audio and video" }
     ]},

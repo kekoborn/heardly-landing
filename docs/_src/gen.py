@@ -2,7 +2,7 @@
 """Собирает статические страницы docs/ из кусков контента.
 
 В репозиторий попадают только готовые .html — шага сборки у сайта нет,
-этот скрипт нужен лишь чтобы 26 страниц имели одинаковую обвязку.
+этот скрипт нужен лишь чтобы 30 страниц имели одинаковую обвязку.
 """
 import importlib
 import os
@@ -97,6 +97,14 @@ ALT_EN = {
     "onboarding-permissions": "The permissions step of onboarding: microphone, app audio and text insertion, each with its own Allow button",
     "export-panel": "The History window with the Export panel open: eight formats, switches for timecodes and source labels, and the Save as TXT button",
     "language-sheet": "The Recognition language sheet: an auto-detect switch, a search field and seventeen languages as cards",
+    "mcp-claude-connector": "The Add custom connector dialog in Claude settings: the name Heardly and the pasted server address",
+    "mcp-chatgpt-apps": "The new connector dialog in ChatGPT settings: the name Heardly, the server address and OAuth authentication",
+    "mcp-claude-code": "A terminal: the claude mcp add command, then /mcp with the Authenticate option for heardly",
+    "mcp-browser-code": "The Confirm in Heardly page in a browser with a large code 7K4-M9X (the page is in Russian)",
+    "mcp-allow": "The Heardly window on a Mac: Claude asks for access to live calls, code 7K4-M9X, Deny and Allow buttons",
+    "mcp-live-card": "A chat with the message @Heardly and a Heardly Live card showing the recording status, call lines and a hints block",
+    "mcp-settings": "Heardly settings, the System section: the Live call in chats switch and the Unlink chats row",
+    "mcp-copilot": "A chat: a request to start the sales call assistant and a Heardly Live card with a hint",
 }
 
 FIGURE = re.compile(r"<figure>(.*?)</figure>", re.S)

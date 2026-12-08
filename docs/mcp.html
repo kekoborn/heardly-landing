@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heardly в ChatGPT и Claude — Heardly</title>
+<meta name="description" content="Подключите Heardly к ChatGPT или Claude один раз — и во время звонка чат видит живую расшифровку, отвечает на вопросы по разговору и подсказывает, что спросить дальше.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <button class="d-burger" type="button" aria-label="Разделы / Sections"><i></i></button>
+    <a class="d-brand" href="../"><img src="img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Документация</span><span lang="en">Docs</span></span></a>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell">
+  <nav class="d-side" aria-label="Разделы документации"></nav>
+
+  <main class="d-main">
+    <div class="d-eyebrow"><span lang="ru">MCP / Чаты</span><span lang="en">MCP / Chats</span></div>
+    <h1><span lang="ru">Heardly в ChatGPT и Claude</span><span lang="en">Heardly in ChatGPT and Claude</span></h1>
+    <p class="d-lede"><span lang="ru">Подключите Heardly к ChatGPT или Claude один раз — и во время звонка чат видит живую расшифровку, отвечает на вопросы по разговору и подсказывает, что спросить дальше.</span><span lang="en">Connect Heardly to ChatGPT or Claude once, and during a call the chat sees the live transcript, answers questions about the conversation and suggests what to ask next.</span></p>
+
+
+    <div class="note pro">
+      <b><span lang="ru">Функция Pro</span><span lang="en">A Pro feature</span></b>
+      <p><span lang="ru">Работает при активной подписке <a href="pricing.html">Pro</a>. Переключатель «Живой звонок в чатах» есть в Настройки → Система в версии 1.9.16 и новее.</span><span lang="en">Works with an active <a href="pricing.html">Pro</a> subscription. The “Live call in chats” switch is in Settings → System in version 1.9.16 and newer.</span></p>
+    </div>
+
+    <h2 id="what"><span lang="ru">Что вы получаете</span><span lang="en">What you get</span></h2>
+    <div lang="ru">
+      <ul>
+        <li><b>Карточка живого звонка.</b> Напишите в чате <code>@Heardly</code> — появится карточка с расшифровкой: кто что сказал, статус записи, блок подсказок.</li>
+        <li><b>Вопросы по звонку.</b> Спрашивайте обычным сообщением: «о чём договорились?», «какие возражения были?», «составь письмо по итогам». Чат отвечает по тексту текущего или недавнего звонка.</li>
+        <li><b>Помощник на звонке.</b> Готовые помощники (продажи, custdev, интервью) слушают разговор и подсказывают вопросы и следующие шаги по скрипту. Можно сохранить свой скрипт: «сохрани мой скрипт продаж».</li>
+      </ul>
+    </div>
+    <div lang="en">
+      <ul>
+        <li><b>A live call card.</b> Type <code>@Heardly</code> in the chat and a card appears with the transcript: who said what, the recording status, a hints block.</li>
+        <li><b>Questions about the call.</b> Ask in an ordinary message: “what did we agree?”, “which objections came up?”, “draft a follow-up email”. The chat answers from the text of the current or a recent call.</li>
+        <li><b>A call copilot.</b> Ready-made assistants (sales, custdev, interview) listen to the conversation and suggest questions and next steps from a script. You can save your own script: “save my sales script”.</li>
+      </ul>
+    </div>
+
+    <h2 id="how"><span lang="ru">Как это устроено</span><span lang="en">How it works</span></h2>
+    <div lang="ru">
+      <p>Распознавание, как и раньше, идёт на вашем Mac. Пока включена функция и идёт запись, Heardly раз в одну-две секунды отправляет на наш сервер-посредник <b>текст</b> звонка, не звук. Чат подключается к этому серверу по протоколу MCP и читает текст. Звонок остаётся доступным для вопросов и после остановки записи — последние три звонка.</p>
+      <p>Вход без почты и пароля: клиент показывает короткий код, а Heardly на Mac спрашивает, разрешить ли доступ. Подробности и приватность — на странице <a href="mcp-copilot.html#privacy">«Помощник на звонке»</a> и в разделе <a href="privacy.html">Что уходит в интернет</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Recognition still happens on your Mac. While the feature is on and a call is recording, Heardly sends the call’s <b>text</b>, not audio, to our relay server once every second or two. The chat connects to that server over MCP and reads the text. A call stays available for questions after the recording stops — the last three calls.</p>
+      <p>Signing in needs no email or password: the client shows a short code and Heardly on the Mac asks whether to allow access. Details and privacy are on the <a href="mcp-copilot.html#privacy">Call copilot</a> page and in <a href="privacy.html">What leaves your Mac</a>.</p>
+    </div>
+
+    <h2 id="url"><span lang="ru">Адрес и команды</span><span lang="en">The address and commands</span></h2>
+    <div lang="ru">
+      <p>Адрес сервера для любого клиента: <code>https://live.heardly.pro/mcp</code>. Подключение делается один раз на приложение, не на чат: дальше коннектор работает во всех чатах этого приложения. Заново входить нужно только после «Отвязать чаты» в настройках Heardly или когда закончится подписка.</p>
+    </div>
+    <div lang="en">
+      <p>The server address for any client: <code>https://live.heardly.pro/mcp</code>. You connect once per app, not per chat: after that the connector works in every chat of that app. You only sign in again after “Unlink chats” in Heardly settings or when your subscription ends.</p>
+    </div>
+    <table class="ref">
+      <tr>
+        <th><span lang="ru">Клиент</span><span lang="en">Client</span></th>
+        <th><span lang="ru">Что сделать</span><span lang="en">What to do</span></th>
+      </tr>
+      <tr><td>Claude Code</td><td><code>claude mcp add --scope user --transport http heardly https://live.heardly.pro/mcp</code><p><span lang="ru">Затем <code>/mcp</code> → heardly → Authenticate. Без <code>--scope user</code> сервер появится только в текущей папке проекта. <a href="mcp-claude.html#code">Подробнее</a>.</span><span lang="en">Then <code>/mcp</code> → heardly → Authenticate. Without <code>--scope user</code> the server shows up only in the current project folder. <a href="mcp-claude.html#code">More</a>.</span></p></td></tr>
+      <tr><td>claude.ai, Claude Desktop</td><td><span lang="ru">Настройки → Коннекторы → добавить свой, вставить адрес; или <code>claude mcp add --web heardly https://live.heardly.pro/mcp</code> (платный план). <a href="mcp-claude.html#web">Подробнее</a>.</span><span lang="en">Settings → Connectors → add custom, paste the address; or <code>claude mcp add --web heardly https://live.heardly.pro/mcp</code> (paid plan). <a href="mcp-claude.html#web">More</a>.</span></td></tr>
+      <tr><td>ChatGPT</td><td><span lang="ru">Настройки → Приложения → добавить свой коннектор по адресу (до публикации в каталоге). <a href="mcp-chatgpt.html">Подробнее</a>.</span><span lang="en">Settings → Apps → add a custom connector by address (until it is published in the catalog). <a href="mcp-chatgpt.html">More</a>.</span></td></tr>
+      <tr><td>Codex</td><td><code>codex mcp add heardly --url https://live.heardly.pro/mcp &amp;&amp; codex mcp login heardly</code></td></tr>
+      <tr><td>Hermes</td><td><code>hermes mcp add heardly --url https://live.heardly.pro/mcp --auth oauth</code></td></tr>
+      <tr><td>VS Code</td><td><code>code --add-mcp '{"name":"heardly","type":"http","url":"https://live.heardly.pro/mcp"}'</code></td></tr>
+    </table>
+
+    <div class="note warn">
+      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <p><span lang="ru">Проверено на живом сервере только подключение Claude Code (вход, чтение звонка, завершение записи, отвязка). Остальные команды и шаги собраны по справке самих клиентов и у нас не запускались: названия пунктов меню в вашей версии приложения могут отличаться. В Claude Desktop (чат) и Codex подключение не проверялось вовсе.</span><span lang="en">On the live server we have verified only the Claude Code connection (sign-in, reading a call, the end of a recording, unlinking). The other commands and steps follow the clients' own help and have not been run by us: menu names in your version of the app may differ. In Claude Desktop (chat) and Codex the connection has not been tested at all.</span></p>
+    </div>
+
+    <h2 id="next"><span lang="ru">Дальше</span><span lang="en">Next</span></h2>
+    <div class="cards">
+      <a href="mcp-claude.html"><b><span lang="ru">Подключить Claude</span><span lang="en">Connect Claude</span></b><span><span lang="ru">claude.ai, Claude Desktop и Claude Code.</span><span lang="en">claude.ai, Claude Desktop and Claude Code.</span></span></a>
+      <a href="mcp-chatgpt.html"><b><span lang="ru">Подключить ChatGPT</span><span lang="en">Connect ChatGPT</span></b><span><span lang="ru">Свой коннектор по адресу.</span><span lang="en">A custom connector by address.</span></span></a>
+      <a href="mcp-copilot.html"><b><span lang="ru">Помощник на звонке</span><span lang="en">Call copilot</span></b><span><span lang="ru">Подсказки по скрипту и приватность.</span><span lang="en">Script-driven hints and privacy.</span></span></a>
+    </div>
+
+
+    <nav class="d-updown" aria-label="Соседние страницы"></nav>
+  </main>
+
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
+    <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="docs.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

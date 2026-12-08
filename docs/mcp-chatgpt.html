@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подключить ChatGPT — Heardly</title>
+<meta name="description" content="ChatGPT подключается к Heardly по адресу, как свой коннектор: пока Heardly не опубликован в каталоге ChatGPT, добавляйте его вручную.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <button class="d-burger" type="button" aria-label="Разделы / Sections"><i></i></button>
+    <a class="d-brand" href="../"><img src="img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Документация</span><span lang="en">Docs</span></span></a>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell">
+  <nav class="d-side" aria-label="Разделы документации"></nav>
+
+  <main class="d-main">
+    <div class="d-eyebrow"><span lang="ru">MCP / Чаты</span><span lang="en">MCP / Chats</span></div>
+    <h1><span lang="ru">Подключить ChatGPT</span><span lang="en">Connect ChatGPT</span></h1>
+    <p class="d-lede"><span lang="ru">ChatGPT подключается к Heardly по адресу, как свой коннектор: пока Heardly не опубликован в каталоге ChatGPT, добавляйте его вручную.</span><span lang="en">ChatGPT connects to Heardly by address as a custom connector: until Heardly is published in the ChatGPT catalog, you add it by hand.</span></p>
+
+
+    <figure class="vid" lang="ru"><video autoplay muted loop playsinline preload="metadata" poster="video/mcp-chatgpt.webp" aria-label="Подключение ChatGPT: свой коннектор, адрес, код, разрешить в Heardly, @Heardly." width="1230" height="705"><source src="video/mcp-chatgpt.mp4" type="video/mp4"></video><figcaption>Подключение ChatGPT: свой коннектор, адрес, код, разрешить в Heardly, @Heardly.</figcaption></figure>
+    <figure class="vid" lang="en"><video autoplay muted loop playsinline preload="metadata" poster="video/mcp-chatgpt-en.webp" aria-label="Connecting ChatGPT: a custom connector, the address, the code, allow in Heardly, @Heardly." width="1230" height="705"><source src="video/mcp-chatgpt-en.mp4" type="video/mp4"></video><figcaption>Connecting ChatGPT: a custom connector, the address, the code, allow in Heardly, @Heardly.</figcaption></figure>
+
+    <div class="note warn">
+      <b><span lang="ru">Доступность зависит от вашего тарифа</span><span lang="en">Availability depends on your plan</span></b>
+      <p><span lang="ru">По справке OpenAI (проверено 8 декабря 2026), подключение своих MCP-серверов в ChatGPT доступно на тарифах Business и Enterprise/Edu; на Pro можно подключать свои MCP-серверы с правами только на чтение. Режим разработчика в актуальной версии включать не нужно: при добавлении вы подтверждаете предупреждение о рисках. Условия OpenAI меняются, поэтому сверяйтесь с их <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">справкой</a>. Мы подключение ChatGPT не проверяли.</span><span lang="en">According to OpenAI’s help (checked 8 December 2026), connecting your own MCP servers in ChatGPT is available on Business and Enterprise/Edu plans; on Pro you can connect custom MCP servers with read-only permissions. In the current version you do not need to turn Developer mode on: you acknowledge a risk warning when you add a server. OpenAI’s terms change, so check their <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">help article</a>. We have not tested the ChatGPT connection ourselves.</span></p>
+    </div>
+
+    <h2 id="add"><span lang="ru">Добавить коннектор</span><span lang="en">Add the connector</span></h2>
+    <ol class="steps">
+      <li>
+        <b><span lang="ru">Откройте раздел приложений</span><span lang="en">Open the apps section</span></b>
+        <div lang="ru"><p>Настройки → Приложения. В новых версиях ChatGPT этот раздел может называться «Плагины» — ищите добавление своего коннектора.</p></div>
+        <div lang="en"><p>Settings → Apps. In newer ChatGPT versions this section may be called “Plugins” — look for the option to add a custom connector.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
+        <div lang="ru"><p>Название — Heardly, адрес — <code>https://live.heardly.pro/mcp</code>, авторизация — OAuth. Подтвердите предупреждение о рисках и создайте коннектор.</p></div>
+        <div lang="en"><p>Name it Heardly, use <code>https://live.heardly.pro/mcp</code> as the address and OAuth for authentication. Acknowledge the risk warning and create the connector.</p></div>
+      </li>
+      <li>
+        <b><span lang="ru">Сверьте код</span><span lang="en">Compare the code</span></b>
+        <div lang="ru"><p>Вход тот же, что в Claude: в браузере откроется страница с кодом, на Mac появится окно Heardly, сверьте код и нажмите «Разрешить». Шаги и снимки — на странице <a href="mcp-claude.html#login">Подключить Claude</a>; в окне вместо «Claude» будет «ChatGPT».</p></div>
+        <div lang="en"><p>Signing in is the same as with Claude: a browser page with a code opens, a Heardly window appears on the Mac, compare the code and press Allow. Steps and images are on <a href="mcp-claude.html#login">Connect Claude</a>; the window will say “ChatGPT” instead of “Claude”.</p></div>
+      </li>
+    </ol>
+    <figure lang="ru">
+      <img src="img/mcp-chatgpt-apps.png" alt="Окно нового коннектора в настройках ChatGPT: название Heardly, адрес сервера, авторизация OAuth">
+      <figcaption><span lang="ru">Окно нового коннектора. Подписи полей в вашей версии могут отличаться.</span><span lang="en">The new connector dialog. Field labels in your version may differ.</span></figcaption>
+    </figure>
+    <figure lang="en">
+      <img src="img/mcp-chatgpt-apps-en.png" alt="The new connector dialog in ChatGPT settings: the name Heardly, the server address and OAuth authentication">
+      <figcaption><span lang="ru">Окно нового коннектора. Подписи полей в вашей версии могут отличаться.</span><span lang="en">The new connector dialog. Field labels in your version may differ.</span></figcaption>
+    </figure>
+
+    <h2 id="use"><span lang="ru">Как пользоваться</span><span lang="en">Using it</span></h2>
+    <div lang="ru">
+      <p>Во время звонка напишите в чате <code>@Heardly</code> — откроется карточка с расшифровкой. Вопросы по звонку задавайте обычным сообщением. Помощника на звонке запускают фразой «запусти помощника на звонке, продажи»: подробности на странице <a href="mcp-copilot.html">Помощник на звонке</a>.</p>
+    </div>
+    <div lang="en">
+      <p>During a call type <code>@Heardly</code> in the chat and the transcript card opens. Ask about the call in an ordinary message. The call assistant starts with the phrase “start the call assistant, sales”: see the <a href="mcp-copilot.html">Call copilot</a> page.</p>
+    </div>
+
+    <h2 id="fix"><span lang="ru">Если не получается</span><span lang="en">If it does not work</span></h2>
+    <ul lang="ru">
+      <li><b>Нет пункта для своего коннектора.</b> Скорее всего, он недоступен на вашем тарифе или отключён администратором рабочего пространства (в Enterprise/Edu приложения по умолчанию выключены).</li>
+      <li><b>Окно на Mac не появилось или код не совпал.</b> Heardly должен быть запущен с включённым «Живой звонок в чатах»; если код не совпал, нажмите «Отклонить».</li>
+      <li><b>Карточка не обновляется.</b> Проверьте, что запись в Heardly идёт и Mac не спит.</li>
+    </ul>
+    <ul lang="en">
+      <li><b>No option for a custom connector.</b> Most likely it is not available on your plan or has been turned off by a workspace admin (in Enterprise/Edu, apps are off by default).</li>
+      <li><b>No window on the Mac, or the code did not match.</b> Heardly must be running with “Live call in chats” on; if the code does not match, press Deny.</li>
+      <li><b>The card does not update.</b> Check that a recording is running in Heardly and the Mac is awake.</li>
+    </ul>
+    <div class="note warn">
+      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <p><span lang="ru">Подключение ChatGPT у нас не проверялось: шаги собраны по справке OpenAI и могут отличаться в вашей версии интерфейса. Проверено на живом сервере только подключение Claude Code (вход, чтение звонка, завершение записи, отвязка). Остальные команды и шаги собраны по справке самих клиентов и у нас не запускались: названия пунктов меню в вашей версии приложения могут отличаться.</span><span lang="en">We have not tested the ChatGPT connection: the steps follow OpenAI’s help and may differ in your version of the interface. On the live server we have verified only the Claude Code connection (sign-in, reading a call, the end of a recording, unlinking). The other commands and steps follow the clients' own help and have not been run by us: menu names in your version of the app may differ.</span></p>
+    </div>
+
+
+    <nav class="d-updown" aria-label="Соседние страницы"></nav>
+  </main>
+
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
+    <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="docs.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>
