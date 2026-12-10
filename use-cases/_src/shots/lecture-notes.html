@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+.pop{width:330px;background:#FBF9F4;border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line-2),0 24px 60px -30px rgba(35,38,51,.45)}
+.pop .rt{background:#2A2B3D;color:#fff;border-radius:14px;padding:15px;text-align:center;font-weight:600;font-size:16px}
+.pop .rt::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--app);margin-right:10px}
+.pop .grp{background:#EFECE5;border-radius:14px;margin-top:12px;padding:2px 14px}
+.pop .row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.pop .row:last-child{border-bottom:0}
+.pop .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:14px}
+.pop .ic.m{background:#DCDDF3}.pop .ic.a{background:#F4DFD2}
+.sw{width:44px;height:26px;border-radius:13px;background:#D7D2C6;position:relative;margin-left:auto;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.sw.on{background:#5E6AD2}.sw.on::after{left:21px}
+.center{display:flex;justify-content:center}
+.setw .side{width:170px;background:#EFECE5;padding:16px 12px;font-size:14px;color:var(--t2)}
+.setw .side div{padding:7px 10px;border-radius:8px}.setw .side .on{background:#E2DED3;color:var(--t1)}
+.setw .main{flex:1;padding:22px 26px;background:#FBF9F4}
+.setw h3{font:600 28px/1.1 Georgia,serif;margin:0 0 16px}
+.setw .box{background:#EFECE5;border-radius:14px;padding:4px 18px}
+.setw .r{display:flex;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.setw .r:last-child{border-bottom:0}
+.setw .r b{font-weight:500}.setw .r small{display:block;color:var(--t3);font-size:12.5px;margin-top:2px;max-width:380px}
+.chk{list-style:none;padding:0;margin:0}.chk li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.chk li:last-child{border:0}.chk .ok{width:26px;height:26px;border-radius:50%;background:rgba(63,154,107,.14);color:var(--ok);display:grid;place-items:center;font-weight:700;flex:none}
+.chk small{display:block;color:var(--t3);font-size:13px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:0}.cmp>div{padding:18px 22px;font-size:14.5px;line-height:1.6;white-space:pre-wrap}
+.cmp .l{background:#FBF3F2}.cmp .r{background:#F1F8F3}.cmp h5{margin:0 0 8px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--t3)}
+.cmp .hl.b{background:rgba(213,83,75,.18)}.cmp .hl.g{background:rgba(63,154,107,.22)}
+.fr{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:8px 22px;border-bottom:1px solid var(--line);font-size:14.5px;background:#fff}
+.fr .ar{color:var(--t3)}.fr code{font-family:var(--mono);font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="shot w560 pad" data-name="lecture-notes-popup">
+<div class="center"><div class="pop"><div class="rt">Режим реального времени</div><div class="grp"><div class="row"><span class="ic m">🎙</span><span>Микрофон</span><span class="sw ringed"></span></div><div class="row"><span class="ic a">🔊</span><span>Звук приложений</span><span class="sw on ringed"></span></div></div></div></div>
+</div>
+<div class="shot w560 pad" data-name="lecture-notes-popup-en">
+<div class="center"><div class="pop"><div class="rt">Real-time mode</div><div class="grp"><div class="row"><span class="ic m">🎙</span><span>Microphone</span><span class="sw ringed"></span></div><div class="row"><span class="ic a">🔊</span><span>App Audio</span><span class="sw on ringed"></span></div></div></div></div>
+</div>
+<div class="shot" data-name="lecture-notes-cover">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div><div class="chat" style="min-height:330px"><div class="u">Сделай из лекции конспект, 10 карточек вопрос–ответ и 5 вопросов для самопроверки.</div><div class="a"><h4>Конспект</h4><ul><li>Индекс ускоряет поиск, но замедляет запись <span class='tc'>12:20</span></li><li>Составной индекс: порядок колонок важен <span class='tc'>31:05</span></li></ul><h4>Карточки</h4><ul><li><b>Что такое составной индекс?</b> — индекс по нескольким колонкам сразу</li></ul></div><div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div></div></div>
+</div>
+<div class="shot" data-name="lecture-notes-cover-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div><div class="chat" style="min-height:330px"><div class="u">Turn the lecture into notes, 10 question–answer flashcards and 5 self-test questions.</div><div class="a"><h4>Notes</h4><ul><li>An index speeds up reads but slows down writes <span class='tc'>12:20</span></li><li>Composite index: column order matters <span class='tc'>31:05</span></li></ul><h4>Flashcards</h4><ul><li><b>What is a composite index?</b> — an index over several columns at once</li></ul></div><div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div></div></div>
+</div>
+<div class="shot" data-name="lecture-notes-paste">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">ChatGPT</div></div><div class="chat" style="min-height:250px"><div class="u ringed">Ниже лекция. Она с одного источника, все строки «Компьютер». Сделай конспект по темам, 10 карточек и 5 вопросов для самопроверки. Только то, что сказано в тексте.
+
+[12:20] [Компьютер] Индекс ускоряет чтение, но каждая запись теперь обновляет и индекс…
+<span class='muted'>… ещё 640 строк</span></div><div class="a"></div><div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div></div></div>
+</div>
+<div class="shot" data-name="lecture-notes-paste-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">ChatGPT</div></div><div class="chat" style="min-height:250px"><div class="u ringed">Below is a lecture. One source, so every line says “Computer”. Make notes by topic, 10 flashcards and 5 self-test questions. Only what is said in the text.
+
+[12:20] [Computer] An index speeds up reads, but every write now updates the index too…
+<span class='muted'>… 640 more lines</span></div><div class="a"></div><div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div></div></div>
+</div>
+<div class="shot thumb t-education" data-name="lecture-notes-thumb">
+<div class="u">Сделай карточки по лекции</div><div class="a"><div class="lbl">Карточка 1</div><b>Что такое составной индекс?</b><br>Индекс по нескольким колонкам сразу</div>
+</div>
+<div class="shot thumb t-education" data-name="lecture-notes-thumb-en">
+<div class="u">Make flashcards from the lecture</div><div class="a"><div class="lbl">Card 1</div><b>What is a composite index?</b><br>An index over several columns at once</div>
+</div>
+</body></html>

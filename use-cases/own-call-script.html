@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свой скрипт звонка: помощник ведёт вас по вашим этапам — Heardly</title>
+<meta name="description" content="Сохраните скрипт онбординга, первой консультации или поддержки одной фразой в чате. Он появится в списке помощников и на звонке будет подсказывать вопросы именно по вашим этапам.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Продажи</span><span lang="en">Sales</span></span><span><span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-plan"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Свой скрипт звонка: помощник ведёт вас по вашим этапам</span><span lang="en">Your own call script: the assistant follows your stages</span></h1>
+    <p class="d-lede"><span lang="ru">Сохраните скрипт онбординга, первой консультации или поддержки одной фразой в чате. Он появится в списке помощников и на звонке будет подсказывать вопросы именно по вашим этапам.</span><span lang="en">Save a script for onboarding, a first consultation or support with one phrase in the chat. It shows up in the assistants list and on the call suggests questions from your own stages.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/own-call-script-cover.png" alt="Свой скрипт звонка: помощник ведёт вас по вашим этапам"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/own-call-script-cover-en.png" alt="Your own call script: the assistant follows your stages"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Текст скрипта: этапы звонка и обязательные вопросы. Можно набросать за пять минут, ниже есть пример.</span><span lang="en">The text of your script: the stages of the call and the required questions. You can sketch one in five minutes, there is an example below.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Heardly 1.9.16 или новее, подписка Pro и Heardly, подключённый к Claude или ChatGPT. Подключение — на странице <a href="../docs/mcp.html">«Heardly в ChatGPT и Claude»</a>.</span><span lang="en">Heardly 1.9.16 or newer, a Pro subscription, and Heardly connected to Claude or ChatGPT. Connecting is covered on the <a href="../docs/mcp.html">“Heardly in ChatGPT and Claude”</a> page.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Включённый переключатель «Живой звонок в чатах» в Настройки → Система, когда дойдёте до звонка.</span><span lang="en">The “Live call in chats” switch on in Settings → System when you get to the call.</span></span></li></ul>
+    <h2 id="write"><span lang="ru">1. Напишите скрипт</span><span lang="en">1. Write the script</span></h2>
+    <p><span lang="ru">Хороший скрипт короткий и конкретный: цель звонка, нумерованные этапы, под каждым обязательные вопросы, в конце несколько правил. Помощник не импровизирует вместо вас, он сверяет звонок с этим текстом и подсказывает, что ещё не спросили.</span><span lang="en">A good script is short and concrete: the goal of the call, numbered stages, required questions under each, and a few rules at the end. The assistant does not improvise for you, it checks the call against this text and points out what has not been asked yet.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос со скриптом</span><span lang="en">Prompt with a script</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">сохрани мой скрипт «Онбординг клиента»
+
+Цель звонка: за 30 минут договориться, что мы настраиваем в первые две недели, и кто со стороны клиента за это отвечает.
+
+Этапы и обязательные вопросы:
+1. Приветствие и цель. Поздороваться, уточнить, сколько у клиента времени, назвать план звонка.
+2. Что уже настроено. Какие инструменты клиент уже использует, кто ими пользуется, что работает плохо.
+3. Главная задача на две недели. С чего начать, чтобы клиент увидел результат. Спросить, как он поймёт, что получилось.
+4. Ответственные. Кто со стороны клиента даёт доступы, кто принимает результат, кто на связи ежедневно.
+5. Риски. Что может задержать запуск: доступы, согласования, отпуска, сезонная нагрузка.
+6. Следующий шаг. Договориться о дате следующего созвона и о том, что клиент делает до неё.
+
+Правила:
+- Один вопрос за раз.
+- Если клиент называет задачу без срока, уточнить срок.
+- Если называет «мы», уточнить, кто именно.
+- Цены и условия договора на этом звонке не обсуждаем.</pre><pre lang="en">save my script “Client onboarding”
+
+Goal of the call: in 30 minutes agree what we set up in the first two weeks and who on the client’s side owns it.
+
+Stages and required questions:
+1. Greeting and goal. Say hello, ask how much time the client has, state the plan for the call.
+2. What is already set up. Which tools the client already uses, who uses them, what works badly.
+3. The main task for two weeks. Where to start so the client sees a result. Ask how they will know it worked.
+4. Owners. Who on the client’s side gives access, who accepts the result, who is available every day.
+5. Risks. What could delay the launch: access, approvals, holidays, seasonal load.
+6. Next step. Agree on the date of the next call and what the client does before it.
+
+Rules:
+- One question at a time.
+- If the client names a task without a date, ask for the date.
+- If they say “we”, ask who exactly.
+- We do not discuss prices or contract terms on this call.</pre></div>
+    <ul><li><span lang="ru">Название — до 60 знаков, без кавычек и скобок. По названию скрипт потом находят и запускают.</span><span lang="en">The title is up to 60 characters, with no quotation marks or brackets. The script is found and started by its title later.</span></li><li><span lang="ru">Текст — до 12 000 знаков, меньше 20 знаков Heardly не примет. Всего можно хранить до 20 своих скриптов.</span><span lang="en">The text is up to 12,000 characters; under 20 characters is not accepted. You can keep up to 20 of your own scripts.</span></li><li><span lang="ru">Не кладите в скрипт пароли, закрытые цены и персональные данные клиентов: скрипт хранится на сервере-посреднике Heardly за вашим аккаунтом.</span><span lang="en">Do not put passwords, confidential prices or clients’ personal data in a script: it is stored on the Heardly relay under your account.</span></li></ul>
+    <h2 id="save"><span lang="ru">2. Сохраните его в чате</span><span lang="en">2. Save it in the chat</span></h2>
+    <p><span lang="ru">Отправьте запрос выше в чат с подключённым Heardly. Чат вызовет инструмент <code>save_call_script</code>, и скрипт сохранится.</span><span lang="en">Send the prompt above to a chat with Heardly connected. The chat calls the <code>save_call_script</code> tool and the script is saved.</span></p>
+    <figure class="mid" lang="ru"><img src="img/own-call-script-save.png" alt="Запрос «сохрани мой скрипт Онбординг клиента» со списком этапов и подтверждение сохранения" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/own-call-script-save-en.png" alt="The request “save my script Client onboarding” with a list of stages and the saved confirmation" loading="lazy"></figure>
+    <h2 id="list"><span lang="ru">3. Найдите его в списке и запустите</span><span lang="en">3. Find it in the list and run it</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Проверьте список</span><span lang="en">Check the list</span></b>
+    <p><span lang="ru">Спросите чат, какие помощники есть. Рядом со встроенными «Продажи», «CustDev» и интервью появится ваш скрипт.</span><span lang="en">Ask the chat which assistants you have. Next to the built-in Sales, CustDev and interview ones, your script appears.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">какие у меня есть помощники на звонке?</pre><pre lang="en">which call assistants do I have?</pre></div>
+    <figure lang="ru"><img src="img/own-call-script-list.png" alt="Список помощников: три встроенных и ваш скрипт «Онбординг клиента»" loading="lazy"></figure>
+    <figure lang="en"><img src="img/own-call-script-list-en.png" alt="The list of assistants: three built-in ones and your script “Client onboarding”" loading="lazy"></figure></li><li><b><span lang="ru">Включите запись и запустите скрипт</span><span lang="en">Start recording and run the script</span></b>
+    <p><span lang="ru">Начните запись звонка в Heardly, затем запустите помощника по названию скрипта. В Claude Code и claude.ai он ещё и появится в списке команд.</span><span lang="en">Start recording the call in Heardly, then start the assistant by the script’s title. In Claude Code and claude.ai it also shows up in the command list.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">запусти помощника на звонке, Онбординг клиента. Клиент — студия «Лоскут», первый звонок после оплаты.</pre><pre lang="en">start the call assistant, Client onboarding. The client is Loskut studio, first call after payment.</pre></div>
+    <figure class="mid" lang="ru"><img src="img/own-call-script-commands.png" alt="Список команд Heardly в Claude Code: три встроенных и команда своего скрипта" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/own-call-script-commands-en.png" alt="The Heardly command list in Claude Code: three built-in ones and the command of your own script" loading="lazy"></figure></li><li><b><span lang="ru">Следите за подсказками</span><span lang="en">Watch the hints</span></b>
+    <p><span lang="ru">Работает так же, как встроенный «Продажи»: на экране появляется один вопрос и этап скрипта, а по команде «стоп» или когда запись закончилась, помощник перечисляет, что по скрипту осталось незакрытым. Подробнее о подсказках — в разборе <a href="sales-copilot.html">«Подсказки по скрипту продаж во время звонка»</a>.</span><span lang="en">It works the same as the built-in Sales assistant: one question and the script stage appear on screen, and when the recording ends the assistant lists what was left unclosed. More about the hints in <a href="sales-copilot.html">“Script-based hints during a sales call”</a>.</span></p></li></ol>
+    <h2 id="edit"><span lang="ru">4. Обновите или удалите</span><span lang="en">4. Update or delete</span></h2>
+    <p><span lang="ru">Скрипт сохраняется под названием. Если отправить новый текст с тем же названием, он заменит прежний, а число скриптов не вырастет. Проверьте результат списком. Чтобы удалить, назовите скрипт: чат вызовет <code>delete_call_script</code>. Встроенных помощников удалить нельзя.</span><span lang="en">A script is saved under its title. If you send new text with the same title, it replaces the old one and the count does not grow. Check the result in the list. To delete, name the script: the chat calls <code>delete_call_script</code>. Built-in assistants cannot be deleted.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Обновить</span><span lang="en">Update</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">обнови мой скрипт «Онбординг клиента»: добавь в этап 5 вопрос «Кто согласует доступы на их стороне?»
+
+[вставьте весь текст скрипта целиком]</pre><pre lang="en">update my script “Client onboarding”: add to stage 5 the question “Who approves access on their side?”
+
+[paste the whole script text]</pre></div>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Удалить</span><span lang="en">Delete</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">удали мой скрипт «Онбординг клиента»</pre><pre lang="en">delete my script “Client onboarding”</pre></div>
+    <h2 id="result"><span lang="ru">5. Что получится</span><span lang="en">5. What you get</span></h2>
+    <p><span lang="ru">Пример подсказок по скрипту выше на первом звонке с новым клиентом:</span><span lang="en">An example of hints from the script above on a first call with a new client:</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что показал помощник</span><span lang="en">What the assistant showed</span></div><div lang="ru"><h4>Подсказки по скрипту «Онбординг клиента»</h4><ul><li><span class="tc">04:18</span> ▸ Спроси: Кто у вас отвечает за выгрузку и кому передавать результат?<br><i>Этап: Ответственные · назвать человека</i></li><li><span class="tc">09:40</span> ▸ Спроси: Как вы поймёте, что за две недели получилось?<br><i>Этап: Главная задача · договориться о критерии</i></li><li><span class="tc">15:05</span> ▸ Спроси: Что может задержать запуск на вашей стороне?<br><i>Этап: Риски · найти блокеры</i></li></ul><h4>После «Стоп»</h4><p>Звонок закончен. По скрипту не закрыто:</p><ul><li>Дата следующего созвона не названа</li></ul></div><div lang="en"><h4>Hints from the “Client onboarding” script</h4><ul><li><span class="tc">04:18</span> ▸ Ask: Who owns the export, and who should get the result?<br><i>Stage: Owners · name a person</i></li><li><span class="tc">09:40</span> ▸ Ask: How will you know the two weeks worked?<br><i>Stage: Main task · agree on a criterion</i></li><li><span class="tc">15:05</span> ▸ Ask: What could delay the launch on your side?<br><i>Stage: Risks · find blockers</i></li></ul><h4>After Stop</h4><p>The call is over. Not closed from the script:</p><ul><li>The date of the next call was not named</li></ul></div></div>
+    <h2 id="next"><span lang="ru">6. Что спросить дальше</span><span lang="en">6. Follow-up prompts</span></h2>
+    <h3 id="next-draft"><span lang="ru">Набросать скрипт с чатом</span><span lang="en">Draft a script with the chat</span></h3>
+    <p><span lang="ru">Нет готового скрипта? Попросите чат собрать его из того, как вы обычно ведёте такие звонки, а потом сохраните.</span><span lang="en">No script yet? Ask the chat to build one from how you usually run such calls, then save it.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Помоги составить скрипт первой консультации для студии дизайна интерьеров: 5–6 этапов, под каждым 2 обязательных вопроса, в конце 3 правила. Текст не длиннее 3000 знаков.</pre><pre lang="en">Help me write a first-consultation script for an interior design studio: 5–6 stages, 2 required questions under each, 3 rules at the end. No longer than 3,000 characters.</pre></div>
+    <h3 id="next-compare"><span lang="ru">Сверить звонок со скриптом</span><span lang="en">Check a call against the script</span></h3>
+    <p><span lang="ru">После звонка можно спросить, что из скрипта осталось незакрытым, и получить цитаты.</span><span lang="en">After the call you can ask what from the script is still open and get quotes.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Сверь последний звонок со скриптом «Онбординг клиента»: по каждому этапу — что выяснили и в каком месте (таймкод), что осталось открытым.</pre><pre lang="en">Check the last call against the “Client onboarding” script: for each stage, what we found out and where (timecode), and what stayed open.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-short"><span lang="ru">Короткий скрипт работает лучше</span><span lang="en">A short script works better</span></h3>
+    <p><span lang="ru">Пять-семь этапов и по два вопроса на этап. Длинное полотно на 12 000 знаков помощник читает целиком, но подсказки по нему получаются размытыми. Правила в конце («один вопрос за раз», «цену не обсуждаем») помощник соблюдает.</span><span lang="en">Five to seven stages with two questions each. The assistant reads a 12,000-character wall of text in full, but the hints from it come out vague. It follows the rules at the end (“one question at a time”, “we do not discuss prices”).</span></p>
+    <h3 id="tip-team"><span lang="ru">Скрипты привязаны к аккаунту</span><span lang="en">Scripts belong to the account</span></h3>
+    <p><span lang="ru">Скрипт видят чаты, где вы вошли под этим же аккаунтом. Общих рабочих пространств для команды пока нет: если скрипт нужен нескольким менеджерам, им нужен общий аккаунт.</span><span lang="en">Chats where you are signed in under the same account see the script. There are no shared team workspaces yet: if several managers need one script, they need a shared account.</span></p>
+    <h3 id="tip-limits"><span lang="ru">Нет файла со скриптом</span><span lang="en">There is no script file</span></h3>
+    <p><span lang="ru">Файла со скриптом нет: он хранится на сервере-посреднике, а не на вашем Mac. Копию текста держите у себя, чтобы править его и заново отправлять в чат.</span><span lang="en">There is no script file: it is stored on the relay, not on your Mac. Keep a copy of the text yourself so you can edit it and send it to the chat again.</span></p>
+    <h3 id="tip-verified"><span lang="ru">Что проверено</span><span lang="en">What is verified</span></h3>
+    <p><span lang="ru">Лимиты (20 скриптов, 12 000 знаков), сохранение под названием и удаление описаны в справке и в коде релея. На живом сервере проверен только Claude Code; имя команды своего скрипта строится из названия, и как именно оно выглядит в вашем клиенте, зависит от клиента. Звук не покидает Mac, а текст звонка во время подсказок уходит на сервер-посредник и в чат. Предупредите собеседника о записи.</span><span lang="en">The limits (20 scripts, 12,000 characters), saving under a title and deleting are described in the docs and in the relay code. Only Claude Code is verified on the live server; the command name of your own script is built from its title and how it looks in your client depends on the client. Audio never leaves your Mac, but during hints the call text goes to the relay and the chat. Tell the other person about the recording.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="sales-copilot.html" data-cat="sales" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/sales-copilot-thumb.png" alt="" loading="lazy"><img lang="en" src="img/sales-copilot-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Подсказки по скрипту продаж во время звонка</span><span lang="en">Script-based hints during a sales call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="custdev-interview.html" data-cat="product" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/custdev-interview-thumb.png" alt="" loading="lazy"><img lang="en" src="img/custdev-interview-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Подсказки на кастдев-интервью и разбор сразу после</span><span lang="en">Hints during a customer interview and a debrief right after</span></b><span class="uc-meta"><span lang="ru">Продукт и исследования</span><span lang="en">Product & research</span> · <span lang="ru">12 мин</span><span lang="en">12 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="hiring-interview.html" data-cat="hr" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/hiring-interview-thumb.png" alt="" loading="lazy"><img lang="en" src="img/hiring-interview-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Собеседование: что ещё не спросили и скоркарта с цитатами</span><span lang="en">A job interview: what is not asked yet and a scorecard with quotes</span></b><span class="uc-meta"><span lang="ru">Найм</span><span lang="en">Hiring</span> · <span lang="ru">12 мин</span><span lang="en">12 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

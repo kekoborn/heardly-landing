@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Резюме и задачи после любой встречи — Heardly</title>
+<meta name="description" content="Heardly записывает звонок без бота, а чат превращает расшифровку в короткое резюме: что решили, кто что делает и к какому сроку, что осталось открытым.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Встречи</span><span lang="en">Meetings</span></span><span><span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-plan"><span lang="ru">Бесплатно или Pro</span><span lang="en">Free or Pro</span></span><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></h1>
+    <p class="d-lede"><span lang="ru">Heardly записывает звонок без бота, а чат превращает расшифровку в короткое резюме: что решили, кто что делает и к какому сроку, что осталось открытым.</span><span lang="en">Heardly records the call without a bot, and a chat turns the transcript into a short summary: what was decided, who does what by when, and what is still open.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/meeting-summary-cover.png" alt="Резюме и задачи после любой встречи"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/meeting-summary-cover-en.png" alt="A summary and action items after any meeting"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Heardly на Mac и запись звонка: Zoom, Meet, Telegram, браузер — любое приложение.</span><span lang="en">Heardly on your Mac and a recorded call: Zoom, Meet, Telegram, a browser tab — any app.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Любой ИИ-чат: Claude, ChatGPT или другой. Расшифровку вы вставите сами.</span><span lang="en">Any AI chat: Claude, ChatGPT or another one. You paste the transcript yourself.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Heardly, подключённый к Claude или ChatGPT: чат сам прочитает звонок, копировать ничего не нужно.</span><span lang="en">Heardly connected to Claude or ChatGPT: the chat reads the call itself, nothing to copy.</span></span></li></ul>
+    <h2 id="record"><span lang="ru">1. Запишите встречу</span><span lang="en">1. Record the meeting</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Включите оба источника</span><span lang="en">Turn on both sources</span></b>
+    <p><span lang="ru">В попапе Heardly должны быть включены «Микрофон» (ваш голос) и «Звук приложений» (собеседники). Нажмите «Режим реального времени».</span><span lang="en">In the Heardly panel, keep both “Microphone” (your voice) and “App Audio” (everyone else) on. Press “Real-time mode”.</span></p>
+    <figure class="narrow" lang="ru"><img src="../docs/img/menubar-popup.png" alt="Попап Heardly в строке меню: кнопка записи и переключатели источников" loading="lazy"></figure>
+    <figure class="narrow" lang="en"><img src="../docs/img/menubar-popup-en.png" alt="The Heardly menu bar panel: the record button and the source switches" loading="lazy"></figure></li><li><b><span lang="ru">Говорите как обычно</span><span lang="en">Talk as usual</span></b>
+    <p><span lang="ru">Текст появляется в окне живой расшифровки с временем и подписью: «Я» — вы, «Компьютер» — собеседники. В звонок никто не подключается, поэтому предупредите участников, что ведёте запись.</span><span lang="en">Text appears in the live window with a time and a label: “Me” is you, “Computer” is everyone else. Nobody joins the call, so tell the others you are recording.</span></p>
+    <figure lang="ru"><img src="../docs/img/live-window.png" alt="Окно живой расшифровки: строки с временем и подписями «Я» и «Компьютер»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/live-window-en.png" alt="The live window: lines with a time and the Me / Computer labels" loading="lazy"></figure></li><li><b><span lang="ru">Нажмите «Стоп»</span><span lang="en">Press Stop</span></b>
+    <p><span lang="ru">Запись сохранится в Историю, в раздел «Звонки и встречи», и обычным файлом в папку расшифровок.</span><span lang="en">The recording is saved to History under “Calls and meetings” and as a plain file in your transcripts folder.</span></p></li></ol>
+    <h2 id="ask"><span lang="ru">2. Попросите резюме</span><span lang="en">2. Ask for the summary</span></h2>
+    <p><span lang="ru">Есть два пути. Первый работает в любой версии Heardly, второй избавляет от копирования.</span><span lang="en">There are two ways. The first works in any version of Heardly, the second saves you the copying.</span></p>
+    <h3 id="ask-paste"><span lang="ru">Вариант А. Вставить расшифровку в чат</span><span lang="en">Option A. Paste the transcript into a chat</span></h3>
+    <p><span lang="ru">Откройте запись в Истории, нажмите «Копировать» и вставьте текст в чат вместе с запросом ниже. Подойдёт любой чат, в том числе бесплатный.</span><span lang="en">Open the recording in History, press Copy and paste the text into a chat together with the prompt below. Any chat will do, including a free one.</span></p>
+    <figure lang="ru"><img src="../docs/img/history-calls.png" alt="История, раздел «Звонки и встречи»: список записей и расшифровка" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/history-calls-en.png" alt="History, Calls and meetings: the list of recordings and a transcript" loading="lazy"></figure>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Ниже расшифровка встречи. «Я» — это я, «Компьютер» — остальные участники.
+Сделай резюме:
+1. Что решили (одна строка на решение).
+2. Задачи: кто, что, к какому сроку.
+3. Открытые вопросы, на которые никто не ответил.
+Имена и сроки бери только из текста. Если срок не назван, пиши «срок не назван».
+
+[вставьте расшифровку]</pre><pre lang="en">Below is a meeting transcript. “Me” is me, “Computer” is everyone else on the call.
+Write a summary:
+1. What was decided (one line per decision).
+2. Action items: who, what, by when.
+3. Open questions nobody answered.
+Take names and dates only from the text. If no date was given, write “no date given”.
+
+[paste the transcript]</pre></div>
+    <figure lang="ru"><img src="img/meeting-summary-paste.png" alt="Расшифровка встречи вставлена в чат вместе с запросом на резюме" loading="lazy"></figure>
+    <figure lang="en"><img src="img/meeting-summary-paste-en.png" alt="A meeting transcript pasted into a chat together with the summary request" loading="lazy"></figure>
+    <h3 id="ask-mcp"><span lang="ru">Вариант Б. Спросить чат, подключённый к Heardly</span><span lang="en">Option B. Ask a chat connected to Heardly</span></h3>
+    <p><span lang="ru">Если Heardly подключён к <a href="../docs/mcp.html">Claude или ChatGPT</a>, чат читает звонок сам — во время записи и после неё. Напишите <code>@Heardly</code>, затем запрос. Чат помнит три последних звонка.</span><span lang="en">If Heardly is connected to <a href="../docs/mcp.html">Claude or ChatGPT</a>, the chat reads the call itself, during the recording and after it. Type <code>@Heardly</code>, then the prompt. The chat keeps the last three calls.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly сделай резюме последнего звонка: решения, задачи с ответственными и сроками, открытые вопросы. Имена и сроки — только из расшифровки.</pre><pre lang="en">@Heardly summarise the last call: decisions, action items with owners and dates, open questions. Names and dates only from the transcript.</pre></div>
+    <h2 id="result"><span lang="ru">3. Что получится</span><span lang="en">3. What you get</span></h2>
+    <p><span lang="ru">Пример по получасовой встрече о запуске лендинга:</span><span lang="en">An example from a half-hour meeting about a landing page launch:</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><h4>Решили</h4><ul><li>Запуск переносим на 14 ноября: оплата картой ещё не подключена <span class="tc">14:12</span></li><li>Тариф «Команда» на старте не показываем <span class="tc">14:21</span></li></ul><h4>Задачи</h4><ul><li><b>Марина</b> — новый первый экран, к среде</li><li><b>Олег</b> — подключить оплату картой, к пятнице</li><li><b>Я</b> — согласовать тексты с юристом, срок не назван</li></ul><h4>Открытые вопросы</h4><ul><li>Кто пишет письмо подписчикам о запуске?</li></ul></div><div lang="en"><h4>Decided</h4><ul><li>The launch moves to 14 November: card payments are not connected yet <span class="tc">14:12</span></li><li>The Team plan stays hidden at launch <span class="tc">14:21</span></li></ul><h4>Action items</h4><ul><li><b>Marina</b> — new hero section, by Wednesday</li><li><b>Oleg</b> — connect card payments, by Friday</li><li><b>Me</b> — clear the copy with the lawyer, no date given</li></ul><h4>Open questions</h4><ul><li>Who writes the launch email to subscribers?</li></ul></div></div>
+    <h2 id="next"><span lang="ru">4. Что спросить дальше</span><span lang="en">4. Follow-up prompts</span></h2>
+    <h3 id="next-email"><span lang="ru">Письмо участникам</span><span lang="en">An email to the attendees</span></h3>
+    <p><span lang="ru">Тот же чат напишет письмо с итогами — его останется проверить и отправить.</span><span lang="en">The same chat writes the recap email; you only check it and send it.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Напиши короткое письмо участникам с итогами: решения и задачи списком, без вступлений. Тон — дружелюбный, на «вы».</pre><pre lang="en">Write a short recap email to the attendees: decisions and action items as lists, no preamble. Friendly tone.</pre></div>
+    <h3 id="next-mine"><span lang="ru">Только мои задачи</span><span lang="en">Only my action items</span></h3>
+    <p><span lang="ru">Когда встреча большая, удобно вытащить только своё.</span><span lang="en">In a big meeting it helps to pull out just your own part.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Какие задачи на этой встрече взял на себя я? Приведи мою фразу, где я это пообещал.</pre><pre lang="en">Which action items did I take on in this meeting? Quote the line where I promised each one.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-names"><span lang="ru">Назовите имена вслух</span><span lang="en">Say the names out loud</span></h3>
+    <p><span lang="ru">Heardly подписывает реплики «Я» и «Компьютер» по источнику звука, а не по голосу. Если на звонке четверо, чат поймёт, кто есть кто, только по обращениям: «Олег, возьмёшь оплату?». Проговаривайте имя и срок, когда раздаёте задачи.</span><span lang="en">Heardly labels lines “Me” and “Computer” by where the sound came from, not by voice. With four people on the call, the chat can only tell who is who from how people address each other: “Oleg, can you take payments?”. Say the name and the date when you hand out a task.</span></p>
+    <h3 id="tip-check"><span lang="ru">Сверяйте сроки с расшифровкой</span><span lang="en">Check dates against the transcript</span></h3>
+    <p><span lang="ru">Чат может перепутать «к среде» и «в среду». Прежде чем рассылать резюме, откройте запись и проверьте сроки по времени реплики.</span><span lang="en">A chat can mix up “by Wednesday” and “on Wednesday”. Before you send the summary, open the recording and check the dates at the time of the line.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук не покидает Mac: распознавание идёт локально. Текст звонка уходит туда, куда вы его отправили: в чат, в который вставили расшифровку, или — в варианте Б — на сервер-посредник Heardly и в подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.</span><span lang="en">Audio never leaves your Mac: recognition is local. The call text goes where you send it: to the chat you pasted it into or, in option B, to the Heardly relay and the connected chat. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="follow-up-email.html" data-cat="sales" data-tools="chat"><span class="uc-thumb"><img lang="ru" src="img/follow-up-email-thumb.png" alt="" loading="lazy"><img lang="en" src="img/follow-up-email-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Письмо клиенту и заметка в CRM через пять минут после звонка</span><span lang="en">A follow-up email and a CRM note five minutes after the call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="catch-up-live.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/catch-up-live-thumb.png" alt="" loading="lazy"><img lang="en" src="img/catch-up-live-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Вернуться в разговор, не переспрашивая</span><span lang="en">Catch up mid-call without asking “sorry, what?”</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="meeting-memory.html" data-cat="meetings" data-tools="claude-code offline"><span class="uc-thumb"><img lang="ru" src="img/meeting-memory-thumb.png" alt="" loading="lazy"><img lang="en" src="img/meeting-memory-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Память по всем встречам: что мы решили месяц назад</span><span lang="en">Meeting memory: what did we decide a month ago</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Claude Code</span><span lang="en">Claude Code</span></span><span class="uc-chip"><span lang="ru">Без интернета</span><span lang="en">Offline</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

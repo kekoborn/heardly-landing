@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+.dock { display:flex; justify-content:center; margin-top:18px; }
+.term .box { white-space: pre-wrap; }
+.term .box.ringed { outline-offset: 3px; }
+
+.sl { background:var(--paper); }
+.sl .hd { padding:12px 22px; border-bottom:1px solid var(--line); font-weight:600; font-size:14px; }
+.sl .m { display:grid; grid-template-columns:36px 1fr; gap:12px; padding:14px 22px 4px; }
+.sl .av { width:36px; height:36px; border-radius:9px; display:grid; place-items:center; color:#fff; font-weight:600; background:var(--app); }
+.sl .av.b { background:var(--mic); } .sl .nm { font-weight:600; font-size:14px; } .sl .nm .tm { font:400 12px var(--sans); color:var(--t3); margin-left:6px; }
+.sl .bx { margin:18px 22px 20px; border-radius:12px; box-shadow:0 0 0 1px var(--line-2); padding:12px 16px; font-size:14.5px; min-height:48px; }
+.sl .hint { margin:-8px 22px 16px; color:var(--t3); font-size:12.5px; }
+.mail .bd p { margin:0 0 12px; white-space:normal; } .mail .bd p:last-child { margin-bottom:0; }
+.sel { background:rgba(94,106,210,.22); border-radius:3px; padding:1px 0; }
+.hold { display:inline-flex; align-items:center; gap:10px; }
+.key { font:500 13px var(--sans); padding:4px 10px; border-radius:7px; background:#fff; box-shadow:0 0 0 1px var(--line-2), 0 2px 0 var(--line-2); color:var(--t1); }
+.thumb .bub { background:#fff; border-radius:18px; padding:16px 22px; box-shadow:0 10px 30px -18px rgba(35,38,51,.4); }
+.thumb .bub b { font-size:15px; } .thumb .row { display:flex; align-items:center; gap:14px; }
+.thumb .dbar { font-size:17px; }
+</style></head>
+<body>
+<div class="shot pad" data-name="voice-messages-cover">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Новое письмо</div></div><div class="mail"><div class="f"><span>Кому</span><span>Ирина Волкова</span></div><div class="f"><span>Тема</span><span>Re: Сроки по сайту</span></div><div class="bd"><p>Добрый день, Ирина.</p><p>Спасибо за письмо. Первые макеты пришлю в четверг до обеда, остальные в пятницу.</p><p>По смете: пришлю разбивку по этапам в среду. Созвон не нужен, если вопросов не останется.</p><p>Марина</p></div></div></div>
+</div>
+<div class="shot pad" data-name="voice-messages-cover-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">New message</div></div><div class="mail"><div class="f"><span>To</span><span>Ирина Волкова</span></div><div class="f"><span>Subject</span><span>Re: Website timeline</span></div><div class="bd"><p>Hello Irina,</p><p>Thanks for your email. I'll send the first mock-ups on Thursday before lunch and the rest on Friday.</p><p>About the estimate: I'll send the breakdown by stage on Wednesday. No call needed unless questions remain.</p><p>Marina</p></div></div></div>
+</div>
+<div class="shot thumb t-everyday" data-name="voice-messages-thumb">
+<div class="bub"><b>Олег</b><br>Успеваем с релизом в четверг?</div>
+<div class="row"><div class="bub" style="flex:1">Да, успеваем. Осталась одна правка в оплате, закончу к вечеру.</div><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:06</span></div></div>
+</div>
+<div class="shot thumb t-everyday" data-name="voice-messages-thumb-en">
+<div class="bub"><b>Oleg</b><br>Are we still on for Thursday’s release?</div>
+<div class="row"><div class="bub" style="flex:1">Yes, we are. One fix left in checkout, I’ll finish by this evening.</div><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:06</span></div></div>
+</div>
+<div class="shot pad" data-name="voice-messages-chat">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Рабочий чат</div></div><div class="sl"><div class="hd">#релиз</div>
+<div class="m"><div class="av">О</div><div><div class="nm">Олег<span class="tm">14:02</span></div>Успеваем с релизом в четверг?</div></div>
+<div class="bx ringed">Да, успеваем. Осталась одна правка в оплате, закончу к вечеру.<span class="caret"></span></div>
+<div class="hint"><span class="hold"><span class="key">⌘ правый</span> удерживали — шла запись, отпустили — текст вставился</span></div></div></div>
+</div>
+<div class="shot pad" data-name="voice-messages-chat-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Team chat</div></div><div class="sl"><div class="hd">#release</div>
+<div class="m"><div class="av">О</div><div><div class="nm">Oleg<span class="tm">14:02</span></div>Are we still on for Thursday’s release?</div></div>
+<div class="bx ringed">Yes, we are. One fix left in checkout, I’ll finish by this evening.<span class="caret"></span></div>
+<div class="hint"><span class="hold"><span class="key">⌘ right</span> held while recording; released, and the text went in</span></div></div></div>
+</div>
+<div class="shot pad" data-name="voice-messages-select">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Новое письмо</div></div><div class="mail"><div class="f"><span>Кому</span><span>Ирина Волкова</span></div><div class="f"><span>Тема</span><span>Re: Сроки по сайту</span></div><div class="bd"><p>Добрый день, Ирина.</p><p>Спасибо за письмо. Первые макеты пришлю в четверг до обеда, остальные в пятницу.</p><p><span class="sel">По смете: сумму за вёрстку разобью по этапам и пришлю вместе с макетами. Если вам удобнее, созвонимся завтра после двух и пройдёмся по пунктам.</span></p><p>Марина</p></div></div></div><div class="dock"><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:09</span></div></div>
+</div>
+<div class="shot pad" data-name="voice-messages-select-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">New message</div></div><div class="mail"><div class="f"><span>To</span><span>Ирина Волкова</span></div><div class="f"><span>Subject</span><span>Re: Website timeline</span></div><div class="bd"><p>Hello Irina,</p><p>Thanks for your email. I'll send the first mock-ups on Thursday before lunch and the rest on Friday.</p><p><span class="sel">About the estimate: I'll split the layout work into stages and send it with the mock-ups. If you prefer, we can have a call tomorrow after two and go through it point by point.</span></p><p>Marina</p></div></div></div><div class="dock"><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:09</span></div></div>
+</div>
+</body></html>

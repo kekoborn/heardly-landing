@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Посты и моменты для клипов из подкаста или эфира — Heardly</title>
+<meta name="description" content="Heardly расшифровывает выпуск с таймкодами, а чат находит пять моментов для клипов с началом и концом, крючками и готовыми черновиками постов, причём цитирует вас, а не переписывает.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Контент</span><span lang="en">Content</span></span><span><span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-plan"><span lang="ru">Бесплатно или Pro</span><span lang="en">Free or Pro</span></span><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Посты и моменты для клипов из подкаста или эфира</span><span lang="en">Posts and clip moments from a podcast or a stream</span></h1>
+    <p class="d-lede"><span lang="ru">Heardly расшифровывает выпуск с таймкодами, а чат находит пять моментов для клипов с началом и концом, крючками и готовыми черновиками постов, причём цитирует вас, а не переписывает.</span><span lang="en">Heardly transcribes the episode with timecodes, and a chat finds five clip-worthy moments with start and end times, hooks and draft posts, quoting you instead of rewriting you.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/podcast-to-posts-cover.png" alt="Посты и моменты для клипов из подкаста или эфира"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/podcast-to-posts-cover-en.png" alt="Posts and clip moments from a podcast or a stream"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Запись подкаста, эфира или разговора с экспертом: m4a, mp3, wav, mp4, mov.</span><span lang="en">A recording of a podcast, a stream or an expert call: m4a, mp3, wav, mp4, mov.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Любой ИИ-чат: Claude, ChatGPT или другой. Текст вы вставите сами.</span><span lang="en">Any AI chat: Claude, ChatGPT or another. You paste the text yourself.</span></span></li><li class="k-opt"><span class="uc-k"><span lang="ru">По желанию</span><span lang="en">Optional</span></span><span class="uc-v"><span lang="ru">Бесплатно: 40 минут файлов в месяц. Часовой выпуск в них не уместится: нужен Pro или пробный период.</span><span lang="en">Free: 40 minutes of files a month. A one-hour episode does not fit into that: you need Pro or the trial.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Команда <code>heardly</code> в терминале, если выпусков много.</span><span lang="en">The <code>heardly</code> terminal command if you have many episodes.</span></span></li></ul>
+    <h2 id="transcript"><span lang="ru">1. Расшифруйте выпуск</span><span lang="en">1. Transcribe the episode</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Бросьте файл в попап</span><span lang="en">Drop the file into the panel</span></b>
+    <p><span lang="ru">Откройте попап Heardly, перетащите файл в зону внизу или выберите его через «или выберите файл». Звонок или эфир, записанный в Heardly, уже лежит в Истории, этот шаг не нужен.</span><span lang="en">Open the Heardly panel, drag the file into the zone at the bottom or pick it with “or choose file”. A call or stream you already recorded in Heardly is in History, so you can skip this step.</span></p>
+    <figure class="narrow" lang="ru"><img src="../docs/img/menubar-popup.png" alt="Попап Heardly: зона «Перетащите аудио/видео» внизу" loading="lazy"></figure>
+    <figure class="narrow" lang="en"><img src="../docs/img/menubar-popup-en.png" alt="The Heardly panel: the “Drag audio/video here” zone at the bottom" loading="lazy"></figure></li><li><b><span lang="ru">Откройте результат в «Файлы»</span><span lang="en">Open the result in Files</span></b>
+    <p><span lang="ru">Расшифровка появляется в Истории, в разделе «Файлы», с таймкодом у каждой реплики. В файле нет подписей «Я» и «Компьютер»: Heardly не знает, кто из гостей говорит.</span><span lang="en">The transcript appears in History under “Files”, with a timecode on every line. A file has no “Me” and “Computer” labels: Heardly does not know which guest is talking.</span></p>
+    <figure lang="ru"><img src="../docs/img/history-files.png" alt="История, раздел «Файлы»: расшифровка с таймкодами у каждой реплики" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/history-files-en.png" alt="History, the Files section: a transcript with a timecode on every line" loading="lazy"></figure></li><li><b><span lang="ru">Скопируйте текст с таймкодами</span><span lang="en">Copy the text with timecodes</span></b>
+    <p><span lang="ru">Нажмите «Экспорт», включите «С таймкодами», сохраните TXT и откройте его. Или в терминале: <code>heardly episode.mp3 -t -o episode.txt</code> (Pro или пробный период). <a href="../docs/export.html">Экспорт</a>.</span><span lang="en">Press Export, switch “With timecodes” on, save the TXT and open it. Or in the terminal: <code>heardly episode.mp3 -t -o episode.txt</code> (Pro or the trial). <a href="../docs/export.html">Export</a>.</span></p>
+    <figure lang="ru"><img src="../docs/img/export-panel.png" alt="Панель экспорта: формат TXT и переключатель «С таймкодами»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/export-panel-en.png" alt="The Export panel: the TXT format and the “With timecodes” switch" loading="lazy"></figure></li></ol>
+    <h2 id="clips"><span lang="ru">2. Найдите моменты для клипов</span><span lang="en">2. Find the clip moments</span></h2>
+    <p><span lang="ru">Вставьте текст в чат. Просите цитаты из расшифровки, чтобы крючок был вашими словами, а не пересказом.</span><span lang="en">Paste the text into the chat. Ask for quotes from the transcript, so the hook is in your own words and not a paraphrase.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Ниже расшифровка выпуска подкаста с таймкодами. Найди 5 моментов для коротких клипов по 40–90 секунд.
+Для каждого: начало и конец (таймкоды из текста), одна фраза-крючок, дословная цитата из расшифровки, почему момент сработает отдельно от выпуска.
+Цитируй дословно, ничего не переписывай и не додумывай.
+
+[вставьте расшифровку]</pre><pre lang="en">Below is a podcast episode transcript with timecodes. Find 5 moments for short clips of 40–90 seconds.
+For each: start and end (timecodes from the text), a one-line hook, a verbatim quote from the transcript, and why it works on its own.
+Quote verbatim, do not rewrite and do not make things up.
+
+[paste the transcript]</pre></div>
+    <figure lang="ru"><img src="img/podcast-to-posts-paste.png" alt="Расшифровка выпуска с таймкодами вставлена в чат вместе с запросом на пять клипов" loading="lazy"></figure>
+    <figure lang="en"><img src="img/podcast-to-posts-paste-en.png" alt="An episode transcript with timecodes pasted into a chat together with the request for five clips" loading="lazy"></figure>
+    <h2 id="posts"><span lang="ru">3. Соберите посты</span><span lang="en">3. Build the posts</span></h2>
+    <p><span lang="ru">Теперь по каждому моменту — текст для публикации. Держите голос автора: просите цитировать, а не пересказывать.</span><span lang="en">Now a publishable text for each moment. Keep the author's voice: ask the chat to quote, not to retell.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">По клипу 1 напиши: пост для Telegram до 700 знаков и начало треда из 4 постов.
+Мои слова бери дословно из расшифровки и ставь в кавычки. Не переписывай их своими. В конце — «Слушать с [таймкод]».</pre><pre lang="en">For clip 1 write: a Telegram post of up to 700 characters and the start of a 4-post thread.
+Take my words verbatim from the transcript and put them in quotation marks. Do not replace them with your own. End with “Listen from [timecode]”.</pre></div>
+    <figure lang="ru"><img src="img/podcast-to-posts-post.png" alt="Ответ чата: пост для Telegram и первый пост треда с цитатой из выпуска" loading="lazy"></figure>
+    <figure lang="en"><img src="img/podcast-to-posts-post-en.png" alt="The chat&#x27;s reply: a Telegram post and the first thread post with a quote from the episode" loading="lazy"></figure>
+    <h2 id="result"><span lang="ru">4. Что получится</span><span lang="en">4. What you get</span></h2>
+    <p><span lang="ru">Пример по часовому выпуску о продажах:</span><span lang="en">An example from a one-hour episode about sales:</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><h4>Момент 1 · <span class="tc">23:40–24:35</span></h4><ul><li><b>Крючок:</b> «Мы три года продавали не тем»</li><li><b>Цитата:</b> «Я посмотрел, кто остаётся после первого месяца, и это были совсем другие люди»</li><li><b>Почему сработает:</b> короткая история с поворотом, понятна без контекста выпуска</li></ul><h4>Момент 2 · <span class="tc">41:05–42:10</span></h4><ul><li><b>Крючок:</b> почему отказались от скидок</li><li><b>Цитата:</b> «Скидка приводила тех, кто уходил через месяц»</li></ul><h4>Момент 3 · <span class="tc">52:18–53:20</span></h4><ul><li><b>Крючок:</b> ошибка, которая стоила клиента</li></ul><p class="muted">… и ещё два момента с таймкодами</p></div><div lang="en"><h4>Moment 1 · <span class="tc">23:40–24:35</span></h4><ul><li><b>Hook:</b> “We sold to the wrong people for three years”</li><li><b>Quote:</b> “I looked at who is still around after the first month, and it was a completely different crowd”</li><li><b>Why it works:</b> a short story with a turn, clear without the context of the episode</li></ul><h4>Moment 2 · <span class="tc">41:05–42:10</span></h4><ul><li><b>Hook:</b> why we dropped discounts</li><li><b>Quote:</b> “A discount brought in people who left after a month”</li></ul><h4>Moment 3 · <span class="tc">52:18–53:20</span></h4><ul><li><b>Hook:</b> the mistake that cost us a client</li></ul><p class="muted">… and two more moments with timecodes</p></div></div>
+    <h2 id="next"><span lang="ru">5. Что спросить дальше</span><span lang="en">5. Follow-up prompts</span></h2>
+    <h3 id="next-quotes"><span lang="ru">Сверка цитат</span><span lang="en">Check the quotes</span></h3>
+    <p><span lang="ru">В посты стоит брать только то, что реально прозвучало. Попросите чат показать, где находится каждая цитата.</span><span lang="en">Only publish what was actually said. Ask the chat to show where each quote sits.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Для каждой цитаты в постах укажи таймкод строки, откуда она взята. Если дословного совпадения нет, так и напиши.</pre><pre lang="en">For every quote in the posts, give the timecode of the line it comes from. If there is no verbatim match, say so.</pre></div>
+    <h3 id="next-newsletter"><span lang="ru">Рассылка по выпуску</span><span lang="en">A newsletter for the episode</span></h3>
+    <p><span lang="ru">Из того же текста получается и письмо подписчикам.</span><span lang="en">The same text also gives you a newsletter.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Напиши письмо подписчикам про выпуск: тема, три главные мысли с моими цитатами, ссылка. Тон — как у меня в расшифровке.</pre><pre lang="en">Write a subscriber newsletter about the episode: subject line, three main ideas with my quotes, a link. Match the tone of my transcript.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-listen"><span lang="ru">Послушайте момент перед нарезкой</span><span lang="en">Listen to the moment before you cut</span></h3>
+    <p><span lang="ru">Чат видит только текст: тон, паузы и перебивания он не слышит. Прослушайте кусок и добавьте секунду-две по краям: таймкод реплики указывает на её начало.</span><span lang="en">The chat sees text only: it cannot hear tone, pauses or interruptions. Listen to the piece and add a second or two on each side: a line's timecode points to its start.</span></p>
+    <h3 id="tip-long"><span lang="ru">Длинный выпуск — по частям</span><span lang="en">Split a long episode</span></h3>
+    <p><span lang="ru">Часовой выпуск это сотни строк. Если чат обрезает ответ или теряется, вставляйте расшифровку по полчаса и просите по 2–3 момента с каждой части.</span><span lang="en">An hour-long episode is hundreds of lines. If the chat cuts the answer or loses the thread, paste the transcript in half-hour parts and ask for 2–3 moments from each.</span></p>
+    <h3 id="tip-voice"><span lang="ru">Гость не подписан</span><span lang="en">Guests are not labelled</span></h3>
+    <p><span lang="ru">В файле нет разметки говорящих. Если нужно знать, кто сказал, в терминале есть флаг <code>-s</code>: он разделяет голоса по звучанию (Pro). Иначе проверяйте автора цитаты по записи.</span><span lang="en">A file has no speaker labels. If you need to know who said what, the terminal has the <code>-s</code> flag, which separates voices by sound (Pro). Otherwise check the author of a quote against the recording.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук остаётся на Mac. Текст выпуска уходит провайдеру чата, в который вы его вставили. Если в записи гость говорил не для публики, спросите его до отправки. <a href="../docs/privacy.html">Приватность</a>.</span><span lang="en">Audio stays on your Mac. The episode text goes to the provider of the chat you paste it into. If a guest spoke off the record, ask before you send it. <a href="../docs/privacy.html">Privacy</a>.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="youtube-subtitles-chapters.html" data-cat="content" data-tools="files cli"><span class="uc-thumb"><img lang="ru" src="img/youtube-subtitles-chapters-thumb.png" alt="" loading="lazy"><img lang="en" src="img/youtube-subtitles-chapters-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Субтитры, главы и описание для видео на YouTube</span><span lang="en">Subtitles, chapters and a description for a YouTube video</span></b><span class="uc-meta"><span lang="ru">Контент</span><span lang="en">Content</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Терминал</span><span lang="en">Terminal</span></span></span></span></a><a class="uc-card" href="research-synthesis.html" data-cat="product" data-tools="files cli claude-code"><span class="uc-thumb"><img lang="ru" src="img/research-synthesis-thumb.png" alt="" loading="lazy"><img lang="en" src="img/research-synthesis-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Сводка по десяти интервью: боли по частоте и лучшие цитаты</span><span lang="en">A synthesis of ten interviews: pains by frequency and the best quotes</span></b><span class="uc-meta"><span lang="ru">Продукт и исследования</span><span lang="en">Product & research</span> · <span lang="ru">15 мин</span><span lang="en">15 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Терминал</span><span lang="en">Terminal</span></span><span class="uc-chip"><span lang="ru">Claude Code</span><span lang="en">Claude Code</span></span></span></span></a><a class="uc-card" href="brain-dump-to-plan.html" data-cat="everyday" data-tools="dictation"><span class="uc-thumb"><img lang="ru" src="img/brain-dump-to-plan-thumb.png" alt="" loading="lazy"><img lang="en" src="img/brain-dump-to-plan-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Из потока мыслей в план: наговорите, а чат разложит</span><span lang="en">From a brain dump to a plan: talk it out, let a chat sort it</span></b><span class="uc-meta"><span lang="ru">Каждый день</span><span lang="en">Everyday</span> · <span lang="ru">6 мин</span><span lang="en">6 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Диктовка</span><span lang="en">Dictation</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

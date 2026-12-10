@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .crm { background:#fff; margin:0; padding:20px 28px 24px; border-top:1px solid var(--line); font-size:14px; }
+  .crm .lb { font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--t3); font-weight:600; margin-bottom:8px; }
+  .crm .kv { display:grid; grid-template-columns:130px 1fr; gap:5px 12px; }
+  .crm .kv span:nth-child(odd) { color:var(--t3); }
+  .mail .bd { white-space:normal; }
+  .mail .bd p { margin:0 0 10px; }
+  .mail .bd ul { margin:4px 0 12px; padding-left:20px; } .mail .bd li { margin:3px 0; }
+  .chat .a .sec { background:#fff; border-radius:12px; box-shadow:0 0 0 1px var(--line-2); padding:12px 16px; margin:8px 0; font-size:14px; }
+  .chat .a .sec .lb { font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--t3); font-weight:600; margin-bottom:4px; }
+</style></head>
+<body>
+
+<!-- COVER: email draft + CRM note -->
+<div class="shot" data-name="follow-up-email-cover">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Новое письмо</div></div>
+    <div class="mail">
+      <div class="f"><span>Кому</span><span>anna@loskut.example</span></div>
+      <div class="f"><span>Тема</span><span><b>Итоги звонка и следующие шаги</b></span></div>
+      <div class="bd"><p>Анна, добрый день.</p>
+<p>Спасибо за разговор. Фиксирую, о чём договорились:</p>
+<ul><li>Начинаем с корзины на мобильных: сейчас она не открывается на iPhone.</li>
+<li>Я пришлю предложение с двумя вариантами до среды.</li>
+<li>С вашей стороны — выгрузка каталога от бухгалтера, к пятнице.</li></ul>
+<p>Один вопрос к нашей следующей встрече: кто, кроме вас, подтверждает бюджет?</p>
+<p>Марина</p></div>
+    </div>
+    <div class="crm"><div class="lb">Заметка в CRM</div>
+      <div class="kv"><span>Потребность</span><span>Корзина не работает на iPhone, теряются заказы</span>
+      <span>Бюджет</span><span>не назван</span>
+      <span>Следующий шаг</span><span>КП до среды, выгрузка каталога до пятницы</span></div></div>
+  </div>
+</div>
+<div class="shot" data-name="follow-up-email-cover-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">New message</div></div>
+    <div class="mail">
+      <div class="f"><span>To</span><span>anna@loskut.example</span></div>
+      <div class="f"><span>Subject</span><span><b>Call recap and next steps</b></span></div>
+      <div class="bd"><p>Hi Anna,</p>
+<p>Thanks for the conversation. Here is what we agreed:</p>
+<ul><li>We start with the mobile cart: it does not open on iPhones right now.</li>
+<li>I will send a proposal with two options by Wednesday.</li>
+<li>On your side: the catalogue export from your accountant, by Friday.</li></ul>
+<p>One question for our next meeting: who besides you signs off on the budget?</p>
+<p>Marina</p></div>
+    </div>
+    <div class="crm"><div class="lb">CRM note</div>
+      <div class="kv"><span>Need</span><span>Cart broken on iPhone, orders are lost</span>
+      <span>Budget</span><span>not named</span>
+      <span>Next step</span><span>Proposal by Wednesday, catalogue export by Friday</span></div></div>
+  </div>
+</div>
+
+<!-- STEP: the request in a chat -->
+<div class="shot" data-name="follow-up-email-ask">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:380px">
+      <div class="u ringed">@Heardly напиши follow-up по последнему звонку: итоги в трёх пунктах, кто что делает и к какому сроку, один вопрос на следующую встречу. И отдельно заметка для CRM.</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p>Готово. Письмо и заметка ниже, сроки взяты из расшифровки.</p>
+        <div class="sec"><div class="lb">Письмо</div>Тема: Итоги звонка и следующие шаги<br>Анна, добрый день. Спасибо за разговор. Фиксирую, о чём договорились…</div>
+        <div class="sec"><div class="lb">Заметка в CRM</div>Потребность: корзина не работает на iPhone · Бюджет: не назван…</div>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="follow-up-email-ask-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:380px">
+      <div class="u ringed">@Heardly write a follow-up for the last call: three takeaways, who does what by when, one question for the next meeting. And a separate note for my CRM.</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p>Done. The email and the note are below; the dates come from the transcript.</p>
+        <div class="sec"><div class="lb">Email</div>Subject: Call recap and next steps<br>Hi Anna, thanks for the conversation. Here is what we agreed…</div>
+        <div class="sec"><div class="lb">CRM note</div>Need: cart broken on iPhone · Budget: not named…</div>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP: check dates against the transcript -->
+<div class="shot" data-name="follow-up-email-check">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:300px">
+      <div class="u">Откуда срок «до среды»? Покажи реплику.</div>
+      <div class="a">
+        <p>Это сказали вы в <span class="tc">21:07</span>:</p>
+        <p class="quote ringed" style="display:inline-block">«Тогда я пришлю вам предложение с двумя вариантами до среды»</p>
+        <p style="margin-top:12px">Срок «к пятнице» для выгрузки назвала Анна в <span class="tc">22:31</span>.</p>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="follow-up-email-check-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:300px">
+      <div class="u">Where does “by Wednesday” come from? Show me the line.</div>
+      <div class="a">
+        <p>You said it at <span class="tc">21:07</span>:</p>
+        <p class="quote ringed" style="display:inline-block">“Then I’ll send you a proposal with two options by Wednesday”</p>
+        <p style="margin-top:12px">Anna named “by Friday” for the export at <span class="tc">22:31</span>.</p>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP: CRM via the user's own connector -->
+<div class="shot" data-name="follow-up-email-crm">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:300px">
+      <div class="u ringed">Положи эту заметку в карточку компании «Лоскут» в моей CRM</div>
+      <div class="tool"><b>Ваш CRM-коннектор</b> · create_note</div>
+      <div class="a"><p>Заметка добавлена в карточку «Лоскут». Письмо я не отправлял: оно осталось черновиком в этом чате.</p></div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="follow-up-email-crm-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:300px">
+      <div class="u ringed">Put this note on the Loskut company record in my CRM</div>
+      <div class="tool"><b>Your CRM connector</b> · create_note</div>
+      <div class="a"><p>The note is added to the Loskut record. I did not send the email: it stays a draft in this chat.</p></div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- THUMB -->
+<div class="shot thumb t-sales" data-name="follow-up-email-thumb">
+  <div class="u">Напиши follow-up по звонку</div>
+  <div class="a"><div class="lbl">Письмо · черновик</div><ul><li>Начинаем с корзины на мобильных</li><li>Предложение — до среды</li></ul></div>
+</div>
+<div class="shot thumb t-sales" data-name="follow-up-email-thumb-en">
+  <div class="u">Write a follow-up for the call</div>
+  <div class="a"><div class="lbl">Email · draft</div><ul><li>We start with the mobile cart</li><li>Proposal by Wednesday</li></ul></div>
+</div>
+</body></html>

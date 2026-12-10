@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Коммерческое предложение по звонку: словами клиента, с вашим прайсом — Heardly</title>
+<meta name="description" content="После discovery-звонка чат собирает предложение из слов клиента, цен из вашего прайса и подходящего кейса. Отдельным списком он называет то, чего не хватает: бюджет, решающего, сроки, а не придумывает.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Продажи</span><span lang="en">Sales</span></span><span><span lang="ru">15 мин</span><span lang="en">15 min</span></span><span class="uc-plan"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Коммерческое предложение по звонку: словами клиента, с вашим прайсом</span><span lang="en">A commercial proposal from a call: in the client’s words, with your price list</span></h1>
+    <p class="d-lede"><span lang="ru">После discovery-звонка чат собирает предложение из слов клиента, цен из вашего прайса и подходящего кейса. Отдельным списком он называет то, чего не хватает: бюджет, решающего, сроки, а не придумывает.</span><span lang="en">After a discovery call the chat builds a proposal from the client’s own words, the prices from your price list and a fitting case. In a separate list it names what is missing: the budget, the decision maker, the dates, instead of guessing.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/proposal-from-call-cover.png" alt="Коммерческое предложение по звонку: словами клиента, с вашим прайсом"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/proposal-from-call-cover-en.png" alt="A commercial proposal from a call: in the client’s words, with your price list"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Записанный в Heardly discovery-звонок с клиентом: где клиент рассказал о задаче, сроках и ограничениях.</span><span lang="en">A discovery call with the client recorded in Heardly, where the client described the task, the timing and the constraints.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Проект в Claude (или в ChatGPT) с файлами: ваш прайс и короткие описания кейсов. Файлы лежат в проекте, их читает чат, а не Heardly.</span><span lang="en">A project in Claude (or ChatGPT) with files: your price list and short case descriptions. The files live in the project and the chat reads them, not Heardly.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Heardly, подключённый к этому чату, и подписка Pro: чат читает последний звонок сам. Подключение — <a href="../docs/mcp.html">на странице про чаты</a>. Без Pro вставьте расшифровку из Истории («Копировать»).</span><span lang="en">Heardly connected to this chat and a Pro subscription: the chat reads the last call itself. Connecting is <a href="../docs/mcp.html">on the chats page</a>. Without Pro, paste the transcript from History (“Copy”).</span></span></li></ul>
+    <h2 id="prep"><span lang="ru">1. Один раз подготовьте проект</span><span lang="en">1. Prepare the project once</span></h2>
+    <p><span lang="ru">Создайте проект и загрузите в него файлы: прайс (цены и сроки пакетов), по файлу на кейс и, если есть, шаблон предложения. Это делается один раз, дальше каждое предложение собирается одним запросом.</span><span lang="en">Create a project and upload the files: a price list (package prices and timelines), one file per case and, if you have one, a proposal template. You do this once, after that each proposal is one prompt.</span></p>
+    <figure class="mid" lang="ru"><img src="img/proposal-from-call-files.png" alt="Проект в Claude с файлами: price.md, два файла кейсов и шаблон предложения" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/proposal-from-call-files-en.png" alt="A Claude project with files: price.md, two case files and a proposal template" loading="lazy"></figure>
+    <p><span lang="ru">Прайс должен быть простым текстом с цифрами. Вот пример, на котором строится разбор ниже:</span><span lang="en">The price list should be plain text with numbers. Here is the example this walkthrough uses:</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Пример файла price.md</span><span lang="en">Example price.md</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru"># Цены студии (пример)
+
+## Пакет «Базовый» — 90 000 ₽, 2 недели
+Исправление корзины и оформления заказа, ускорение мобильной версии.
+
+## Пакет «Стандарт» — 180 000 ₽, 4 недели
+Всё из «Базового» плюс новая карточка товара.
+
+## Условия
+Предоплата 50%. Правки по итогам — один круг входит в цену.</pre><pre lang="en"># Studio prices (example)
+
+## Basic package — $1,100, 2 weeks
+Cart and checkout fixes, a faster mobile version.
+
+## Standard package — $2,200, 4 weeks
+Everything in Basic plus a new product page.
+
+## Terms
+50% upfront. One round of revisions at the end is included.</pre></div>
+    <p><span lang="ru">В файлах кейсов хватит по пять-шесть строк: кто клиент, какая была задача, что сделали, что получилось. Только то, что можно показывать другим клиентам.</span><span lang="en">A case file needs five or six lines: who the client was, what the task was, what you did, what came out of it. Only what you are allowed to show other clients.</span></p>
+    <h2 id="call"><span lang="ru">2. Проведите звонок и спросите про главное</span><span lang="en">2. Run the call and ask about the essentials</span></h2>
+    <p><span lang="ru">Запишите звонок, как обычно: «Микрофон» и «Звук приложений», «Режим реального времени». Предупредите клиента о записи. Чем больше клиент скажет своими словами, тем лучше предложение. Четыре вещи стоит выяснить прямо на звонке, иначе они попадут в список «чего не хватает»:</span><span lang="en">Record the call as usual: “Microphone” and “App Audio”, “Real-time mode”. Tell the client you are recording. The more the client says in their own words, the better the proposal. Four things are worth asking about during the call, otherwise they will land in the “what is missing” list:</span></p>
+    <ul><li><span lang="ru">Задача и что для клиента изменится, когда она решена.</span><span lang="en">The task and what changes for the client once it is solved.</span></li><li><span lang="ru">Срок и причина срока.</span><span lang="en">The deadline and the reason for it.</span></li><li><span lang="ru">Бюджет или хотя бы вилка.</span><span lang="en">The budget, or at least a range.</span></li><li><span lang="ru">Кто принимает решение и кто ещё участвует.</span><span lang="en">Who decides and who else is involved.</span></li></ul>
+    <h2 id="ask"><span lang="ru">3. Попросите предложение</span><span lang="en">3. Ask for the proposal</span></h2>
+    <p><span lang="ru">Откройте чат внутри проекта сразу после звонка и отправьте запрос. Правила в нём главные: цены только из прайса, слова клиента с таймкодами, а пробелы отдельным списком.</span><span lang="en">Open a chat inside the project right after the call and send the prompt. The rules in it are the point: prices only from the price list, the client’s words with timecodes, and the gaps in a separate list.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly сделай коммерческое предложение по последнему звонку.
+
+Структура:
+1. Задача клиента его словами: 2–3 цитаты с таймкодами.
+2. Что предлагаем: 2 пакета из price.md под названные клиентом задачу и срок.
+3. Стоимость и сроки: только цифры из price.md.
+4. Один подходящий кейс из файлов проекта.
+5. Ответы на возражения, которые прозвучали на звонке.
+6. Следующий шаг с датой.
+
+Правила: цен, сроков и результатов кейсов, которых нет в price.md и в файлах кейсов, не придумывай. Имена и цифры клиента бери только из звонка. Отдельным списком «Чего не хватает для предложения» назови то, что клиент не сказал: бюджет, кто решает, сроки, критерии успеха. Лучше пустое место, чем догадка.</pre><pre lang="en">@Heardly make a commercial proposal from the last call.
+
+Structure:
+1. The client’s task in their own words: 2–3 quotes with timecodes.
+2. What we propose: 2 packages from price.md that fit the task and the deadline the client named.
+3. Price and timing: only the numbers from price.md.
+4. One fitting case from the project files.
+5. Answers to the objections that came up on the call.
+6. The next step with a date.
+
+Rules: do not invent prices, dates or case results that are not in price.md or the case files. Take the client’s names and numbers only from the call. In a separate list called “What is missing for the proposal” name what the client did not say: the budget, who decides, the dates, the success criteria. A gap is better than a guess.</pre></div>
+    <figure lang="ru"><img src="img/proposal-from-call-ask.png" alt="Запрос на предложение в чате проекта и ответ со списком источников и пробелов" loading="lazy"></figure>
+    <figure lang="en"><img src="img/proposal-from-call-ask-en.png" alt="A proposal request in the project chat and a reply with a list of sources and gaps" loading="lazy"></figure>
+    <h2 id="check"><span lang="ru">4. Проверьте цитаты и цифры</span><span lang="en">4. Check the quotes and the numbers</span></h2>
+    <p><span lang="ru">Предложение уйдёт клиенту под вашим именем, поэтому проверьте две вещи. Цитаты: попросите показать реплику вокруг таймкода, чтобы цитата не потеряла смысл. Цены: сверьте их с файлом, чат мог взять не тот пакет.</span><span lang="en">The proposal goes to the client under your name, so check two things. The quotes: ask to see the lines around a timecode so a quote does not lose its meaning. The prices: compare them with the file, the chat may have picked the wrong package.</span></p>
+    <figure class="mid" lang="ru"><img src="img/proposal-from-call-check.png" alt="Чат показывает реплику клиента на 06:41 с вопросом до неё и после" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/proposal-from-call-check-en.png" alt="The chat shows the client’s line at 06:41 with the question before it and after it" loading="lazy"></figure>
+    <p><span lang="ru">Затем закройте пробелы. Бюджет и решающего спросите у клиента отдельным письмом или в начале следующего звонка, не в самом предложении.</span><span lang="en">Then close the gaps. Ask the client about the budget and the decision maker in a separate email or at the start of the next call, not inside the proposal itself.</span></p>
+    <h2 id="result"><span lang="ru">5. Что получится</span><span lang="en">5. What you get</span></h2>
+    <p><span lang="ru">Пример по звонку с интернет-магазином «Лоскут» (вымышленный клиент). Цифры взяты из примера price.md выше.</span><span lang="en">An example from a call with an online store called Loskut (a fictional client). The numbers come from the example price.md above.</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><h4>Ваша задача вашими словами</h4><ul><li>«На айфонах корзина просто не открывается, и люди уходят» <span class="tc">06:41</span></li><li>«Хотим успеть до весенней распродажи в марте» <span class="tc">09:12</span></li></ul><h4>Что предлагаем</h4><ul><li><b>Базовый</b>: исправление корзины и ускорение мобильной версии. 2 недели, 90 000 ₽</li><li><b>Стандарт</b>: всё из «Базового» и новая карточка товара. 4 недели, 180 000 ₽</li></ul><h4>Похожий кейс</h4><p>Магазин товаров для дома: после правок корзины на мобильных оформление заказа стало проходить без ошибок.</p><h4>Следующий шаг</h4><p>Согласовать пакет и срок на созвоне в четверг.</p><h4>Чего не хватает для предложения</h4><ul><li>Бюджет не назвали: два пакета даны без привязки к сумме</li><li>Не ясно, кто принимает решение, кроме Анны</li><li>Критерий успеха не обсуждали</li></ul></div><div lang="en"><h4>Your task in your own words</h4><ul><li>“On iPhones the cart just won’t open, and people leave” <span class="tc">06:41</span></li><li>“We want to be ready before the spring sale in March” <span class="tc">09:12</span></li></ul><h4>What we propose</h4><ul><li><b>Basic</b>: cart fix and a faster mobile version. 2 weeks, $1,100</li><li><b>Standard</b>: everything in Basic plus a new product page. 4 weeks, $2,200</li></ul><h4>A similar case</h4><p>A home goods store: after the mobile cart fixes, checkout stopped failing.</p><h4>Next step</h4><p>Agree on the package and the timing on a call on Thursday.</p><h4>What is missing for the proposal</h4><ul><li>No budget was named: the two packages are not tied to an amount</li><li>It is unclear who else decides besides Anna</li><li>Success criteria were not discussed</li></ul></div></div>
+    <h2 id="next"><span lang="ru">6. Что спросить дальше</span><span lang="en">6. Follow-up prompts</span></h2>
+    <h3 id="next-q"><span lang="ru">Письмо с вопросами клиенту</span><span lang="en">An email with questions for the client</span></h3>
+    <p><span lang="ru">Пробелы из списка превращаются в короткое письмо, которое вы отправляете вместе с предложением или до него.</span><span lang="en">The gaps from the list turn into a short email that you send with the proposal or before it.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Напиши клиенту короткое письмо с тремя вопросами из списка «Чего не хватает». Вежливо, без давления, одним абзацем.</pre><pre lang="en">Write the client a short email with three questions from the “What is missing” list. Polite, no pressure, one paragraph.</pre></div>
+    <h3 id="next-short"><span lang="ru">Версия на одну страницу</span><span lang="en">A one-page version</span></h3>
+    <p><span lang="ru">Некоторым клиентам нужен не документ, а сообщение.</span><span lang="en">Some clients want a message, not a document.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Сожми предложение до сообщения в мессенджер: 6–8 строк, цитата клиента в начале, цена пакета, следующий шаг.</pre><pre lang="en">Shrink the proposal into a messenger message: 6–8 lines, the client’s quote first, the package price, the next step.</pre></div>
+    <p><span lang="ru">Письмо с итогами звонка — в разборе <a href="follow-up-email.html">«Письмо клиенту и заметка в CRM через пять минут после звонка»</a>.</span><span lang="en">The email with the call recap is in <a href="follow-up-email.html">“A follow-up email and a CRM note five minutes after the call”</a>.</span></p>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-files"><span lang="ru">Прайс и кейсы читает чат, не Heardly</span><span lang="en">The chat reads the price list and cases, not Heardly</span></h3>
+    <p><span lang="ru">Heardly отдаёт чату только текст звонка. Файлы проекта чат берёт из Claude или ChatGPT. Если цена изменилась, поправьте файл в проекте, а не запрос.</span><span lang="en">Heardly gives the chat only the call text. The chat takes the project files from Claude or ChatGPT. When a price changes, edit the file in the project, not the prompt.</span></p>
+    <h3 id="tip-fill"><span lang="ru">Пустое место честнее догадки</span><span lang="en">A gap is more honest than a guess</span></h3>
+    <p><span lang="ru">Чат может «додумать» бюджет или решающего, если не запретить. Строка «лучше пустое место, чем догадка» и отдельный список пробелов — защита от цены, которую клиент не называл. Всё равно прочитайте предложение целиком перед отправкой.</span><span lang="en">A chat may “fill in” a budget or a decision maker if you do not forbid it. The “a gap is better than a guess” line and a separate gap list guard against a number the client never said. Still read the whole proposal before sending.</span></p>
+    <h3 id="tip-voices"><span lang="ru">Один микрофон на нескольких клиентов</span><span lang="en">One microphone for several client people</span></h3>
+    <p><span lang="ru">Heardly размечает реплики по источнику звука, не по голосу: если рядом с вами говорят двое, обе реплики окажутся под «Я». В звонке по сети клиенты идут под «Компьютер». Кто из них что сказал, чат определит только по обращениям, поэтому на звонке называйте людей по имени.</span><span lang="en">Heardly labels lines by the source of the sound, not by voice: if two people speak next to you, both lines land under “Me”. In an online call the client’s side comes under “Computer”. The chat can only tell who said what from how people address each other, so use first names on the call.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук не покидает Mac. Текст звонка уходит на сервер-посредник Heardly и в подключённый чат, а файлы проекта — к провайдеру чата. Для клиентов под NDA выключите «Живой звонок в чатах» и проверьте условия вашего чата. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.</span><span lang="en">Audio never leaves your Mac. The call text goes to the Heardly relay and the connected chat, and the project files go to the chat provider. For clients under NDA turn “Live call in chats” off and check your chat’s terms. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="follow-up-email.html" data-cat="sales" data-tools="chat"><span class="uc-thumb"><img lang="ru" src="img/follow-up-email-thumb.png" alt="" loading="lazy"><img lang="en" src="img/follow-up-email-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Письмо клиенту и заметка в CRM через пять минут после звонка</span><span lang="en">A follow-up email and a CRM note five minutes after the call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="sales-copilot.html" data-cat="sales" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/sales-copilot-thumb.png" alt="" loading="lazy"><img lang="en" src="img/sales-copilot-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Подсказки по скрипту продаж во время звонка</span><span lang="en">Script-based hints during a sales call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="meeting-summary.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/meeting-summary-thumb.png" alt="" loading="lazy"><img lang="en" src="img/meeting-summary-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

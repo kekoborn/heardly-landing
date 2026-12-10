@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Письмо клиенту и заметка в CRM через пять минут после звонка — Heardly</title>
+<meta name="description" content="Звонок закончился, чат уже прочитал его: он пишет письмо с договорённостями и сроками и отдельную заметку для CRM. Вам остаётся проверить и отправить.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Продажи</span><span lang="en">Sales</span></span><span><span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-plan"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Письмо клиенту и заметка в CRM через пять минут после звонка</span><span lang="en">A follow-up email and a CRM note five minutes after the call</span></h1>
+    <p class="d-lede"><span lang="ru">Звонок закончился, чат уже прочитал его: он пишет письмо с договорённостями и сроками и отдельную заметку для CRM. Вам остаётся проверить и отправить.</span><span lang="en">The call has ended and the chat has already read it: it writes an email with the agreements and dates and a separate note for your CRM. You only check and send.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/follow-up-email-cover.png" alt="Письмо клиенту и заметка в CRM через пять минут после звонка"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/follow-up-email-cover-en.png" alt="A follow-up email and a CRM note five minutes after the call"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Записанный в Heardly звонок и любой ИИ-чат. Без Pro расшифровку вставляют в чат сами, это описано в шаге 2.</span><span lang="en">A call recorded in Heardly and any AI chat. Without Pro you paste the transcript into the chat yourself, as described in step 2.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Heardly, подключённый к Claude или ChatGPT: чат сам читает последний звонок. Подключение — <a href="../docs/mcp.html">на странице про чаты</a>.</span><span lang="en">Heardly connected to Claude or ChatGPT: the chat reads the last call itself. Connecting is <a href="../docs/mcp.html">on the chats page</a>.</span></span></li><li class="k-opt"><span class="uc-k"><span lang="ru">По желанию</span><span lang="en">Optional</span></span><span class="uc-v"><span lang="ru">Для записи заметки прямо в CRM: коннектор вашей CRM, добавленный в самом чате. У Heardly своей синхронизации с CRM нет.</span><span lang="en">To save the note straight into your CRM: your CRM’s connector added in the chat itself. Heardly has no CRM sync of its own.</span></span></li><li class="k-opt"><span class="uc-k"><span lang="ru">По желанию</span><span lang="en">Optional</span></span><span class="uc-v"><span lang="ru">Пара ваших прошлых писем, чтобы чат повторил ваш тон.</span><span lang="en">A couple of your earlier emails so the chat copies your tone.</span></span></li></ul>
+    <h2 id="get"><span lang="ru">1. Остановите запись и дайте чату звонок</span><span lang="en">1. Stop the recording and give the chat the call</span></h2>
+    <p><span lang="ru">Нажмите «Стоп». Запись сразу сохранится в Историю, в раздел «Звонки и встречи». Чат получит текст двумя способами.</span><span lang="en">Press Stop. The recording is saved to History under “Calls and meetings” right away. The chat can get the text in two ways.</span></p>
+    <h3 id="get-paste"><span lang="ru">Вариант А. Вставить расшифровку</span><span lang="en">Option A. Paste the transcript</span></h3>
+    <p><span lang="ru">Откройте запись в Истории, нажмите «Копировать» и вставьте текст в чат вместе с запросом из шага 2. Работает в любом чате.</span><span lang="en">Open the recording in History, press Copy and paste the text into a chat together with the prompt from step 2. Works in any chat.</span></p>
+    <figure lang="ru"><img src="../docs/img/history-calls.png" alt="История, раздел «Звонки и встречи»: запись звонка с расшифровкой и кнопкой «Копировать»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/history-calls-en.png" alt="History, Calls and meetings: a call recording with a transcript and the Copy button" loading="lazy"></figure>
+    <h3 id="get-mcp"><span lang="ru">Вариант Б. Чат читает звонок сам</span><span lang="en">Option B. The chat reads the call itself</span></h3>
+    <p><span lang="ru">Если Heardly подключён к чату, текст копировать не нужно: напишите <code>@Heardly</code> и запрос. Чат помнит три последних звонка.</span><span lang="en">If Heardly is connected to the chat, there is nothing to copy: type <code>@Heardly</code> and the prompt. The chat keeps the last three calls.</span></p>
+    <h2 id="ask"><span lang="ru">2. Попросите письмо и заметку</span><span lang="en">2. Ask for the email and the note</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Отправьте запрос</span><span lang="en">Send the prompt</span></b>
+    <p><span lang="ru">Чем конкретнее структура, тем меньше правок. Попросите письмо и заметку отдельно: у них разные читатели.</span><span lang="en">The more specific the structure, the fewer the edits. Ask for the email and the note separately: they have different readers.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly напиши follow-up по последнему звонку.
+
+Письмо клиенту: тема, обращение по имени, итоги в трёх пунктах, кто что делает и к какому сроку, один вопрос на следующую встречу. Коротко, без вступлений, на «вы».
+Заметка для CRM: потребность, бюджет, срок решения, кто принимает решение, возражения, следующий шаг с датой.
+
+Имена, цифры и сроки бери только из звонка. Чего клиент не назвал, пиши «не названо».</pre><pre lang="en">@Heardly write a follow-up for the last call.
+
+Email to the client: subject line, greeting by name, three takeaways, who does what by when, one question for the next meeting. Short, no preamble, polite and direct.
+CRM note: need, budget, decision date, who decides, objections, next step with a date.
+
+Take names, numbers and dates only from the call. Where the client did not say, write “not named”.</pre></div>
+    <figure lang="ru"><img src="img/follow-up-email-ask.png" alt="Запрос на письмо и заметку в чате с Heardly и ответ с двумя блоками: письмо и заметка в CRM" loading="lazy"></figure>
+    <figure lang="en"><img src="img/follow-up-email-ask-en.png" alt="A request for an email and a note in a chat with Heardly, and a reply with two blocks: the email and the CRM note" loading="lazy"></figure></li><li><b><span lang="ru">Добавьте свой тон</span><span lang="en">Add your tone</span></b>
+    <p><span lang="ru">Если письмо звучит не как вы, вставьте в чат два-три своих прошлых письма. Это текст из вашей почты, и он уйдёт в чат, поэтому берите письма без чужих данных.</span><span lang="en">If the email does not sound like you, paste two or three of your earlier emails into the chat. That text comes from your mail and goes to the chat, so pick emails without other people’s data.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Перепиши письмо в моём тоне. Вот три моих прошлых письма:
+
+[вставьте письма]</pre><pre lang="en">Rewrite the email in my tone. Here are three of my earlier emails:
+
+[paste the emails]</pre></div></li></ol>
+    <h2 id="check"><span lang="ru">3. Проверьте сроки и отправьте</span><span lang="en">3. Check the dates and send</span></h2>
+    <p><span lang="ru">Письмо обещает сроки от вашего имени, поэтому сверьте их со звонком. Попросите чат показать реплику, откуда взят срок: рядом будет время, и по нему запись легко открыть в Истории.</span><span lang="en">The email promises dates in your name, so check them against the call. Ask the chat to show the line a date came from: it comes with a time, and the time lets you find it in History.</span></p>
+    <figure class="mid" lang="ru"><img src="img/follow-up-email-check.png" alt="Чат показывает реплику с таймкодом, откуда взят срок «до среды»" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/follow-up-email-check-en.png" alt="The chat shows the line with a timecode that the “by Wednesday” date came from" loading="lazy"></figure>
+    <p><span lang="ru">Heardly и чат письмо не отправляют. Скопируйте текст в свою почту, поправьте и отправьте сами. Если в чате подключена ваша почта, можно попросить создать черновик, но и тогда читайте его перед отправкой.</span><span lang="en">Neither Heardly nor the chat sends the email. Copy the text into your mail, adjust it and send it yourself. If your mail is connected in the chat you can ask for a draft, but still read it before sending.</span></p>
+    <h2 id="crm"><span lang="ru">4. Положите заметку в CRM</span><span lang="en">4. Put the note in your CRM</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Через копирование</span><span lang="en">By copying</span></b>
+    <p><span lang="ru">Самый простой путь: скопируйте заметку из чата и вставьте в карточку клиента. Он работает с любой CRM и с таблицей.</span><span lang="en">The simplest way: copy the note from the chat and paste it into the client’s record. It works with any CRM and with a spreadsheet.</span></p></li><li><b><span lang="ru">Через ваш коннектор</span><span lang="en">Through your own connector</span></b>
+    <p><span lang="ru">Если в Claude или ChatGPT вы сами подключили коннектор своей CRM, чат запишет заметку в карточку. Это работа вашего коннектора, не Heardly: что он умеет и какие права просит, смотрите в его настройках. Чат обычно спрашивает разрешение на запись, и запрос стоит прочитать.</span><span lang="en">If you have connected your CRM’s connector in Claude or ChatGPT yourself, the chat can write the note to the record. That is your connector’s work, not Heardly’s: what it can do and which permissions it asks for are in its settings. The chat usually asks for permission to write, and the request is worth reading.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Положи заметку для CRM в карточку компании «Лоскут». Если такой карточки нет, ничего не создавай и скажи мне.</pre><pre lang="en">Put the CRM note on the Loskut company record. If there is no such record, create nothing and tell me.</pre></div>
+    <figure class="mid" lang="ru"><img src="img/follow-up-email-crm.png" alt="Чат записывает заметку в карточку компании через коннектор CRM и сообщает, что письмо осталось черновиком" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/follow-up-email-crm-en.png" alt="The chat writes the note to the company record through a CRM connector and says the email stayed a draft" loading="lazy"></figure></li></ol>
+    <h2 id="result"><span lang="ru">5. Что получится</span><span lang="en">5. What you get</span></h2>
+    <p><span lang="ru">Пример по звонку с интернет-магазином «Лоскут» (вымышленный клиент):</span><span lang="en">An example from a call with an online store called Loskut (a fictional client):</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><h4>Письмо</h4><p><b>Тема:</b> Итоги звонка и следующие шаги</p><p>Анна, добрый день. Спасибо за разговор. Фиксирую, о чём договорились:</p><ul><li>Начинаем с корзины на мобильных: сейчас она не открывается на iPhone <span class="tc">06:41</span></li><li>Я пришлю предложение с двумя вариантами до среды <span class="tc">21:07</span></li><li>С вашей стороны: выгрузка каталога от бухгалтера, к пятнице <span class="tc">22:31</span></li></ul><p>Один вопрос к нашей следующей встрече: кто, кроме вас, подтверждает бюджет?</p><h4>Заметка в CRM</h4><ul><li><b>Потребность:</b> корзина не работает на iPhone, теряются заказы</li><li><b>Бюджет:</b> не назван</li><li><b>Кто решает:</b> не названо</li><li><b>Возражения:</b> нет</li><li><b>Следующий шаг:</b> предложение до среды, выгрузка каталога до пятницы</li></ul></div><div lang="en"><h4>Email</h4><p><b>Subject:</b> Call recap and next steps</p><p>Hi Anna, thanks for the conversation. Here is what we agreed:</p><ul><li>We start with the mobile cart: it does not open on iPhones right now <span class="tc">06:41</span></li><li>I will send a proposal with two options by Wednesday <span class="tc">21:07</span></li><li>On your side: the catalogue export from your accountant, by Friday <span class="tc">22:31</span></li></ul><p>One question for our next meeting: who besides you signs off on the budget?</p><h4>CRM note</h4><ul><li><b>Need:</b> cart broken on iPhone, orders are lost</li><li><b>Budget:</b> not named</li><li><b>Decision maker:</b> not named</li><li><b>Objections:</b> none</li><li><b>Next step:</b> proposal by Wednesday, catalogue export by Friday</li></ul></div></div>
+    <h2 id="next"><span lang="ru">6. Что спросить дальше</span><span lang="en">6. Follow-up prompts</span></h2>
+    <h3 id="next-short"><span lang="ru">Короче и мягче</span><span lang="en">Shorter and softer</span></h3>
+    <p><span lang="ru">Первый вариант почти всегда можно ужать.</span><span lang="en">The first version can almost always be tightened.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Сократи письмо вдвое, оставь только договорённости и срок. Тон мягче, без «фиксирую».</pre><pre lang="en">Cut the email in half, keep only the agreements and the date. Softer tone, no “as agreed”.</pre></div>
+    <h3 id="next-promises"><span lang="ru">Что я пообещал</span><span lang="en">What I promised</span></h3>
+    <p><span lang="ru">Перед отправкой проверьте, что в письме не потеряно ни одного вашего обещания.</span><span lang="en">Before sending, check that none of your promises got lost from the email.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Какие обещания дал я на этом звонке? Список с цитатой и временем реплики. Есть ли среди них то, чего нет в письме?</pre><pre lang="en">What promises did I make on this call? A list with a quote and the time of each line. Is anything missing from the email?</pre></div>
+    <h3 id="next-proposal"><span lang="ru">Перейти к предложению</span><span lang="en">Move on to a proposal</span></h3>
+    <p><span lang="ru">Если клиент ждёт цифр, предложение собирается из того же звонка. Об этом — <a href="proposal-from-call.html">отдельный разбор</a>.</span><span lang="en">If the client is waiting for numbers, a proposal can be built from the same call. That has <a href="proposal-from-call.html">its own walkthrough</a>.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Сделай из этого звонка коммерческое предложение. Цены только из price.md.</pre><pre lang="en">Make a commercial proposal from this call. Prices only from price.md.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-names"><span lang="ru">Имя клиента вы знаете, Heardly нет</span><span lang="en">You know the client’s name, Heardly does not</span></h3>
+    <p><span lang="ru">Heardly подписывает реплики по источнику звука: «Я» — микрофон, «Компьютер» — собеседники. Имена и название компании чат берёт из того, что прозвучало на звонке. Если клиента не назвали по имени, напишите его в запросе: «клиент — Анна, магазин Лоскут».</span><span lang="en">Heardly labels lines by the source of the sound: “Me” is the microphone, “Computer” is everyone else. The chat takes names and the company from what was said on the call. If the client was never named, put it in the prompt: “the client is Anna, the Loskut store”.</span></p>
+    <h3 id="tip-empty"><span lang="ru">Пусть пишет «не названо»</span><span lang="en">Let it write “not named”</span></h3>
+    <p><span lang="ru">Если не запретить додумывать, чат может «вспомнить» бюджет или срок, которых не было. Фраза «чего клиент не назвал, пиши „не названо“» из запроса выше защищает от этого, и такие пустые поля становятся вопросами к следующему звонку.</span><span lang="en">If you do not forbid guessing, a chat may “remember” a budget or a date that never came up. The “where the client did not say, write ‘not named’” line from the prompt above guards against it, and those empty fields become questions for the next call.</span></p>
+    <h3 id="tip-crm"><span lang="ru">CRM и почта — не часть Heardly</span><span lang="en">CRM and mail are not part of Heardly</span></h3>
+    <p><span lang="ru">Heardly ничего не пишет в CRM и не отправляет писем, не знает ваш календарь и участников. Всё это делают коннекторы, которые вы подключили в чате сами. Без них путь один: копировать и вставлять.</span><span lang="en">Heardly writes nothing into a CRM, sends no emails and does not know your calendar or participants. All of that is done by connectors you added in the chat yourself. Without them the path is copy and paste.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук не покидает Mac. В варианте А текст звонка уходит туда, куда вы его вставили: к провайдеру чата. В варианте Б его раз в одну-две секунды получает сервер-посредник Heardly и подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>. Предупредите собеседника, что ведёте запись.</span><span lang="en">Audio never leaves your Mac. In option A the call text goes where you paste it: to the chat provider. In option B the Heardly relay and the connected chat receive it every second or two. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>. Tell the other person you are recording.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="meeting-summary.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/meeting-summary-thumb.png" alt="" loading="lazy"><img lang="en" src="img/meeting-summary-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="proposal-from-call.html" data-cat="sales" data-tools="chat"><span class="uc-thumb"><img lang="ru" src="img/proposal-from-call-thumb.png" alt="" loading="lazy"><img lang="en" src="img/proposal-from-call-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Коммерческое предложение по звонку: словами клиента, с вашим прайсом</span><span lang="en">A commercial proposal from a call: in the client’s words, with your price list</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">15 мин</span><span lang="en">15 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="sales-copilot.html" data-cat="sales" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/sales-copilot-thumb.png" alt="" loading="lazy"><img lang="en" src="img/sales-copilot-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Подсказки по скрипту продаж во время звонка</span><span lang="en">Script-based hints during a sales call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>
