@@ -9,6 +9,10 @@
 """
 import html
 import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "scripts"))
+import seo_ld  # noqa: E402
 
 OUT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://heardly.pro"
@@ -247,7 +251,7 @@ HEAD = """<!doctype html>
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../docs/docs.css">
-<style>
+{ld}<style>
 .vs-main {{ max-width: 980px; margin: 0 auto; }}
 .vs-main .ref {{ max-width: 980px; }}
 .vs-main .ref td:first-child {{ white-space: normal; width: 17%; }}
@@ -299,7 +303,9 @@ def page(c):
         f"<tr><td>{bi(*label)}</td><td>{H[k]}</td><td>{c['cells'][k]}</td></tr>" for k, label in ROWS)
     src = " ".join(f'<a href="{u}" rel="noopener" target="_blank">{html.escape(t)}</a>' for u, t in c["sources"])
     head = HEAD.format(title_ru=esc(c["title_ru"]), title_en=esc(c["title_en"]), desc_ru=esc(c["desc_ru"]), desc_en=esc(c["desc_en"]),
-                       canon=c["slug"] + ".html", base=BASE, dl=DL)
+                       canon=c["slug"] + ".html", base=BASE, dl=DL,
+                       ld=seo_ld.block(seo_ld.breadcrumbs([("Главная", "Home", "/"), ("Сравнения", "Compare", "/vs/"), (c["title_ru"], c["title_en"], "/vs/" + c["slug"] + ".html")]),
+                                       seo_ld.article("/vs/" + c["slug"] + ".html", c["title_ru"], c["title_en"], c["desc_ru"], c["desc_en"], kind="Article")))
     n = c["name"]
     main = f"""
 <div class="d-shell" style="display:block">
@@ -346,7 +352,8 @@ def hub():
     t_ru, t_en = "Сравнения Heardly с другими приложениями", "Heardly compared with other apps"
     d_ru = "Heardly в сравнении с MacWhisper, Superwhisper и Wispr Flow: платформы, где обрабатывается звук, русский язык, цены. Только данные с официальных сайтов."
     d_en = "Heardly compared with MacWhisper, Superwhisper and Wispr Flow: platforms, where audio is processed, Russian, prices. Official-site data only."
-    head = HEAD.format(title_ru=t_ru, title_en=t_en, desc_ru=esc(d_ru), desc_en=esc(d_en), canon="", base=BASE, dl=DL)
+    head = HEAD.format(title_ru=t_ru, title_en=t_en, desc_ru=esc(d_ru), desc_en=esc(d_en), canon="", base=BASE, dl=DL,
+                       ld=seo_ld.block(seo_ld.breadcrumbs([("Главная", "Home", "/"), ("Сравнения", "Compare", "/vs/")])))
     cards = ""
     blurbs = {
         "macwhisper": ("Файлы, модели на выбор, разовая оплата.", "Files, a choice of models, a one-time price."),

@@ -220,9 +220,12 @@ def jsonld_lang(s, lang):
         def walk(x):
             if isinstance(x, dict):
                 for k, v in list(x.items()):
-                    if k == "description" and isinstance(v, str) and "|||" in v:
+                    if isinstance(v, str) and "|||" in v:
                         en, ru = [t.strip() for t in v.split("|||", 1)]
                         x[k] = en if lang == "en" else ru
+                    elif isinstance(v, str) and v.startswith("loc:"):
+                        path = v[4:]
+                        x[k] = BASE + (en_of(path) if lang == "en" else path)
                     elif k == "inLanguage" and isinstance(v, list):
                         x[k] = lang
                     else:

@@ -17,6 +17,9 @@ OUT = pathlib.Path(
     os.environ.get("HEARDLY_DOCS_OUT", pathlib.Path(__file__).resolve().parent.parent)
 ).resolve()
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "scripts"))
+import seo_ld  # noqa: E402
+
 SHELL = """<!doctype html>
 <html lang="ru" data-lang="ru">
 <head>
@@ -43,7 +46,7 @@ SHELL = """<!doctype html>
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="stylesheet" href="docs.css">
-</head>
+{ld}</head>
 <body>
 
 <header class="d-header">
@@ -148,6 +151,17 @@ def bilingual_figures(body: str, slug: str) -> str:
     return FIGURE.sub(pair, body)
 
 
+def ld_for(slug, p):
+    path = "/docs/" + slug + ".html"
+    crumbs = [("Главная", "Home", "/"), ("Документация", "Docs", "/docs/")]
+    if slug != "index":
+        crumbs.append((p["title_ru"], p["title_en"], path))
+    objs = [seo_ld.breadcrumbs(crumbs)]
+    if slug != "index":
+        objs.append(seo_ld.article(path, p["title_ru"], p["title_en"], p["lede_ru"], p["lede_en"]))
+    return seo_ld.block(*objs)
+
+
 def build(pages):
     OUT.mkdir(parents=True, exist_ok=True)
     for slug, p in pages.items():
@@ -160,6 +174,7 @@ def build(pages):
             lede_ru=p["lede_ru"], lede_en=p["lede_en"],
             group_ru=p["group_ru"], group_en=p["group_en"],
             body=p["body"].rstrip() + "\n",
+            ld=ld_for(slug, p),
         )
         (OUT / f"{slug}.html").write_text(html, encoding="utf-8")
         print("wrote", slug + ".html")
