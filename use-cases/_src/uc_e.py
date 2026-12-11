@@ -351,8 +351,8 @@ PAGES["lecture-notes"] = {
 PAGES["private-conversations"] = {
     "title_ru": "Записать закрытую консультацию и ничего не выпустить из Mac",
     "title_en": "Record a confidential session and keep it on your Mac",
-    "lede_ru": "Для юриста, психолога, врача или проекта под NDA: Heardly работает без интернета, чаты выключены, расшифровки лежат обычными файлами у вас на Mac. Если ИИ всё же нужен, имена и суммы вы заменяете до вставки сами.",
-    "lede_en": "For a lawyer, therapist, doctor or an NDA project: Heardly works without the internet, chats are off, and transcripts are plain files on your Mac. If you still want an AI, you replace names and amounts yourself before pasting.",
+    "lede_ru": "Для юриста, психолога, врача или проекта под NDA: Heardly работает без интернета и сам никуда не отправляет ни звук, ни текст: расшифровки лежат обычными файлами у вас на Mac. Если ИИ всё же нужен, имена и суммы вы заменяете до вставки сами.",
+    "lede_en": "For a lawyer, therapist, doctor or an NDA project: Heardly works without the internet and sends neither audio nor text anywhere on its own: transcripts are plain files on your Mac. If you still want an AI, you replace names and amounts yourself before pasting.",
     "cat": "sensitive", "tools": ["offline", "live", "files"], "minutes": 15, "plan": "mixed",
     "cover": "private-conversations-cover", "thumb": "private-conversations-thumb",
     "related": ["meeting-memory", "lecture-notes", "voice-messages"],
@@ -393,9 +393,9 @@ PAGES["private-conversations"] = {
                "Once the model is downloaded, dictation, calls and files are recognised without a network. With Wi-Fi off none of that is sent: no subscription checks, updates or crash reports. Test it on a throwaway recording first.")
              + fig("private-conversations-wifi", "Переключатель Wi-Fi в выключенном положении",
                    "The Wi-Fi switch in the off position", size="mid")),
-            ("Выключите «Живой звонок в чатах»", "Turn “Live call in chats” off",
-             p("Настройки → Система → «Живой звонок в чатах». Когда переключатель включён, текст звонка идёт на сервер-посредник Heardly и в подключённый чат. Для закрытых разговоров держите его выключенным. Если вы вообще не подключали чаты, дополнительно ничего делать не нужно.",
-               "Settings → System → “Live call in chats”. While the switch is on, the call text goes to the Heardly relay and the connected chat. Keep it off for confidential conversations. If you never connected a chat, there is nothing more to do.")
+            ("Только если подключали Heardly к чату", "Only if you connected Heardly to a chat",
+             p("По умолчанию связи с чатами нет, и делать здесь ничего не нужно. Она появляется, только если вы сами подключили Heardly к Claude или ChatGPT и подтвердили доступ на Mac. Тогда в Настройки → Система включён «Живой звонок в чатах», и во время записи текст звонка идёт на сервер-посредник Heardly и в подключённый чат. Перед закрытой встречей выключите этот переключатель.",
+               "By default Heardly has no link to any chat, and there is nothing to do here. The link only exists if you connected Heardly to Claude or ChatGPT yourself and approved access on the Mac. Then “Live call in chats” in Settings → System is on, and while you record, the call text goes to the Heardly relay and the connected chat. Turn that switch off before a confidential session.")
              + fig("private-conversations-switch", "Настройки → Система: переключатель «Живой звонок в чатах» выключен",
                    "Settings → System: the “Live call in chats” switch is off")),
             ("Уберите папку расшифровок из облака", "Keep the transcripts folder out of the cloud",
