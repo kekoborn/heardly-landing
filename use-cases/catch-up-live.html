@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вернуться в разговор, не переспрашивая — Heardly</title>
+<meta name="description" content="Отвлеклись или подключились с опозданием: спросите чат, подключённый к Heardly, что было за последние минуты, и ответьте по делу, не прося повторить.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Встречи</span><span lang="en">Meetings</span></span><span><span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-plan"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></div>
+    <h1><span lang="ru">Вернуться в разговор, не переспрашивая</span><span lang="en">Catch up mid-call without asking “sorry, what?”</span></h1>
+    <p class="d-lede"><span lang="ru">Отвлеклись или подключились с опозданием: спросите чат, подключённый к Heardly, что было за последние минуты, и ответьте по делу, не прося повторить.</span><span lang="en">Got distracted or joined late? Ask the chat connected to Heardly what happened in the last few minutes and answer on point, without asking anyone to repeat.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/catch-up-live-cover.png" alt="Вернуться в разговор, не переспрашивая"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/catch-up-live-cover-en.png" alt="Catch up mid-call without asking “sorry, what?”"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Heardly на Mac и звонок в любом приложении: Zoom, Meet, Telegram, браузер.</span><span lang="en">Heardly on your Mac and a call in any app: Zoom, Meet, Telegram, a browser tab.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Heardly, подключённый к Claude или ChatGPT, и включённый переключатель «Живой звонок в чатах». Подключение делается один раз, по <a href="../docs/mcp.html">инструкции</a>; переключатель включается при подключении.</span><span lang="en">Heardly connected to Claude or ChatGPT, with the “Live call in chats” switch on. You connect once, following <a href="../docs/mcp.html">the guide</a>; the switch turns on when you connect.</span></span></li><li class="k-opt"><span class="uc-k"><span lang="ru">По желанию</span><span lang="en">Optional</span></span><span class="uc-v"><span lang="ru">Чат открыт рядом со звонком, например в соседнем окне или на втором экране.</span><span lang="en">The chat open next to the call, for example in a second window or on a second screen.</span></span></li></ul>
+    <h2 id="setup"><span lang="ru">1. Подготовьтесь до звонка</span><span lang="en">1. Set up before the call</span></h2>
+    <p><span lang="ru">Подключение чата делается один раз, дальше этот шаг не повторяется.</span><span lang="en">You connect a chat once; after that this step is not repeated.</span></p>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Проверьте «Живой звонок в чатах»</span><span lang="en">Check “Live call in chats”</span></b>
+    <p><span lang="ru">В Heardly откройте «Настройки» → «Система». Переключатель включается, когда вы подключаете чат и подтверждаете доступ на Mac; если он выключен, включите его. Пока он включён, подключённые чаты видят звонок, пока идёт запись. Если выключить, чаты перестанут его видеть: это пауза, привязка остаётся.</span><span lang="en">In Heardly open Settings → System. The switch turns on when you connect a chat and approve access on the Mac; if it is off, turn it on. While it is on, connected chats see the call as long as a recording is running. Turning it off is a pause: the chats stop seeing the call, and the link stays.</span></p>
+    <figure lang="ru"><img src="../docs/img/mcp-settings.png" alt="Настройки → Система: переключатель «Живой звонок в чатах»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/mcp-settings-en.png" alt="Settings → System: the “Live call in chats” switch" loading="lazy"></figure></li><li><b><span lang="ru">Начните запись в режиме реального времени</span><span lang="en">Start recording in real-time mode</span></b>
+    <p><span lang="ru">Как обычно: «Микрофон» и «Звук приложений» включены, затем «Режим реального времени». Если подключаетесь к звонку, который уже идёт, начните запись сразу, как зашли: то, что было до этого, Heardly не слышал.</span><span lang="en">As usual: “Microphone” and “App Audio” on, then “Real-time mode”. If you join a call that is already running, start recording as soon as you enter: Heardly did not hear what was said before that.</span></p>
+    <figure class="narrow" lang="ru"><img src="../docs/img/menubar-popup.png" alt="Попап Heardly: источники звука и кнопка записи" loading="lazy"></figure>
+    <figure class="narrow" lang="en"><img src="../docs/img/menubar-popup-en.png" alt="The Heardly panel: the sound sources and the record button" loading="lazy"></figure></li><li><b><span lang="ru">Позовите Heardly в чате</span><span lang="en">Call Heardly in the chat</span></b>
+    <p><span lang="ru">Напишите в Claude или ChatGPT <code>@Heardly</code>. Откроется карточка Heardly Live: статус записи и последние реплики. Дальше вы пишете в этом же чате обычными словами.</span><span lang="en">Type <code>@Heardly</code> in Claude or ChatGPT. The Heardly Live card opens with the recording status and the latest lines. From there you write in the same chat in plain words.</span></p>
+    <figure lang="ru"><img src="../docs/img/mcp-live-card.png" alt="Чат с @Heardly: карточка Heardly Live с репликами и статусом «Идёт запись»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/mcp-live-card-en.png" alt="A chat with @Heardly: the Heardly Live card with lines and the “Recording” status" loading="lazy"></figure></li></ol>
+    <h2 id="ask"><span lang="ru">2. Спросите, что вы пропустили</span><span lang="en">2. Ask what you missed</span></h2>
+    <p><span lang="ru">В момент, когда поняли, что потеряли нить, напишите в чат. Не ждите паузы в разговоре: пишите сразу и слушайте дальше, пока чат отвечает.</span><span lang="en">The moment you notice you lost the thread, type into the chat. Do not wait for a pause: type right away and keep listening while the chat answers.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly я отвлёкся на пару минут. Что я пропустил? Коротко: о чём говорили, что решили и был ли вопрос ко мне. Сейчас 14:37.</pre><pre lang="en">@Heardly I got distracted for a couple of minutes. What did I miss? Keep it short: what was discussed, what was decided, and was there a question for me. It is 14:37 now.</pre></div>
+    <figure lang="ru"><img src="img/catch-up-live-ask.png" alt="Чат: карточка Heardly Live и запрос «Я отвлёкся на пару минут. Что я пропустил?»" loading="lazy"></figure>
+    <figure lang="en"><img src="img/catch-up-live-ask-en.png" alt="A chat: the Heardly Live card and the request “I got distracted for a couple of minutes. What did I miss?”" loading="lazy"></figure>
+    <p><span lang="ru">Время в запросе нужно, чтобы чат точно знал, что значит «последние минуты»: в расшифровке у реплик есть время, а часов у чата может не быть.</span><span lang="en">The time in the prompt tells the chat what “the last few minutes” means: lines in the transcript carry times, but the chat may not have a clock.</span></p>
+    <h3 id="ask-late"><span lang="ru">Если вы подключились позже</span><span lang="en">If you joined late</span></h3>
+    <p><span lang="ru">Скажите чату, с какого момента вы слышите звонок: он не знает, когда вы зашли.</span><span lang="en">Tell the chat when you started listening: it does not know when you joined.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly я зашёл на звонок в 14:20. Что обсуждали с 14:05 до этого момента? Три-четыре пункта и последний открытый вопрос.</pre><pre lang="en">@Heardly I joined the call at 14:20. What was discussed between 14:05 and then? Three or four points and the last open question.</pre></div>
+    <div class="note tip"><b><span lang="ru">Бесплатный путь</span><span lang="en">The free way</span></b><p><span lang="ru">Без Pro и подключения к чату можно открыть окно живой расшифровки, нажать «Последние» (она копирует расшифровку за последние секунды: число вы задаёте сами) и вставить текст в любой чат с тем же запросом.</span><span lang="en">Without Pro and the chat connection you can open the live window, press “Copy last” (it copies the last stretch of the transcript, and you set the number of seconds) and paste the text into any chat with the same prompt.</span></p></div>
+    <h2 id="result"><span lang="ru">3. Что получится</span><span lang="en">3. What you get</span></h2>
+    <p><span lang="ru">Пример: вы отвлеклись на пять минут во время планёрки о запуске.</span><span lang="en">An example: you were distracted for five minutes during a launch planning meeting.</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><p>За последние пять минут (14:32–14:37) обсуждали перенос релиза:</p><ul><li>Андрей предложил сдвинуть запуск на 14 ноября: не готов биллинг <span class="tc">14:32</span></li><li>Марина: дизайн успеет к пятнице, если тексты придут до среды <span class="tc">14:34</span></li><li><b>Вас спросили:</b> «Успеет ли поддержка подготовить ответы к запуску?» Ответа пока не было <span class="tc">14:36</span></li></ul></div><div lang="en"><p>Over the last five minutes (14:32–14:37) the team discussed moving the release:</p><ul><li>Andrew proposed moving the launch to 14 November: billing is not ready <span class="tc">14:32</span></li><li>Marina: design can make Friday if the copy arrives by Wednesday <span class="tc">14:34</span></li><li><b>You were asked:</b> “Can support have answers ready for the launch?” No answer yet <span class="tc">14:36</span></li></ul></div></div>
+    <h2 id="next"><span lang="ru">4. Что спросить дальше</span><span lang="en">4. Follow-up prompts</span></h2>
+    <h3 id="next-quote"><span lang="ru">Что именно сказали</span><span lang="en">What exactly was said</span></h3>
+    <p><span lang="ru">Если пересказа мало, попросите дословную цитату и время.</span><span lang="en">If a paraphrase is not enough, ask for the exact words and the time.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Приведи дословно, что спросили у меня в 14:36, и кто спрашивал, если это понятно из реплик.</pre><pre lang="en">Quote exactly what I was asked at 14:36, and who asked, if the lines make that clear.</pre></div>
+    <h3 id="next-return"><span lang="ru">Как вернуться в разговор</span><span lang="en">How to rejoin the conversation</span></h3>
+    <p><span lang="ru">Чат подскажет вашу собственную реплику: решаете вы, говорить её или нет.</span><span lang="en">The chat suggests a line for your own side: you decide whether to say it.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Что мне уточнить вслух, чтобы вернуться в тему, если я не готов отвечать на вопрос про поддержку? Предложи пару коротких фраз.</pre><pre lang="en">What can I say to rejoin the topic if I am not ready to answer the support question? Suggest a couple of short phrases.</pre></div>
+    <h3 id="next-after"><span lang="ru">Резюме всего звонка</span><span lang="en">A summary of the whole call</span></h3>
+    <p><span lang="ru">После звонка тот же чат соберёт итоги целиком; чат помнит три последних звонка.</span><span lang="en">After the call the same chat builds the full recap; it keeps the last three calls.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">@Heardly сделай резюме всего звонка: решения, задачи с ответственными и сроками, открытые вопросы.</pre><pre lang="en">@Heardly summarise the whole call: decisions, action items with owners and dates, open questions.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-delay"><span lang="ru">Последняя фраза появится не сразу</span><span lang="en">The last sentence does not show up instantly</span></h3>
+    <p><span lang="ru">Heardly добавляет реплику, когда человек договорил, поэтому есть задержка в несколько секунд. Если спрашиваете «что только что сказали», подождите пару секунд или переспросите.</span><span lang="en">Heardly adds a line when the speaker finishes it, so there is a delay of a few seconds. If you ask “what was just said”, wait a moment or ask again.</span></p>
+    <h3 id="tip-names"><span lang="ru">Имён участников Heardly не знает</span><span lang="en">Heardly does not know participants’ names</span></h3>
+    <p><span lang="ru">Реплики подписаны «Я» и «Компьютер» по источнику звука; голоса Heardly не различает. Чат узнаёт Андрея и Марину только по обращениям в разговоре.</span><span lang="en">Lines are labelled “Me” and “Computer” by sound source; Heardly does not tell voices apart. The chat only learns who Andrew and Marina are from how people address each other.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка (не звук) каждые 1–2 секунды уходит на сервер-посредник Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Heardly никого не уведомляет о записи, поэтому предупредите участников. Подробнее — <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.</span><span lang="en">Audio never leaves your Mac. While “Live call in chats” is on, the call text (not the audio) goes to the Heardly relay and the connected chat every 1–2 seconds. Turn the switch off for sensitive calls. Heardly does not notify anyone about the recording, so tell the participants. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="meeting-summary.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/meeting-summary-thumb.png" alt="" loading="lazy"><img lang="en" src="img/meeting-summary-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="foreign-language-call.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/foreign-language-call-thumb.png" alt="" loading="lazy"><img lang="en" src="img/foreign-language-call-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Звонок на иностранном языке: понять, перевести, ответить</span><span lang="en">A call in another language: follow it, translate it, reply</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">7 мин</span><span lang="en">7 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="sales-copilot.html" data-cat="sales" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/sales-copilot-thumb.png" alt="" loading="lazy"><img lang="en" src="img/sales-copilot-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Подсказки по скрипту продаж во время звонка</span><span lang="en">Script-based hints during a sales call</span></b><span class="uc-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

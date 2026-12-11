@@ -1,0 +1,135 @@
+/* Heardly use cases — faux-UI kit for step screenshots.
+   One HTML file per article holds every shot; each shot is a `.shot` element with
+   data-name="<image-name>" (RU) and a twin with data-name="<image-name>-en" (EN).
+   render.py screenshots every .shot at 2x into use-cases/img/.
+   Look: light macOS, linen backgrounds, Onest for UI, JetBrains Mono for terminals.
+   Not a copy of any vendor's UI: chat windows are neutral, titled with the client name. */
+
+@import url("../../../assets/fonts/fonts.css");
+
+:root {
+  --bg: #F6F4EF; --bg-2: #FCFBF8; --bg-3: #EFECE5; --paper: #FFFFFF;
+  --line: rgba(35,38,51,.09); --line-2: rgba(35,38,51,.16);
+  --t1: #1D1F2A; --t2: #4F515C; --t3: #8A8C95;
+  --mic: #5E6AD2; --app: #D9845A; --ok: #3F9A6B; --warn: #D08A2E; --danger: #D5534B;
+  --sans: "Onest", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 40px; background: #DDD9CF; font: 400 15px/1.5 var(--sans); color: var(--t1);
+  -webkit-font-smoothing: antialiased; display: flex; flex-direction: column; gap: 40px; align-items: flex-start; }
+
+/* A shot = the exact rectangle that becomes a PNG. Default 820 css px wide (→ 1640 px). */
+.shot { width: 820px; background: var(--bg); position: relative; overflow: hidden; }
+.shot.w680 { width: 680px; } .shot.w960 { width: 960px; } .shot.w560 { width: 560px; }
+.shot.pad { padding: 28px; background: linear-gradient(160deg, #E9E5DB, #DCD7CB); } /* window floating on a backdrop */
+
+/* ── macOS window ───────────────────────────── */
+.win { background: var(--bg-2); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--line-2), 0 24px 60px -30px rgba(35,38,51,.45); }
+.shot > .win:only-child { border-radius: 0; box-shadow: none; }
+.shot.pad > .win:only-child { border-radius: 12px; box-shadow: 0 0 0 1px var(--line-2), 0 24px 60px -30px rgba(35,38,51,.45); }
+.tb { height: 40px; display: flex; align-items: center; padding: 0 14px; gap: 8px; background: var(--bg); border-bottom: 1px solid var(--line); position: relative; }
+.tb i { width: 12px; height: 12px; border-radius: 50%; background: #FF5F57; display: block; }
+.tb i:nth-child(2) { background: #FEBC2E; } .tb i:nth-child(3) { background: #28C840; }
+.tb .ttl { position: absolute; left: 0; right: 0; text-align: center; font-size: 13.5px; font-weight: 500; color: var(--t2); pointer-events: none; }
+.tb .ttl img { width: 16px; height: 16px; display: inline-block; vertical-align: -3px; margin-right: 6px; border-radius: 4px; }
+.win.dark .tb { background: #1E1F24; border-bottom-color: #2C2D33; } .win.dark .tb .ttl { color: #9A9BA3; }
+
+/* ── Chat client (neutral) ──────────────────── */
+.chat { padding: 26px 30px 0; display: flex; flex-direction: column; gap: 16px; min-height: 380px; background: var(--bg); }
+.chat .u { align-self: flex-end; max-width: 78%; background: #EBE6DC; padding: 10px 16px; border-radius: 18px; font-size: 15px; white-space: pre-wrap; }
+.chat .a { max-width: 92%; font-size: 15px; color: var(--t1); }
+.chat .a p { margin: 0 0 10px; } .chat .a p:last-child { margin-bottom: 0; }
+.chat .a ul, .chat .a ol { margin: 6px 0 10px; padding-left: 20px; } .chat .a li { margin: 3px 0; }
+.chat .a h4 { margin: 14px 0 6px; font-size: 15px; font-weight: 600; }
+.chat .a .muted, .muted { color: var(--t3); }
+.chat .tool { align-self: flex-start; font-size: 13px; color: var(--t3); display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; background: var(--bg-3); }
+.chat .tool b { color: var(--t2); font-weight: 500; }
+.chat .tool::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+.composer { margin: 20px 0 22px; border-radius: 16px; background: var(--paper); box-shadow: 0 0 0 1px var(--line-2); padding: 14px 16px; display: flex; align-items: center; gap: 12px; color: var(--t3); }
+.composer .txt { flex: 1; color: var(--t1); white-space: pre-wrap; } .composer .txt.ph { color: var(--t3); }
+.composer .send { width: 34px; height: 34px; border-radius: 10px; background: var(--t1); flex: none; }
+.composer .att { font-size: 13px; padding: 4px 10px; border-radius: 8px; background: var(--bg-3); color: var(--t2); }
+.caret::after { content: ""; display: inline-block; width: 2px; height: 1.1em; background: var(--t1); vertical-align: -3px; margin-left: 1px; }
+
+/* ── Heardly Live card (the MCP App widget) ── */
+.hcard { background: var(--paper); border-radius: 16px; box-shadow: 0 0 0 1px var(--line-2); overflow: hidden; max-width: 560px; }
+.hcard .hh { display: flex; align-items: center; gap: 10px; padding: 14px 18px; font-weight: 600; }
+.hcard .hh .logo { width: 20px; height: 20px; border-radius: 5px; background: #FBF9F4; display: grid; place-items: center; color: var(--app); font-size: 12px; font-weight: 700; box-shadow: 0 0 0 1px var(--line); }
+.hcard .st { margin-left: auto; font-size: 12.5px; font-weight: 500; color: var(--ok); background: rgba(63,154,107,.1); padding: 4px 10px; border-radius: 999px; }
+.hcard .st::before { content: "● "; } .hcard .st.off { color: var(--t3); background: var(--bg-3); }
+.hcard .rows { padding: 0 18px 12px; display: grid; grid-template-columns: auto auto 1fr; gap: 8px 14px; font-size: 14px; }
+.hcard .who { font-weight: 500; color: var(--mic); } .hcard .who.them { color: var(--app); }
+.hcard .tm { color: var(--t3); font-variant-numeric: tabular-nums; }
+.hcard .hint { background: #FAF1EA; padding: 12px 18px 14px; }
+.hcard .hint b { display: block; font-size: 11.5px; letter-spacing: .08em; color: #9E5429; margin-bottom: 4px; }
+.hcard .hint p { margin: 4px 0 0; font-size: 14px; }
+
+/* ── Terminal ───────────────────────────────── */
+.term { background: #18181B; color: #E6E6E6; font: 400 13.5px/1.65 var(--mono); padding: 20px 24px 26px; min-height: 300px; white-space: pre-wrap; }
+.term .p { color: #7FD69A; } .term .d { color: #8B8C94; } .term .y { color: #E7C67A; } .term .b { color: #8FA2F0; } .term .o { color: #EBA27E; } .term .w { color: #FFFFFF; font-weight: 600; }
+.term .box { border: 1px solid #3A3B42; border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+.term .cur { display: inline-block; width: 8px; height: 1.2em; background: #E6E6E6; vertical-align: -3px; }
+
+/* ── Document / result page ─────────────────── */
+.doc { background: var(--paper); padding: 30px 38px 34px; font-size: 14.5px; }
+.doc h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.02em; } .doc h2 { font-size: 16px; margin: 20px 0 6px; }
+.doc .meta { color: var(--t3); font-size: 13px; }
+.doc ul, .doc ol { margin: 6px 0; padding-left: 20px; } .doc li { margin: 4px 0; }
+.doc table, .chat table { border-collapse: collapse; width: 100%; font-size: 13.5px; margin: 8px 0; }
+.doc th, .doc td, .chat th, .chat td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.doc th, .chat th { font-size: 11.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--t3); font-weight: 600; }
+q, .quote { color: var(--t2); font-style: italic; } q::before { content: "«"; } q::after { content: "»"; }
+[lang="en"] q::before, q.en::before { content: "“"; } [lang="en"] q::after, q.en::after { content: "”"; }
+.tc { font: 500 12px var(--mono); color: var(--mic); background: rgba(94,106,210,.08); padding: 1px 6px; border-radius: 5px; }
+
+/* ── Mail compose ───────────────────────────── */
+.mail { background: var(--paper); font-size: 14.5px; }
+.mail .f { display: flex; gap: 10px; padding: 10px 22px; border-bottom: 1px solid var(--line); } .mail .f span:first-child { color: var(--t3); width: 64px; }
+.mail .bd { padding: 18px 22px 26px; white-space: pre-wrap; line-height: 1.6; }
+
+/* ── Task tracker board / list ──────────────── */
+.board { background: var(--paper); padding: 6px 0; }
+.ticket { display: grid; grid-template-columns: 70px 1fr auto auto; gap: 14px; align-items: center; padding: 11px 22px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.ticket .id { color: var(--t3); font: 500 12.5px var(--mono); } .ticket .who { color: var(--t2); font-size: 13px; } .ticket .due { color: var(--t3); font-size: 13px; }
+.pill { display: inline-block; font-size: 12px; font-weight: 500; padding: 3px 9px; border-radius: 999px; background: var(--bg-3); color: var(--t2); }
+.pill.mic { background: rgba(94,106,210,.12); color: var(--mic); } .pill.app { background: rgba(217,132,90,.14); color: #9E5429; } .pill.ok { background: rgba(63,154,107,.12); color: var(--ok); }
+
+/* ── Finder-like file list ──────────────────── */
+.files { background: var(--paper); font-size: 14px; }
+.files .r { display: grid; grid-template-columns: 22px 1fr 120px 90px; gap: 10px; padding: 8px 18px; border-bottom: 1px solid var(--line); align-items: center; }
+.files .r.h { color: var(--t3); font-size: 12px; } .files .r .ic { width: 16px; height: 19px; border-radius: 3px; background: #E4E7F7; box-shadow: 0 0 0 1px rgba(94,106,210,.3) inset; }
+.files .r .ic.audio { background: #F6E4D8; box-shadow: 0 0 0 1px rgba(217,132,90,.35) inset; } .files .r.sel { background: rgba(94,106,210,.12); }
+
+/* ── Heardly-style transcript panel (when a real screenshot can't show the needed content) ── */
+.tx { background: var(--paper); padding: 16px 22px; font-size: 14px; display: grid; grid-template-columns: auto auto 1fr; gap: 9px 14px; }
+.tx .tm { color: var(--t3); font: 500 12.5px var(--mono); padding-top: 2px; } .tx .me { color: var(--mic); font-weight: 500; } .tx .them { color: var(--app); font-weight: 500; }
+
+/* ── Annotations: numbered markers and highlight rings ── */
+.mk { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: var(--danger); color: #fff; font: 600 13px var(--sans);
+  display: grid; place-items: center; box-shadow: 0 0 0 3px #fff, 0 4px 12px rgba(0,0,0,.25); z-index: 5; }
+.ring { position: absolute; border: 2.5px solid var(--danger); border-radius: 10px; z-index: 4; pointer-events: none; }
+.hl { background: rgba(255,214,102,.45); border-radius: 3px; padding: 0 2px; }
+
+/* ── Dictation bar (large) over any app ─────── */
+.dbar { display: inline-flex; align-items: center; gap: 14px; padding: 10px 16px; border-radius: 16px; background: #1F2029; color: #F2F1EC; font-size: 13px; box-shadow: 0 16px 40px -12px rgba(0,0,0,.45); }
+.dbar .wave { display: flex; gap: 3px; align-items: center; height: 22px; } .dbar .wave span { width: 3px; border-radius: 2px; background: #F2F1EC; }
+.dbar .tmr { font-variant-numeric: tabular-nums; color: #B9B8C2; }
+
+/* Prefer these over absolute .ring/.mk: they follow the element, no coordinates to guess. */
+.ringed { outline: 2.5px solid var(--danger); outline-offset: 4px; }
+.mk.in { position: relative; display: inline-grid; vertical-align: middle; margin: 0 6px; left: auto; top: auto; box-shadow: 0 0 0 2px #fff; }
+.anchor { position: relative; } /* wrap a target in .anchor and put .mk inside with top/right offsets */
+
+/* ── Card thumbnail: 640×400 css (→ 1280×800). One big, readable element on a category tint.
+   Put ONE focal piece inside (a chat bubble + short answer, a Heardly card with 2 rows,
+   a terminal line, a ticket list…), with font-size ≥ 18px. No full windows shrunk down. */
+.shot.thumb { width: 640px; height: 400px; padding: 44px 48px; display: flex; flex-direction: column; justify-content: center; gap: 16px; font-size: 19px; }
+.thumb.t-meetings { background: #E7E8F6; } .thumb.t-sales { background: #F6E6DB; } .thumb.t-product { background: #E3EEE7; }
+.thumb.t-hr { background: #F3EBD9; } .thumb.t-engineering { background: #E2E4EA; } .thumb.t-content { background: #F4E2E6; }
+.thumb.t-education { background: #E1ECF2; } .thumb.t-everyday { background: #EFEBE2; } .thumb.t-sensitive { background: #E6E2EE; }
+.thumb .u { align-self: flex-end; background: #FFFFFF; padding: 14px 20px; border-radius: 20px; max-width: 86%; box-shadow: 0 10px 30px -18px rgba(35,38,51,.4); }
+.thumb .a { background: #FFFFFF; padding: 16px 22px; border-radius: 18px; max-width: 92%; box-shadow: 0 10px 30px -18px rgba(35,38,51,.4); }
+.thumb .a ul { margin: 4px 0 0; padding-left: 20px; } .thumb .a li { margin: 3px 0; }
+.thumb .hcard { max-width: none; font-size: 17px; } .thumb .hcard .rows { font-size: 17px; }
+.thumb .lbl { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); }

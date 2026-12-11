@@ -62,10 +62,10 @@ PAGES["dictation"] = {
 
     <h2 id="cancel"><span lang="ru">Отмена</span><span lang="en">Cancelling</span></h2>
     <div lang="ru">
-      <p><kbd>esc</kbd> прерывает диктовку в любой момент: панель закрывается, в поле ничего не вставляется. Сама расшифровка при этом сохраняется в <a href="history.html">Историю</a> — если передумаете, текст можно забрать оттуда.</p>
+      <p><kbd>esc</kbd> прерывает диктовку в любой момент: панель закрывается, в поле ничего не вставляется. Если нажать его, пока вы ещё говорите, запись выбрасывается целиком и в <a href="history.html">Историю</a> не попадает. Если текст уже распознан и Heardly только собирается его вставить, он останется в Истории.</p>
     </div>
     <div lang="en">
-      <p><kbd>esc</kbd> stops dictation at any point: the bar closes and nothing is inserted. The transcript is still saved to <a href="history.html">History</a>, so you can pick the text up there if you change your mind.</p>
+      <p><kbd>esc</kbd> stops dictation at any point: the bar closes and nothing is inserted. Pressed while you are still speaking, it throws the recording away and nothing reaches <a href="history.html">History</a>. If the text is already recognised and Heardly is about to insert it, it stays in History.</p>
     </div>
 
     <h2 id="quality"><span lang="ru">Как получить текст поточнее</span><span lang="en">Getting a cleaner result</span></h2>
@@ -74,7 +74,7 @@ PAGES["dictation"] = {
         <li>Говорите обычным темпом. Диктовка по слогам распознаётся хуже, а не лучше.</li>
         <li>Знаки препинания проговаривать не нужно — модель расставляет их сама.</li>
         <li>Имена, названия продуктов и профессиональные сокращения занесите в <a href="replacements.html">словарь замен</a>, иначе они будут всплывать в разных написаниях.</li>
-        <li>Если вокруг шумно или играет музыка, включите <a href="muffle.html">выключение звука других приложений</a>.</li>
+        <li>Если вокруг шумно или играет музыка, выберите, что делать со <a href="muffle.html">звуком других приложений</a> на время диктовки.</li>
       </ul>
     </div>
     <div lang="en">
@@ -82,7 +82,7 @@ PAGES["dictation"] = {
         <li>Speak at your normal pace. Over-articulating makes recognition worse, not better.</li>
         <li>Don’t say the punctuation out loud — the model places it for you.</li>
         <li>Put names, product names and trade abbreviations into the <a href="replacements.html">replacement list</a>, or they will keep coming back spelled differently.</li>
-        <li>If the room is noisy or music is playing, turn on <a href="muffle.html">silencing other apps</a>.</li>
+        <li>If the room is noisy or music is playing, choose what happens to <a href="muffle.html">other apps’ sound</a> while you dictate.</li>
       </ul>
     </div>
 """,
@@ -129,7 +129,7 @@ PAGES["dictation-bar"] = {
     <h2 id="keys"><span lang="ru">Клавиши во время записи</span><span lang="en">Keys while recording</span></h2>
     <table class="ref">
       <tr><td><span lang="ru">Горячая клавиша</span><span lang="en">The shortcut</span></td><td><span lang="ru">Останавливает запись и вставляет текст.</span><span lang="en">Stops recording and inserts the text.</span></td></tr>
-      <tr><td><kbd>esc</kbd></td><td><span lang="ru">Отменяет: в поле ничего не попадёт, расшифровка останется в <a href="history.html">Истории</a>.</span><span lang="en">Cancels: nothing reaches the field, and the transcript stays in <a href="history.html">History</a>.</span></td></tr>
+      <tr><td><kbd>esc</kbd></td><td><span lang="ru">Отменяет: в поле ничего не попадёт, а запись выбросится.</span><span lang="en">Cancels: nothing reaches the field and the recording is discarded.</span></td></tr>
     </table>
 """,
 }
@@ -178,23 +178,25 @@ slack → Slack</code></pre>
 
 PAGES["muffle"] = {
     "group_ru": "Диктовка", "group_en": "Dictation",
-    "title_ru": "Звук других приложений", "title_en": "Silencing other apps",
+    "title_ru": "Звук других приложений", "title_en": "Other apps’ sound",
     "lede_ru": "Музыка, видео или голос из звонка попадают в микрофон вместе с вашей речью и портят распознавание. "
-               "Heardly умеет приглушать другие программы на время диктовки.",
+               "Heardly может на время диктовки поставить их на паузу, сделать тише или выключить.",
     "lede_en": "Music, video or a voice from a call reaches the microphone together with your own speech and spoils recognition. "
-               "Heardly can quiet other apps while you dictate.",
+               "Heardly can pause, turn down or silence other apps while you dictate.",
     "body": """
-    <h2 id="how"><span lang="ru">Как это работает</span><span lang="en">How it works</span></h2>
-    <div lang="ru">
-      <p>Когда настройка включена, Heardly на время диктовки приглушает звук остальных приложений, а после вставки текста возвращает его обратно. Трогается только громкость: ничего не ставится на паузу и не перематывается.</p>
-    </div>
-    <div lang="en">
-      <p>With the setting on, Heardly quiets the other apps for the duration of the dictation and restores them once the text is inserted. Only the volume is touched — nothing is paused or rewound.</p>
-    </div>
-
-    <h2 id="where"><span lang="ru">Где включить</span><span lang="en">Where to turn it on</span></h2>
-    <div lang="ru"><p><a href="settings.html">Настройки → Диктовка</a>, переключатель «Выключать звук других приложений».</p></div>
-    <div lang="en"><p><a href="settings.html">Settings → Dictation</a>, the “Silence other apps” switch.</p></div>
+    <h2 id="how"><span lang="ru">Четыре варианта</span><span lang="en">Four options</span></h2>
+    <p><span lang="ru"><a href="settings.html">Настройки → Диктовка</a>, строка «Звук других приложений»:</span><span lang="en"><a href="settings.html">Settings → Dictation</a>, the “Other apps’ sound” row:</span></p>
+    <table class="ref">
+      <tr><td><span lang="ru">Не трогать</span><span lang="en">Leave alone</span></td>
+          <td><span lang="ru">Во время диктовки ничего не меняется.</span><span lang="en">Nothing changes while you dictate.</span></td></tr>
+      <tr><td><span lang="ru">Ставить на паузу</span><span lang="en">Pause</span></td>
+          <td><span lang="ru">Музыка или видео встают на паузу и продолжают с того же места.</span><span lang="en">Music or video pauses and picks up from the same spot.</span></td></tr>
+      <tr><td><span lang="ru">Делать тише</span><span lang="en">Turn down</span></td>
+          <td><span lang="ru">Громкость снижается на время диктовки и возвращается.</span><span lang="en">Volume drops while you dictate, then comes back.</span></td></tr>
+      <tr><td><span lang="ru">Выключать звук</span><span lang="en">Silence</span></td>
+          <td><span lang="ru">Во время диктовки другие приложения замолкают. Этот вариант стоит по умолчанию.</span><span lang="en">Other apps go silent while you dictate. This is the default.</span></td></tr>
+    </table>
+    <p><span lang="ru">Звук возвращается, когда запись диктовки заканчивается. Если микрофон — это Bluetooth-гарнитура, в которой вы же и слушаете звук (например, AirPods), Heardly вместо полного выключения делает звук тише.</span><span lang="en">Sound comes back when the dictation recording ends. If your microphone is a Bluetooth headset you also listen through (AirPods, for example), Heardly turns other apps down instead of silencing them.</span></p>
 
     <div class="note warn">
       <b><span lang="ru">Это про диктовку, а не про звонки</span><span lang="en">This is about dictation, not calls</span></b>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .hcard .hint .stg { display:block; margin-top:6px; font-size:12.5px; color:#9E5429; }
+  .chat .a .lst { background:#fff; border-radius:12px; box-shadow:0 0 0 1px var(--line-2); overflow:hidden; margin:8px 0 4px; }
+  .chat .a .lst .r { display:grid; grid-template-columns:200px 1fr; gap:14px; padding:9px 16px; border-bottom:1px solid var(--line); font-size:14px; }
+  .chat .a .lst .r:last-child { border:0; }
+  .chat .a .lst .r b { font-weight:500; } .chat .a .lst .r span { color:var(--t2); }
+  .chat .a .lst .r.own { background:rgba(94,106,210,.09); }
+  .chat .a .lst .r.ringed { outline-offset:-3px; }
+  .u small { display:block; color:var(--t3); }
+</style></head>
+<body>
+
+<!-- COVER: own script running -->
+<div class="shot" data-name="own-call-script-cover">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:400px">
+      <div class="u">запусти помощника на звонке, Онбординг клиента. Клиент — студия «Лоскут», первый звонок после оплаты</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="hcard" style="max-width:640px">
+        <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Идёт запись</span></div>
+        <div class="rows">
+          <span class="who">Я</span><span class="tm">04:10</span><span>С чего хотите начать в первые две недели?</span>
+          <span class="who them">Компьютер</span><span class="tm">04:18</span><span>Наверное, с каталога. Но выгрузку должен делать наш бухгалтер.</span>
+        </div>
+        <div class="hint"><b>ПОДСКАЗКИ</b><p>[04:18] ▸ Спроси: Кто у вас отвечает за выгрузку и кому передавать результат?</p><span class="stg">Этап: Ответственные · назвать человека</span></div>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="own-call-script-cover-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:400px">
+      <div class="u">start the call assistant, Client onboarding. The client is Loskut studio, first call after payment</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="hcard" style="max-width:640px">
+        <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Recording</span></div>
+        <div class="rows">
+          <span class="who">Me</span><span class="tm">04:10</span><span>Where do you want to start in the first two weeks?</span>
+          <span class="who them">Computer</span><span class="tm">04:18</span><span>Probably the catalogue. But our accountant has to export it.</span>
+        </div>
+        <div class="hint"><b>HINTS</b><p>[04:18] ▸ Ask: Who owns the export, and who should get the result?</p><span class="stg">Stage: Owners · name a person</span></div>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 1: saving -->
+<div class="shot" data-name="own-call-script-save">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:360px">
+      <div class="u ringed" style="max-width:86%">сохрани мой скрипт «Онбординг клиента»
+
+Цель звонка: за 30 минут договориться, что настраиваем в первые две недели.
+1. Приветствие и цель звонка
+2. Что у клиента уже настроено
+3. Главная задача на 2 недели
+<span class="muted">… ещё 4 этапа и правила</span></div>
+      <div class="tool"><b>Heardly</b> · save_call_script</div>
+      <div class="a"><p>Скрипт «Онбординг клиента» сохранён. Запуск: start_call_assistant с mode=own-онбординг-клиента. В Claude Code и claude.ai он также появится в списке команд.</p></div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="own-call-script-save-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:360px">
+      <div class="u ringed" style="max-width:86%">save my script “Client onboarding”
+
+Goal of the call: in 30 minutes agree what we set up in the first two weeks.
+1. Greeting and goal of the call
+2. What the client already has set up
+3. The main task for the two weeks
+<span class="muted">… 4 more stages and the rules</span></div>
+      <div class="tool"><b>Heardly</b> · save_call_script</div>
+      <div class="a"><p>The script “Client onboarding” is saved. Start it with start_call_assistant, mode=own-client-onboarding. In Claude Code and claude.ai it also appears in the command list.</p></div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 2: the list -->
+<div class="shot" data-name="own-call-script-list">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:330px">
+      <div class="u">какие у меня есть помощники на звонке?</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="a">
+        <p>Доступные помощники:</p>
+        <div class="lst">
+          <div class="r"><b>Продажи</b><span>sales · подсказки по скрипту продаж</span></div>
+          <div class="r"><b>CustDev</b><span>custdev · вопросы о прошлом опыте</span></div>
+          <div class="r"><b>Расшивка и интервью</b><span>interview · подсказки на интервью</span></div>
+          <div class="r"><b>Саммари по ходу звонка</b><span>summary-live · конспект, пока идёт звонок</span></div>
+          <div class="r"><b>Саммари звонка</b><span>summary · итог одним ответом</span></div>
+          <div class="r"><b>Heardly</b><span>heardly · состояние звонка и вопросы по нему</span></div>
+          <div class="r own ringed"><b>Онбординг клиента</b><span>own-онбординг-клиента · ваш скрипт</span></div>
+        </div>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="own-call-script-list-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:330px">
+      <div class="u">which call assistants do I have?</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="a">
+        <p>Available assistants:</p>
+        <div class="lst">
+          <div class="r"><b>Продажи</b><span>sales · hints from a sales script</span></div>
+          <div class="r"><b>CustDev</b><span>custdev · questions about past behaviour</span></div>
+          <div class="r"><b>Расшивка и интервью</b><span>interview · interview hints</span></div>
+          <div class="r"><b>Саммари по ходу звонка</b><span>summary-live · notes while the call runs</span></div>
+          <div class="r"><b>Саммари звонка</b><span>summary · a one-reply recap</span></div>
+          <div class="r"><b>Heardly</b><span>heardly · call state and questions about it</span></div>
+          <div class="r own ringed"><b>Client onboarding</b><span>own-client-onboarding · your script</span></div>
+        </div>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 3: command list in Claude Code -->
+<div class="shot" data-name="own-call-script-commands">
+  <div class="win dark">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">~ — claude</div></div>
+    <div class="term" style="min-height:230px"><div class="box"><span class="w">&gt;</span> /mcp__heardly__<span class="cur"></span></div>
+<span class="d">  /mcp__heardly__custdev</span>
+<span class="d">  /mcp__heardly__heardly</span>
+<span class="d">  /mcp__heardly__interview</span>
+<span class="d">  /mcp__heardly__sales</span>
+<span class="d">  /mcp__heardly__summary-live</span>
+<span class="d">  /mcp__heardly__summary</span>
+<span class="y" style="outline:2px solid #EBA27E;outline-offset:2px;border-radius:4px">  /mcp__heardly__own-онбординг-клиента</span>  <span class="d">Ваш скрипт «Онбординг клиента»</span></div>
+  </div>
+</div>
+<div class="shot" data-name="own-call-script-commands-en">
+  <div class="win dark">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">~ — claude</div></div>
+    <div class="term" style="min-height:230px"><div class="box"><span class="w">&gt;</span> /mcp__heardly__<span class="cur"></span></div>
+<span class="d">  /mcp__heardly__custdev</span>
+<span class="d">  /mcp__heardly__heardly</span>
+<span class="d">  /mcp__heardly__interview</span>
+<span class="d">  /mcp__heardly__sales</span>
+<span class="d">  /mcp__heardly__summary-live</span>
+<span class="d">  /mcp__heardly__summary</span>
+<span class="y" style="outline:2px solid #EBA27E;outline-offset:2px;border-radius:4px">  /mcp__heardly__own-client-onboarding</span>  <span class="d">Your script “Client onboarding”</span></div>
+  </div>
+</div>
+
+<!-- THUMB -->
+<div class="shot thumb t-sales" data-name="own-call-script-thumb">
+  <div class="u">сохрани мой скрипт «Онбординг клиента»</div>
+  <div class="a">Скрипт сохранён. Он в списке помощников на звонке.</div>
+</div>
+<div class="shot thumb t-sales" data-name="own-call-script-thumb-en">
+  <div class="u">save my script “Client onboarding”</div>
+  <div class="a">Script saved. It is in the call assistants list.</div>
+</div>
+</body></html>

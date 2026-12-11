@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Письма и сообщения голосом: почта, Slack, Telegram — Heardly</title>
+<meta name="description" content="Зажмите клавишу, скажите ответ, отпустите: текст окажется в поле, где стоит курсор. Короткие ответы в чате, письма абзацами, переписанный голосом абзац. Распознавание локальное и работает без интернета.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Каждый день</span><span lang="en">Everyday</span></span><span><span lang="ru">7 мин</span><span lang="en">7 min</span></span><span class="uc-plan"><span lang="ru">Бесплатно</span><span lang="en">Free</span></span><span class="uc-chip"><span lang="ru">Диктовка</span><span lang="en">Dictation</span></span><span class="uc-chip"><span lang="ru">Без интернета</span><span lang="en">Offline</span></span></div>
+    <h1><span lang="ru">Письма и сообщения голосом: почта, Slack, Telegram</span><span lang="en">Emails and messages by voice: mail, Slack, Telegram</span></h1>
+    <p class="d-lede"><span lang="ru">Зажмите клавишу, скажите ответ, отпустите: текст окажется в поле, где стоит курсор. Короткие ответы в чате, письма абзацами, переписанный голосом абзац. Распознавание локальное и работает без интернета.</span><span lang="en">Hold a key, say your reply, let go: the text appears in the field where the cursor is. Short chat replies, emails paragraph by paragraph, a paragraph rewritten by voice. Recognition is local and works offline.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/voice-messages-cover.png" alt="Письма и сообщения голосом: почта, Slack, Telegram"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/voice-messages-cover-en.png" alt="Emails and messages by voice: mail, Slack, Telegram"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Heardly на Mac. Диктовка бесплатна и без ограничений по времени.</span><span lang="en">Heardly on your Mac. Dictation is free and has no time limit.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Любое приложение с текстовым полем: почта, Slack, Telegram, мессенджер в браузере.</span><span lang="en">Any app with a text field: mail, Slack, Telegram, a messenger in a browser.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Загруженная локальная модель. После загрузки диктовка работает без интернета.</span><span lang="en">The local model downloaded. After that, dictation works without internet.</span></span></li></ul>
+    <h2 id="hold"><span lang="ru">1. Настройте «Удержание» для коротких ответов</span><span lang="en">1. Set up “Hold” for short replies</span></h2>
+    <p><span lang="ru">Для коротких ответов удобнее держать клавишу: зажали, сказали, отпустили, и текст на месте. Для длинных писем лучше «Нажатие»: одно нажатие включает запись, второе выключает.</span><span lang="en">For short replies it is easier to hold the key: hold it, speak, let go, and the text is in. For long emails “Toggle” is better: one press starts recording, the second stops it.</span></p>
+    <figure class="mid" lang="ru"><img src="../docs/img/settings-general.png" alt="Настройки → Основные: горячая клавиша и переключатель «Активация диктовки при» между «Нажатие» и «Удержание»" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="../docs/img/settings-general-en.png" alt="Settings → General: the hotkey and the Activation switch between Toggle and Hold" loading="lazy"></figure>
+    <p><span lang="ru">Настройки → Основные, строка «Активация диктовки при», режим «Удержание». Клавиша по умолчанию — правый ⌘, её можно сменить в строке «Горячая клавиша».</span><span lang="en">Settings → General, the “Activation” row, “Hold” mode. The default key is right ⌘; change it in the “Hotkey” row.</span></p>
+    <h2 id="chat"><span lang="ru">2. Ответьте в чате</span><span lang="en">2. Reply in a chat</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Поставьте курсор в поле ответа</span><span lang="en">Click into the reply field</span></b>
+    <p><span lang="ru">Подойдёт Slack, Telegram или мессенджер в браузере: Heardly вставляет текст в любое приложение.</span><span lang="en">Slack, Telegram or a messenger in a browser all work: Heardly inserts text into any app.</span></p></li><li><b><span lang="ru">Зажмите клавишу и скажите ответ</span><span lang="en">Hold the key and say the reply</span></b>
+    <p><span lang="ru">Пока клавиша зажата, внизу экрана видна панель с волной. Знаки препинания проговаривать не нужно.</span><span lang="en">While the key is down, the bar with a waveform is visible at the bottom of the screen. You do not need to say the punctuation.</span></p></li><li><b><span lang="ru">Отпустите клавишу</span><span lang="en">Let go of the key</span></b>
+    <p><span lang="ru">Текст появится в поле. Прочитайте и отправьте. Если сказали не то, нажмите esc до того, как отпустите клавишу: в поле ничего не попадёт.</span><span lang="en">The text appears in the field. Read it and send. If you said the wrong thing, press esc before you release the key: nothing is inserted.</span></p>
+    <figure class="mid" lang="ru"><img src="img/voice-messages-chat.png" alt="Рабочий чат: вопрос коллеги и ответ, продиктованный голосом, в поле ввода" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/voice-messages-chat-en.png" alt="A team chat: a colleague&#x27;s question and the reply dictated by voice in the input box" loading="lazy"></figure></li></ol>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Что сказать</span><span lang="en">What to say</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Да, успеваем. Осталась одна правка в оплате, закончу к вечеру.</pre><pre lang="en">Yes, we are. One fix left in checkout, I&#x27;ll finish by this evening.</pre></div>
+    <h2 id="mail"><span lang="ru">3. Письмо абзацами</span><span lang="en">3. An email paragraph by paragraph</span></h2>
+    <p><span lang="ru">В длинном письме переключитесь на «Нажатие», нажмите клавишу, скажите абзац и нажмите ещё раз. Следующий абзац диктуйте так же: Heardly смотрит на текст перед курсором, если поле его отдаёт. Если там конец предложения, новая фраза начнётся с заглавной, а если вы остановились посреди фразы, текст продолжится со строчной. Если поле текст не отдаёт (так бывает в терминалах и части веб-форм), фраза начнётся с заглавной.</span><span lang="en">For a longer email switch to “Toggle”, press the key, say a paragraph and press again. Dictate the next paragraph the same way: Heardly looks at the text before the cursor, if the field exposes it. If a sentence just ended, the new one starts with a capital letter; if you stopped mid-sentence, the text continues in lower case. If the field does not expose its text (terminals and some web forms), the phrase starts with a capital.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Что сказать</span><span lang="en">What to say</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Спасибо за письмо. Первые макеты пришлю в четверг до обеда, остальные в пятницу.</pre><pre lang="en">Thanks for your email. I&#x27;ll send the first mock-ups on Thursday before lunch and the rest on Friday.</pre></div>
+    <h2 id="rewrite"><span lang="ru">4. Перепишите абзац голосом</span><span lang="en">4. Rewrite a paragraph by voice</span></h2>
+    <p><span lang="ru">Если абзац получился не таким, выделите его, нажмите клавишу и скажите новую версию. Продиктованный текст заменит выделенный.</span><span lang="en">If a paragraph came out wrong, select it, press the key and say the new version. The dictated text replaces the selection.</span></p>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Выделите абзац</span><span lang="en">Select the paragraph</span></b></li><li><b><span lang="ru">Нажмите клавишу и скажите новую версию</span><span lang="en">Press the key and say the new version</span></b>
+    <figure class="mid" lang="ru"><img src="img/voice-messages-select.png" alt="Письмо с выделенным абзацем про смету и панель диктовки под окном: идёт запись новой версии" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="img/voice-messages-select-en.png" alt="An email with the paragraph about the estimate selected and the dictation bar below the window: the new version is being recorded" loading="lazy"></figure></li><li><b><span lang="ru">Остановите запись</span><span lang="en">Stop recording</span></b>
+    <p><span lang="ru">Выделенное заменится новым текстом. Остальное письмо не изменится.</span><span lang="en">The selection is replaced by the new text. The rest of the email stays as it was.</span></p></li></ol>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Что сказать вместо выделенного</span><span lang="en">What to say in place of the selection</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">По смете: пришлю разбивку по этапам в среду. Созвон не нужен, если вопросов не останется.</pre><pre lang="en">About the estimate: I&#x27;ll send the breakdown by stage on Wednesday. No call needed unless questions remain.</pre></div>
+    <h2 id="quiet"><span lang="ru">5. Тишина вокруг и имена</span><span lang="en">5. A quiet setting and names</span></h2>
+    <p><span lang="ru">Если играет музыка или идёт видео, звук попадает в микрофон вместе с вашей речью и портит распознавание. В Настройки → Диктовка есть строка «Звук других приложений»: «Не трогать», «Ставить на паузу», «Делать тише» или «Выключать звук». Если вы её не меняли, стоит «Выключать звук»: на время записи остальные приложения замолкают, а когда запись закончится, звук возвращается. «Ставить на паузу» останавливает музыку или видео и продолжает с того же места. Если микрофон у вас Bluetooth-гарнитура, которая ещё и играет звук, Heardly вместо тишины снижает громкость.</span><span lang="en">If music or a video is playing, the sound reaches the microphone together with your voice and hurts recognition. Settings → Dictation has an “Other apps' sound” row: “Leave alone”, “Pause”, “Turn down” or “Silence”. If you have not touched it, “Silence” is on: the other apps go quiet while you record, and the sound comes back when the recording ends. “Pause” stops music or video and resumes from the same spot. If your mic is a Bluetooth headset that also plays the sound, Heardly turns the volume down instead of silencing.</span></p>
+    <figure class="mid" lang="ru"><img src="../docs/img/settings-dictation.png" alt="Настройки → Диктовка: вид диктовки, словарь замен и строка «Звук других приложений»" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="../docs/img/settings-dictation-en.png" alt="Settings → Dictation: the dictation view, the replacement list and the “Other apps&#x27; sound” row" loading="lazy"></figure>
+    <p><span lang="ru">Имена коллег и клиентов, которые модель пишет по-разному, занесите в словарь замен: одно правило на строку, «как слышится → как писать».</span><span lang="en">Names of colleagues and clients that the model keeps spelling differently go into the replacement list: one rule per line, “how it sounds → how to write it”.</span></p>
+    <figure class="mid" lang="ru"><img src="../docs/img/replacements.png" alt="Окно «Словарь замен»: правила в формате «как слышится → как писать»" loading="lazy"></figure>
+    <figure class="mid" lang="en"><img src="../docs/img/replacements-en.png" alt="The “Replacement list” window: rules written as “how it sounds → how to write it”" loading="lazy"></figure>
+    <h2 id="result"><span lang="ru">6. Что получится</span><span lang="en">6. What you get</span></h2>
+    <p><span lang="ru">Письмо, в котором два абзаца надиктованы, а третий переписан голосом:</span><span lang="en">An email in which two paragraphs were dictated and the third rewritten by voice:</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что в письме</span><span lang="en">What the email says</span></div><div lang="ru"><p><b>Тема:</b> Re: Сроки по сайту</p><p>Добрый день, Ирина.</p><p>Спасибо за письмо. Первые макеты пришлю в четверг до обеда, остальные в пятницу.</p><p>По смете: пришлю разбивку по этапам в среду. Созвон не нужен, если вопросов не останется.</p><p>Марина</p></div><div lang="en"><p><b>Subject:</b> Re: Website timeline</p><p>Hello Irina,</p><p>Thanks for your email. I'll send the first mock-ups on Thursday before lunch and the rest on Friday.</p><p>About the estimate: I'll send the breakdown by stage on Wednesday. No call needed unless questions remain.</p><p>Marina</p></div></div>
+    <h2 id="next"><span lang="ru">7. Что ещё можно сказать</span><span lang="en">7. More things to say</span></h2>
+    <p><span lang="ru">Ответы на типичные ситуации, которые удобно диктовать зажатой клавишей:</span><span lang="en">Replies for typical situations that are easy to dictate with the key held:</span></p>
+    <h3 id="next-no"><span lang="ru">Вежливо отказаться</span><span lang="en">Decline politely</span></h3>
+    <p><span lang="ru">Короткий отказ не требует правок, если сказать его целиком.</span><span lang="en">A short refusal needs no editing if you say it in one go.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Спасибо, что подумали обо мне. В этом месяце я не успеваю, давайте вернёмся к этому в январе.</pre><pre lang="en">Thank you for thinking of me. I can&#x27;t take it on this month, let&#x27;s come back to it in January.</pre></div>
+    <h3 id="next-move"><span lang="ru">Перенести встречу</span><span lang="en">Move a meeting</span></h3>
+    <p><span lang="ru">Хорошо работает в Telegram и Slack, где ответ нужен сразу.</span><span lang="en">Works well in Telegram and Slack, where the answer is needed right away.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Давай перенесём созвон на завтра на три часа дня. Если не подходит, предложи время сам.</pre><pre lang="en">Let&#x27;s move the call to tomorrow at three in the afternoon. If that doesn&#x27;t work, suggest a time.</pre></div>
+    <h3 id="next-confirm"><span lang="ru">Подтвердить договорённость</span><span lang="en">Confirm an agreement</span></h3>
+    <p><span lang="ru">Фразу из двух предложений проще сказать, чем напечатать.</span><span lang="en">A two-sentence phrase is easier to say than to type.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Подтверждаю: встречаемся в пятницу в одиннадцать у входа. Если что-то изменится, напишу утром.</pre><pre lang="en">Confirmed: we meet on Friday at eleven at the entrance. If anything changes I&#x27;ll write in the morning.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-offline"><span lang="ru">Без интернета тоже работает</span><span lang="en">It works offline too</span></h3>
+    <p><span lang="ru">Модель распознавания хранится на Mac: после загрузки диктовке не нужен интернет, например в самолёте. Каждая диктовка сохраняется в Истории, в разделе «Диктовки». Подробнее — на странице <a href="../docs/history.html">«История»</a>.</span><span lang="en">The recognition model lives on your Mac: once it is downloaded, dictation needs no internet, for example on a plane. Every dictation is saved in History under “Dictations”. More on the <a href="../docs/history.html">History page</a>.</span></p>
+    <h3 id="tip-read"><span lang="ru">Heardly вставляет сказанное как есть</span><span lang="en">Heardly inserts what you said as is</span></h3>
+    <p><span lang="ru">Heardly убирает слова-паразиты вроде «ну» и «эээ» и расставляет знаки препинания, но стиль не переписывает и мысли не правит. Если фраза вышла резкой, скажите её заново мягче: выделите и перепишите голосом, как в шаге 4. Перед отправкой всегда читайте письмо глазами, особенно имена, числа и даты.</span><span lang="en">Heardly strips filler words like “um” and adds punctuation, but it does not restyle your text or fix your thinking. If a phrase came out blunt, say it again more gently: select it and rewrite it by voice, as in step 4. Always read the email before sending, especially names, numbers and dates.</span></p>
+    <h3 id="tip-mic"><span lang="ru">Если волна стоит на месте</span><span lang="en">If the wave stays flat</span></h3>
+    <p><span lang="ru">Если волна на панели не двигается, пока вы говорите, Heardly вас не слышит: проверьте микрофон в Настройки → Основные. Буфер обмена Heardly возвращает через полсекунды после вставки, поэтому скопированная ссылка или пароль не пропадут. О приглушении других приложений — на странице <a href="../docs/muffle.html">«Звук других приложений»</a>.</span><span lang="en">If the wave on the bar does not move while you talk, Heardly does not hear you: check the microphone in Settings → General. Heardly puts the clipboard back half a second after inserting, so a copied link or password is not lost. More on silencing other apps on <a href="../docs/muffle.html">this page</a>.</span></p>
+    <h3 id="tip-paste"><span lang="ru">Текст не вставился, но лежит в буфере</span><span lang="en">The text did not go in but sits on the clipboard</span></h3>
+    <p><span lang="ru">Для вставки Heardly нужен доступ в «Универсальном доступе». Без него текст остаётся в буфере обмена: вставьте его через ⌘V и выдайте доступ в Системных настройках. В Истории он сохранится в любом случае.</span><span lang="en">Heardly needs Accessibility access to insert text. Without it the text stays on the clipboard: paste it with ⌘V and grant the access in System Settings. It is saved to History either way.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="dictate-prompts.html" data-cat="engineering" data-tools="dictation"><span class="uc-thumb"><img lang="ru" src="img/dictate-prompts-thumb.png" alt="" loading="lazy"><img lang="en" src="img/dictate-prompts-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Длинные промпты для Claude Code, Cursor и ChatGPT голосом</span><span lang="en">Dictate long prompts into Claude Code, Cursor and ChatGPT</span></b><span class="uc-meta"><span lang="ru">Разработка</span><span lang="en">Engineering</span> · <span lang="ru">8 мин</span><span lang="en">8 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Диктовка</span><span lang="en">Dictation</span></span></span></span></a><a class="uc-card" href="brain-dump-to-plan.html" data-cat="everyday" data-tools="dictation"><span class="uc-thumb"><img lang="ru" src="img/brain-dump-to-plan-thumb.png" alt="" loading="lazy"><img lang="en" src="img/brain-dump-to-plan-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Из потока мыслей в план: наговорите, а чат разложит</span><span lang="en">From a brain dump to a plan: talk it out, let a chat sort it</span></b><span class="uc-meta"><span lang="ru">Каждый день</span><span lang="en">Everyday</span> · <span lang="ru">6 мин</span><span lang="en">6 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Диктовка</span><span lang="en">Dictation</span></span></span></span></a><a class="uc-card" href="meeting-summary.html" data-cat="meetings" data-tools="live chat"><span class="uc-thumb"><img lang="ru" src="img/meeting-summary-thumb.png" alt="" loading="lazy"><img lang="en" src="img/meeting-summary-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></b><span class="uc-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

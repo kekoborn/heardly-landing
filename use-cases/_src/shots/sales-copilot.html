@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .hcard .hint .stg { display:block; margin-top:6px; font-size:12.5px; color:#9E5429; }
+  .hcard .hint p b { display:inline; font-size:inherit; letter-spacing:0; color:inherit; margin:0; }
+  .menu { position:absolute; background:#fff; border-radius:12px; box-shadow:0 0 0 1px var(--line-2), 0 18px 44px -14px rgba(35,38,51,.4); padding:6px; font-size:14.5px; min-width:230px; z-index:6; }
+  .menu .it { padding:8px 12px; border-radius:8px; display:flex; gap:10px; align-items:center; }
+  .menu .it.sel { background:rgba(94,106,210,.12); }
+  .menu .it .sub { color:var(--t3); margin-left:auto; }
+  .menu .hd { padding:6px 12px 4px; font-size:11.5px; letter-spacing:.06em; color:var(--t3); text-transform:uppercase; }
+  .mk { z-index:9; }
+  .sw { display:inline-block; width:44px; height:26px; border-radius:13px; background:var(--mic); position:relative; vertical-align:middle; }
+  .sw::after { content:""; position:absolute; right:3px; top:3px; width:20px; height:20px; border-radius:50%; background:#fff; }
+</style></head>
+<body>
+
+<!-- COVER -->
+<div class="shot" data-name="sales-copilot-cover">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:400px">
+      <div class="u">запусти помощника на звонке, продажи. Клиент — Анна, сеть кофеен, цель — договориться о демо</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="hcard" style="max-width:640px">
+        <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Идёт запись</span></div>
+        <div class="rows">
+          <span class="who">Я</span><span class="tm">03:02</span><span>Расскажите, как у вас сейчас устроена работа с заявками?</span>
+          <span class="who them">Компьютер</span><span class="tm">03:09</span><span>Вручную, в таблице. Часть заявок просто теряется.</span>
+          <span class="who them">Компьютер</span><span class="tm">03:20</span><span>Штук тридцать в месяц, наверное.</span>
+        </div>
+        <div class="hint"><b>ПОДСКАЗКИ</b><p>[03:20] ▸ Спроси: Во сколько вам обходится одна потерянная заявка?</p><span class="stg">Этап: Боль · оценить цену проблемы</span></div>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="sales-copilot-cover-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:400px">
+      <div class="u">start the call assistant, sales. Client is Anna, a coffee shop chain, goal: book a demo</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="hcard" style="max-width:640px">
+        <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Recording</span></div>
+        <div class="rows">
+          <span class="who">Me</span><span class="tm">03:02</span><span>How do you handle incoming requests at the moment?</span>
+          <span class="who them">Computer</span><span class="tm">03:09</span><span>By hand, in a spreadsheet. Some requests just get lost.</span>
+          <span class="who them">Computer</span><span class="tm">03:20</span><span>Thirty a month, maybe.</span>
+        </div>
+        <div class="hint"><b>HINTS</b><p>[03:20] ▸ Ask: What does one lost request cost you?</p><span class="stg">Stage: Pain · put a price on the problem</span></div>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP: settings switch is real (mcp-settings). STEP 2: start assistant from the + menu -->
+<div class="shot" data-name="sales-copilot-menu">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:330px">
+      <div style="flex:1"></div>
+      <div class="composer" style="margin-top:300px"><span class="att">+</span><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+  <div class="menu" style="left:44px; top:90px; width:280px">
+    <div class="it">Добавить файлы</div>
+    <div class="it">Проекты</div>
+    <div class="it sel ringed"><b>Heardly</b><span class="sub">›</span></div>
+  </div>
+  <div class="menu" style="left:332px; top:130px; width:420px">
+    <div class="it">Помощник на звонке: CustDev</div>
+    <div class="it">Помощник на звонке: Heardly</div>
+    <div class="it">Помощник на звонке: Расшивка и интервью</div>
+    <div class="it sel ringed">Помощник на звонке: Продажи</div>
+    <div class="it">Помощник на звонке: Саммари по ходу звонка</div>
+    <div class="it">Помощник на звонке: Саммари звонка</div>
+  </div>
+  <div class="mk" style="left:292px;top:96px">1</div>
+  <div class="mk" style="left:656px;top:260px">2</div>
+</div>
+<div class="shot" data-name="sales-copilot-menu-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude</div></div>
+    <div class="chat" style="min-height:330px">
+      <div style="flex:1"></div>
+      <div class="composer" style="margin-top:300px"><span class="att">+</span><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+  <div class="menu" style="left:44px; top:90px; width:280px">
+    <div class="it">Add files</div>
+    <div class="it">Projects</div>
+    <div class="it sel ringed"><b>Heardly</b><span class="sub">›</span></div>
+  </div>
+  <div class="menu" style="left:332px; top:130px; width:420px">
+    <div class="it">Помощник на звонке: CustDev</div>
+    <div class="it">Помощник на звонке: Heardly</div>
+    <div class="it">Помощник на звонке: Расшивка и интервью</div>
+    <div class="it sel ringed">Помощник на звонке: Продажи</div>
+    <div class="it">Помощник на звонке: Саммари по ходу звонка</div>
+    <div class="it">Помощник на звонке: Саммари звонка</div>
+  </div>
+  <div class="mk" style="left:292px;top:96px">1</div>
+  <div class="mk" style="left:656px;top:260px">2</div>
+</div>
+
+<!-- STEP: reading a hint -->
+<div class="shot pad" data-name="sales-copilot-hint">
+  <div class="hcard" style="max-width:none">
+    <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Идёт запись</span></div>
+    <div class="rows">
+      <span class="who them">Компьютер</span><span class="tm">11:40</span><span>У нас уже есть таблица, она работает.</span>
+      <span class="who">Я</span><span class="tm">11:46</span><span>Понял. Скажите, что в ней вас устраивает?</span>
+      <span class="who them">Компьютер</span><span class="tm">11:55</span><span>Привычно. Но вечером заявки видят не все, это бесит.</span>
+    </div>
+    <div class="hint ringed" style="outline-offset:-4px"><b>ПОДСКАЗКИ</b><p>[11:55] ▸ Спроси: Что происходит с заявкой, которую вечером никто не увидел?</p><span class="stg">Этап: Боль · понять последствия</span></div>
+  </div>
+  <div class="mk" style="right:42px;top:206px">1</div>
+</div>
+<div class="shot pad" data-name="sales-copilot-hint-en">
+  <div class="hcard" style="max-width:none">
+    <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Recording</span></div>
+    <div class="rows">
+      <span class="who them">Computer</span><span class="tm">11:40</span><span>We already have a spreadsheet, it works.</span>
+      <span class="who">Me</span><span class="tm">11:46</span><span>Got it. What do you like about it?</span>
+      <span class="who them">Computer</span><span class="tm">11:55</span><span>It’s familiar. But in the evening not everyone sees new requests, which is annoying.</span>
+    </div>
+    <div class="hint ringed" style="outline-offset:-4px"><b>HINTS</b><p>[11:55] ▸ Ask: What happens to a request nobody saw in the evening?</p><span class="stg">Stage: Pain · understand the consequences</span></div>
+  </div>
+  <div class="mk" style="right:42px;top:206px">1</div>
+</div>
+
+<!-- STEP: restart -->
+<div class="shot" data-name="sales-copilot-restart">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">ChatGPT</div></div>
+    <div class="chat" style="min-height:250px">
+      <div class="u">запусти помощника на звонке, продажи. Клиент — Анна, кофейни, цель — демо</div>
+      <div class="a muted">… ответ оборвался на середине звонка (предел длины хода в клиенте)</div>
+      <div class="u ringed">запусти помощника снова</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="sales-copilot-restart-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">ChatGPT</div></div>
+    <div class="chat" style="min-height:250px">
+      <div class="u">start the call assistant, sales. Client is Anna, coffee shops, goal: demo</div>
+      <div class="a muted">… the reply stopped in the middle of the call (the client’s limit on how long one turn may run)</div>
+      <div class="u ringed">start the assistant again</div>
+      <div class="tool"><b>Heardly</b> · start_call_assistant</div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- THUMB -->
+<div class="shot thumb t-sales" data-name="sales-copilot-thumb">
+  <div class="hcard" style="box-shadow:0 10px 30px -18px rgba(35,38,51,.5)">
+    <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Идёт запись</span></div>
+    <div class="rows"><span class="who them">Компьютер</span><span class="tm">03:20</span><span>Штук тридцать в месяц</span></div>
+    <div class="hint"><b>ПОДСКАЗКИ</b><p>▸ Спроси: во сколько вам обходится одна потерянная заявка?</p></div>
+  </div>
+</div>
+<div class="shot thumb t-sales" data-name="sales-copilot-thumb-en">
+  <div class="hcard" style="box-shadow:0 10px 30px -18px rgba(35,38,51,.5)">
+    <div class="hh"><span class="logo">h</span>Heardly Live<span class="st">Recording</span></div>
+    <div class="rows"><span class="who them">Computer</span><span class="tm">03:20</span><span>Thirty a month, maybe</span></div>
+    <div class="hint"><b>HINTS</b><p>▸ Ask: what does one lost request cost you?</p></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+  .doc blockquote { margin:6px 0; padding:2px 0 2px 14px; border-left:3px solid var(--mic); color:var(--t2); font-style:italic; }
+  .miss { background:#FBF3E4; border-radius:10px; padding:14px 18px; margin-top:16px; box-shadow:0 0 0 1px rgba(208,138,46,.35) inset; }
+  .miss b { display:block; font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:#9A6414; margin-bottom:4px; }
+  .miss ul { margin:4px 0 0; padding-left:20px; } .miss li { margin:3px 0; }
+  .files .r.h { color:var(--t3); }
+  .files .r { grid-template-columns:22px 1fr 120px; }
+  .files .r .ic.fold { background:#F3E7C4; box-shadow:0 0 0 1px rgba(208,138,46,.4) inset; border-radius:3px; }
+  .side { padding:18px 22px; background:var(--bg); border-bottom:1px solid var(--line); }
+  .side .nm { font-weight:600; font-size:16px; } .side .ds { color:var(--t3); font-size:13px; margin-top:2px; }
+  .chat .a .sec { background:#fff; border-radius:12px; box-shadow:0 0 0 1px var(--line-2); padding:12px 16px; margin:8px 0; font-size:14px; }
+  .chat .a .sec .lb { font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--t3); font-weight:600; margin-bottom:4px; }
+  .doc td.pr { white-space:nowrap; }
+</style></head>
+<body>
+
+<!-- COVER -->
+<div class="shot" data-name="proposal-from-call-cover">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Предложение для «Лоскут»</div></div>
+    <div class="doc">
+      <h1>Предложение для магазина «Лоскут»</h1>
+      <div class="meta">По звонку 12 ноября · черновик для проверки</div>
+      <h2>Ваша задача вашими словами</h2>
+      <blockquote>«На айфонах корзина просто не открывается, и люди уходят» <span class="tc">06:41</span></blockquote>
+      <blockquote>«Хотим успеть до весенней распродажи в марте» <span class="tc">09:12</span></blockquote>
+      <h2>Что предлагаем</h2>
+      <table>
+        <tr><th>Пакет</th><th>Что входит</th><th>Срок</th><th>Цена</th></tr>
+        <tr><td><b>Базовый</b></td><td>Исправление корзины, ускорение мобильной версии</td><td>2 недели</td><td class="pr">90 000 ₽</td></tr>
+        <tr><td><b>Стандарт</b></td><td>Базовый + новая карточка товара</td><td>4 недели</td><td class="pr">180 000 ₽</td></tr>
+      </table>
+      <h2>Похожий кейс</h2>
+      <div>Магазин товаров для дома: после правок корзины на мобильных оформление заказа стало проходить без ошибок.</div>
+      <div class="miss"><b>Чего не хватает для предложения</b><ul>
+        <li>Бюджет не назвали: два пакета даны без привязки к сумме</li>
+        <li>Не ясно, кто принимает решение, кроме Анны</li></ul></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="proposal-from-call-cover-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Proposal for Loskut</div></div>
+    <div class="doc">
+      <h1>Proposal for the Loskut store</h1>
+      <div class="meta">From the call on 12 November · draft for review</div>
+      <h2>Your task in your own words</h2>
+      <blockquote>“On iPhones the cart just won’t open, and people leave” <span class="tc">06:41</span></blockquote>
+      <blockquote>“We want to be ready before the spring sale in March” <span class="tc">09:12</span></blockquote>
+      <h2>What we propose</h2>
+      <table>
+        <tr><th>Package</th><th>Includes</th><th>Time</th><th>Price</th></tr>
+        <tr><td><b>Basic</b></td><td>Cart fix, faster mobile version</td><td>2 weeks</td><td class="pr">$1,100</td></tr>
+        <tr><td><b>Standard</b></td><td>Basic + a new product page</td><td>4 weeks</td><td class="pr">$2,200</td></tr>
+      </table>
+      <h2>A similar case</h2>
+      <div>A home goods store: after the mobile cart fixes, checkout stopped failing.</div>
+      <div class="miss"><b>What is missing for the proposal</b><ul>
+        <li>No budget was named: the two packages are not tied to an amount</li>
+        <li>It is unclear who else decides besides Anna</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 1: project files -->
+<div class="shot w680" data-name="proposal-from-call-files">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Проект</div></div>
+    <div class="side"><div class="nm">Продажи студии</div><div class="ds">Инструкции и файлы проекта</div></div>
+    <div class="files">
+      <div class="r h"><span></span><span>Файлы проекта</span><span>Размер</span></div>
+      <div class="r ringed" style="outline-offset:-3px"><span class="ic"></span><span>price.md</span><span>2 КБ</span></div>
+      <div class="r"><span class="ic"></span><span>cases/магазин-товаров-для-дома.md</span><span>3 КБ</span></div>
+      <div class="r"><span class="ic"></span><span>cases/школа-онлайн.md</span><span>3 КБ</span></div>
+      <div class="r"><span class="ic"></span><span>kp-template.md</span><span>1 КБ</span></div>
+    </div>
+  </div>
+</div>
+<div class="shot w680" data-name="proposal-from-call-files-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Project</div></div>
+    <div class="side"><div class="nm">Studio sales</div><div class="ds">Instructions and project files</div></div>
+    <div class="files">
+      <div class="r h"><span></span><span>Project files</span><span>Size</span></div>
+      <div class="r ringed" style="outline-offset:-3px"><span class="ic"></span><span>price.md</span><span>2 KB</span></div>
+      <div class="r"><span class="ic"></span><span>cases/home-goods-store.md</span><span>3 KB</span></div>
+      <div class="r"><span class="ic"></span><span>cases/online-school.md</span><span>3 KB</span></div>
+      <div class="r"><span class="ic"></span><span>proposal-template.md</span><span>1 KB</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 2: the request in the project chat -->
+<div class="shot" data-name="proposal-from-call-ask">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Продажи студии</div></div>
+    <div class="chat" style="min-height:380px">
+      <div class="u ringed">@Heardly сделай предложение по последнему звонку. Цены только из price.md, кейс из cases/. Задачу клиента — его словами, с таймкодами. Отдельным списком — чего не хватает.</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p>Готово. Предложение собрано из расшифровки и файлов проекта:</p>
+        <div class="sec"><div class="lb">Источники</div>Цитаты — звонок, <span class="tc">06:41</span> и <span class="tc">09:12</span> · цены — price.md · кейс — cases/магазин-товаров-для-дома.md</div>
+        <div class="sec"><div class="lb">Чего не хватает</div>Бюджет не назван · неясно, кто ещё принимает решение</div>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="proposal-from-call-ask-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Studio sales</div></div>
+    <div class="chat" style="min-height:380px">
+      <div class="u ringed">@Heardly make a proposal from the last call. Prices only from price.md, the case from cases/. The client’s task in their own words, with timecodes. A separate list of what is missing.</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p>Done. The proposal is built from the transcript and the project files:</p>
+        <div class="sec"><div class="lb">Sources</div>Quotes — the call, <span class="tc">06:41</span> and <span class="tc">09:12</span> · prices — price.md · case — cases/home-goods-store.md</div>
+        <div class="sec"><div class="lb">What is missing</div>No budget named · unclear who else decides</div>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- STEP 3: check the quote at its timecode -->
+<div class="shot" data-name="proposal-from-call-check">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Продажи студии</div></div>
+    <div class="chat" style="min-height:310px">
+      <div class="u">Покажи реплику Анны на 06:41 целиком, с тем, что было до неё</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p><span class="tc">06:33</span> <b>Я:</b> Что сейчас мешает продажам?</p>
+        <p class="ringed" style="margin-left:4px"><span class="tc">06:41</span> <b>Компьютер:</b> На айфонах корзина просто не открывается, и люди уходят.</p>
+        <p><span class="tc">06:50</span> <b>Я:</b> Давно это так?</p>
+      </div>
+      <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+<div class="shot" data-name="proposal-from-call-check-en">
+  <div class="win">
+    <div class="tb"><i></i><i></i><i></i><div class="ttl">Claude · Studio sales</div></div>
+    <div class="chat" style="min-height:310px">
+      <div class="u">Show Anna’s line at 06:41 in full, with what came before it</div>
+      <div class="tool"><b>Heardly</b> · get_recording_transcript</div>
+      <div class="a">
+        <p><span class="tc">06:33</span> <b>Me:</b> What gets in the way of sales right now?</p>
+        <p class="ringed" style="margin-left:4px"><span class="tc">06:41</span> <b>Computer:</b> On iPhones the cart just won’t open, and people leave.</p>
+        <p><span class="tc">06:50</span> <b>Me:</b> How long has it been like this?</p>
+      </div>
+      <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- THUMB -->
+<div class="shot thumb t-sales" data-name="proposal-from-call-thumb">
+  <div class="u">Сделай предложение по звонку</div>
+  <div class="a"><div class="lbl">Чего не хватает</div><ul><li>Бюджет не назвали</li><li>Кто ещё решает — неясно</li></ul></div>
+</div>
+<div class="shot thumb t-sales" data-name="proposal-from-call-thumb-en">
+  <div class="u">Make a proposal from the call</div>
+  <div class="a"><div class="lbl">What is missing</div><ul><li>No budget named</li><li>Unclear who else decides</li></ul></div>
+</div>
+</body></html>

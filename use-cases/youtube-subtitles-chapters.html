@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Субтитры, главы и описание для видео на YouTube — Heardly</title>
+<meta name="description" content="Heardly расшифровывает видеофайл на вашем Mac и отдаёт субтитры SRT. Потом чат берёт текст с таймкодами и собирает главы, описание и теги.">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<link rel="stylesheet" href="uc.css">
+</head>
+<body class="uc">
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
+    <nav class="uc-top">
+      <a href="index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    </nav>
+    <div class="d-nav-r">
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="uc-shell">
+  <main class="d-main uc-main">
+    <a class="uc-back" href="index.html"><span lang="ru">← Все сценарии</span><span lang="en">← All use cases</span></a>
+    <div class="uc-eyebrow"><span class="uc-cat"><span lang="ru">Контент</span><span lang="en">Content</span></span><span><span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-plan"><span lang="ru">Бесплатно или Pro</span><span lang="en">Free or Pro</span></span><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Терминал</span><span lang="en">Terminal</span></span></div>
+    <h1><span lang="ru">Субтитры, главы и описание для видео на YouTube</span><span lang="en">Subtitles, chapters and a description for a YouTube video</span></h1>
+    <p class="d-lede"><span lang="ru">Heardly расшифровывает видеофайл на вашем Mac и отдаёт субтитры SRT. Потом чат берёт текст с таймкодами и собирает главы, описание и теги.</span><span lang="en">Heardly transcribes a video file on your Mac and gives you SRT subtitles. Then a chat takes the timecoded text and builds chapters, a description and tags.</span></p>
+    <figure class="uc-cover" lang="ru"><img src="img/youtube-subtitles-chapters-cover.png" alt="Субтитры, главы и описание для видео на YouTube"></figure>
+    <figure class="uc-cover" lang="en"><img src="img/youtube-subtitles-chapters-cover-en.png" alt="Subtitles, chapters and a description for a YouTube video"></figure>
+
+    <h2 id="need"><span lang="ru">Что понадобится</span><span lang="en">What you need</span></h2>
+    <ul class="uc-need"><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Готовый видеофайл или звук: mp4, mov, m4a, mp3, wav, aiff и другие аудио- и видеоформаты macOS. Картинка Heardly не нужна: берётся только звуковая дорожка.</span><span lang="en">A finished video or audio file: mp4, mov, m4a, mp3, wav, aiff and other audio and video formats macOS supports. Heardly ignores the picture and takes only the audio track.</span></span></li><li class="k-req"><span class="uc-k"><span lang="ru">Нужно</span><span lang="en">Required</span></span><span class="uc-v"><span lang="ru">Любой ИИ-чат: Claude, ChatGPT или другой. Текст вы вставите сами.</span><span lang="en">Any AI chat: Claude, ChatGPT or another. You paste the text yourself.</span></span></li><li class="k-opt"><span class="uc-k"><span lang="ru">По желанию</span><span lang="en">Optional</span></span><span class="uc-v"><span lang="ru">Бесплатно: 40 минут файлов в месяц и экспорт в TXT и SRT. Если ролик не влезает в остаток минут, нужен Pro или пробный период.</span><span lang="en">Free: 40 minutes of files a month and export to TXT and SRT. A video that does not fit the minutes you have left needs Pro or the trial.</span></span></li><li class="k-pro"><span class="uc-k"><span lang="ru">Pro</span><span lang="en">Pro</span></span><span class="uc-v"><span lang="ru">Субтитры в формате VTT (для веб-плееров) и команда <code>heardly</code> в терминале.</span><span lang="en">VTT subtitles (for web players) and the <code>heardly</code> terminal command.</span></span></li></ul>
+    <h2 id="subs"><span lang="ru">1. Получите субтитры</span><span lang="en">1. Get the subtitles</span></h2>
+    <ol class="steps uc-steps"><li><b><span lang="ru">Отдайте файл Heardly</span><span lang="en">Hand the file to Heardly</span></b>
+    <p><span lang="ru">Откройте попап Heardly и бросьте видео в зону внизу или нажмите «или выберите файл». Можно выбрать сразу несколько роликов — они встанут в очередь.</span><span lang="en">Open the Heardly panel and drop the video into the zone at the bottom, or click “or choose file”. You can pick several videos at once, they queue up.</span></p>
+    <figure class="narrow" lang="ru"><img src="../docs/img/menubar-popup.png" alt="Попап Heardly: внизу зона «Перетащите аудио/видео» и ссылка «или выберите файл»" loading="lazy"></figure>
+    <figure class="narrow" lang="en"><img src="../docs/img/menubar-popup-en.png" alt="The Heardly panel: the “Drop audio/video file” zone and the “or choose file” link at the bottom" loading="lazy"></figure></li><li><b><span lang="ru">Дождитесь расшифровки</span><span lang="en">Wait for the transcript</span></b>
+    <p><span lang="ru">Heardly откроет Историю на разделе «Файлы». Каждая реплика там с таймкодом от начала видео. <a href="../docs/files.html">Подробнее о файлах</a>.</span><span lang="en">Heardly opens History on the “Files” section. Every line has a timecode from the start of the video. <a href="../docs/files.html">More about files</a>.</span></p>
+    <figure lang="ru"><img src="../docs/img/history-files.png" alt="История, раздел «Файлы»: готовая расшифровка вебинара с таймкодами" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/history-files-en.png" alt="History, the Files section: a finished webinar transcript with timecodes" loading="lazy"></figure></li><li><b><span lang="ru">Выгрузите SRT</span><span lang="en">Export SRT</span></b>
+    <p><span lang="ru">Нажмите «Экспорт», выберите SRT и «Сохранить как SRT». Этот файл грузится в YouTube Studio как субтитры. VTT — тоже там, но в Pro. <a href="../docs/export.html">Все форматы</a>.</span><span lang="en">Press Export, choose SRT and “Save as SRT”. You upload this file to YouTube Studio as subtitles. VTT is in the same panel but needs Pro. <a href="../docs/export.html">All formats</a>.</span></p>
+    <figure lang="ru"><img src="../docs/img/export-panel.png" alt="Панель экспорта: форматы TXT, SRT, VTT, CSV, MD, HTML, PDF, DOCX и переключатель «С таймкодами»" loading="lazy"></figure>
+    <figure lang="en"><img src="../docs/img/export-panel-en.png" alt="The Export panel: TXT, SRT, VTT, CSV, MD, HTML, PDF, DOCX and the “With timecodes” switch" loading="lazy"></figure></li></ol>
+    <h3 id="subs-cli"><span lang="ru">То же из терминала</span><span lang="en">The same from the terminal</span></h3>
+    <p><span lang="ru">Если роликов много или вы любите терминал, поставьте команду в Настройки → Система → «Команда в терминале» → «Установить». Субтитры: <code>heardly video.mp4 -f srt -o video.srt</code>. Текст с таймкодами для чата: <code>heardly video.mp4 -t</code>. Команде нужен Pro. <a href="../docs/cli.html">Команда heardly</a>.</span><span lang="en">If you have many videos or like the terminal, install the command in Settings → System → “Terminal command” → Install. Subtitles: <code>heardly video.mp4 -f srt -o video.srt</code>. Timecoded text for a chat: <code>heardly video.mp4 -t</code>. The command needs Pro. <a href="../docs/cli.html">The heardly command</a>.</span></p>
+    <figure lang="ru"><img src="img/youtube-subtitles-chapters-cli.png" alt="Терминал: heardly выдаёт субтитры SRT и текст с таймкодами для демо-ролика" loading="lazy"><figcaption><span lang="ru">Настоящий вывод Heardly на коротком демо-ролике.</span><span lang="en">Real Heardly output on a short demo clip.</span></figcaption></figure>
+    <figure lang="en"><img src="img/youtube-subtitles-chapters-cli-en.png" alt="Terminal: heardly prints SRT subtitles and timecoded text for a demo clip" loading="lazy"><figcaption><span lang="ru">Настоящий вывод Heardly на коротком демо-ролике.</span><span lang="en">Real Heardly output on a short demo clip.</span></figcaption></figure>
+    <h2 id="chapters"><span lang="ru">2. Попросите главы, описание и теги</span><span lang="en">2. Ask for chapters, a description and tags</span></h2>
+    <p><span lang="ru">Возьмите текст с таймкодами: кнопка «Копировать» в Истории, «Экспорт» → TXT с включённым «С таймкодами» или вывод <code>-t</code> из терминала. Вставьте его в чат вместе с запросом.</span><span lang="en">Take the text with timecodes: the Copy button in History, Export → TXT with “With timecodes” on, or the <code>-t</code> output from the terminal. Paste it into the chat together with the prompt.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Ниже расшифровка моего видео с таймкодами.
+1. Сделай главы для YouTube: каждая строкой «00:00 Название», название до шести слов. Первая глава строго 00:00.
+2. Напиши описание на 250–400 знаков: о чём видео и что зритель узнает.
+3. Предложи 6 тегов.
+Таймкоды бери только из текста, ничего не придумывай. Названия глав — словами из видео.
+
+[вставьте расшифровку]</pre><pre lang="en">Below is a transcript of my video with timecodes.
+1. Make YouTube chapters, one per line as “00:00 Title”, titles up to six words. The first chapter must be exactly 00:00.
+2. Write a description of 250–400 characters: what the video is about and what the viewer learns.
+3. Suggest 6 tags.
+Take timecodes only from the text, invent nothing. Use words from the video for chapter titles.
+
+[paste the transcript]</pre></div>
+    <figure lang="ru"><img src="img/youtube-subtitles-chapters-paste.png" alt="Расшифровка с таймкодами вставлена в чат вместе с запросом на главы" loading="lazy"></figure>
+    <figure lang="en"><img src="img/youtube-subtitles-chapters-paste-en.png" alt="A timecoded transcript pasted into a chat together with the request for chapters" loading="lazy"></figure>
+    <h2 id="result"><span lang="ru">3. Что получится</span><span lang="en">3. What you get</span></h2>
+    <p><span lang="ru">Пример по двенадцатиминутному ролику о домашней студии:</span><span lang="en">An example from a twelve-minute video about a home studio:</span></p>
+    <div class="uc-result"><div class="uc-result-h"><span lang="ru">Что ответил чат</span><span lang="en">What the chat replied</span></div><div lang="ru"><h4>Главы</h4><ul><li><span class="tc">00:00</span> Вступление: что будем собирать</li><li><span class="tc">01:12</span> Микрофон: что хватит для голоса</li><li><span class="tc">04:05</span> Свет: как поставить лампу</li><li><span class="tc">07:40</span> Монтаж за один вечер</li><li><span class="tc">10:55</span> Итоги и список покупок</li></ul><h4>Описание</h4><p>Собираем домашнюю студию для съёмки видео без дорогого оборудования. Разбираем, какой микрофон хватит для голоса, куда поставить лампу, чтобы не было жёстких теней, и как смонтировать ролик за один вечер в бесплатной программе. В конце — короткий список покупок.</p><h4>Теги</h4><p>домашняя студия, запись видео, микрофон для видео, свет для съёмки, монтаж для новичков, как снимать видео</p></div><div lang="en"><h4>Chapters</h4><ul><li><span class="tc">00:00</span> Intro: what we are building</li><li><span class="tc">01:12</span> Microphone: what is enough for voice</li><li><span class="tc">04:05</span> Lighting: where to put the lamp</li><li><span class="tc">07:40</span> Editing in one evening</li><li><span class="tc">10:55</span> Wrap-up and shopping list</li></ul><h4>Description</h4><p>We build a home studio for shooting video without expensive gear. We cover which microphone is enough for voice, where to put the lamp to avoid harsh shadows, and how to edit a video in one evening with a free program. A short shopping list at the end.</p><h4>Tags</h4><p>home studio, video recording, microphone for video, lighting for filming, editing for beginners, how to shoot video</p></div></div>
+    <h2 id="next"><span lang="ru">4. Что спросить дальше</span><span lang="en">4. Follow-up prompts</span></h2>
+    <h3 id="next-titles"><span lang="ru">Варианты заголовка</span><span lang="en">Title options</span></h3>
+    <p><span lang="ru">Чат предложит заголовки, а вы выберете тот, что похож на вас.</span><span lang="en">The chat suggests titles and you pick the one that sounds like you.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Предложи 5 вариантов заголовка для видео. Опирайся на то, что я говорю в тексте, без кликбейта и преувеличений.</pre><pre lang="en">Suggest 5 title options for this video. Build on what I actually say in the text, no clickbait and no exaggeration.</pre></div>
+    <h3 id="next-translate"><span lang="ru">Субтитры на другой язык</span><span lang="en">Subtitles in another language</span></h3>
+    <p><span lang="ru">Если у вас есть SRT, вставьте его целиком: чат переведёт реплики и оставит строки с таймкодами как есть.</span><span lang="en">If you have the SRT, paste it whole: the chat translates the lines and leaves the timecode lines as they are.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Переведи этот SRT на английский. Номера и строки с таймкодами не меняй, переводи только текст реплик.
+
+[вставьте SRT]</pre><pre lang="en">Translate this SRT into Spanish. Do not change the numbers or the timecode lines, translate only the text of the lines.
+
+[paste the SRT]</pre></div>
+    <h3 id="next-short"><span lang="ru">Тезисы для коротких роликов</span><span lang="en">Points for shorts</span></h3>
+    <p><span lang="ru">Тот же текст можно разобрать на клипы — подробно в статье про подкасты.</span><span lang="en">The same text can be split into clips; the podcast article covers this in detail.</span></p>
+    <div class="uc-prompt"><div class="uc-prompt-h"><span lang="ru">Запрос</span><span lang="en">Prompt</span><button class="uc-copy" type="button"><span lang="ru">Копировать</span><span lang="en">Copy</span></button></div><pre lang="ru">Найди 3 момента по 30–60 секунд, которые можно вырезать в Shorts. Дай начало, конец и первую фразу.</pre><pre lang="en">Find 3 moments of 30–60 seconds that could be cut into Shorts. Give the start, the end and the first sentence.</pre></div>
+    <h2 id="tips"><span lang="ru">Советы и ограничения</span><span lang="en">Tips and limits</span></h2>
+    <h3 id="tip-read"><span lang="ru">Прочитайте текст перед загрузкой</span><span lang="en">Read the text before you upload</span></h3>
+    <p><span lang="ru">Модель локальная и ошибается на именах, названиях программ и жаргоне. Пробегитесь по SRT глазами и поправьте такие места до загрузки в YouTube. Если в ролике русская речь вперемешку с английской, проверьте такие места особенно внимательно.</span><span lang="en">The model is local and slips on names, product names and jargon. Skim the SRT and fix those spots before you upload. If the video mixes two languages, check those spots extra carefully.</span></p>
+    <h3 id="tip-chapters"><span lang="ru">Проверьте главы по видео</span><span lang="en">Check chapters against the video</span></h3>
+    <p><span lang="ru">Чат опирается только на текст, видео он не видит. Он может поставить границу главы чуть раньше или позже. Откройте каждый таймкод в плеере. Для глав YouTube нужна первая отметка 00:00 и минимум три главы.</span><span lang="en">The chat works from text only, it does not see the video. It may put a chapter boundary a little early or late. Open each timecode in the player. YouTube chapters need a first mark at 00:00 and at least three chapters.</span></p>
+    <h3 id="tip-split"><span lang="ru">Субтитры бьются по фразам</span><span lang="en">Subtitles are split by phrase</span></h3>
+    <p><span lang="ru">SRT из Heardly делится по фразам, а не по длине строки на экране. Для плотной вёрстки субтитров доработайте файл в редакторе субтитров.</span><span lang="en">Heardly's SRT is split by phrase, not by the length of a line on screen. For tight subtitle layout, polish the file in a subtitle editor.</span></p>
+    <h3 id="tip-privacy"><span lang="ru">Что уходит в интернет</span><span lang="en">What goes online</span></h3>
+    <p><span lang="ru">Звук и видео остаются на Mac: распознавание локальное. Текст попадает к провайдеру чата, когда вы сами вставляете его туда. Другие соединения Heardly (проверка подписки, обновления) перечислены на странице <a href="../docs/privacy.html">«Приватность»</a>.</span><span lang="en">Audio and video stay on your Mac: recognition is local. The text reaches a chat's provider when you paste it there. Heardly's other connections (subscription check, updates) are listed on the <a href="../docs/privacy.html">Privacy</a> page.</span></p>
+
+    <h2 id="more"><span lang="ru">Ещё сценарии</span><span lang="en">More use cases</span></h2>
+    <div class="uc-grid uc-grid-s"><a class="uc-card" href="podcast-to-posts.html" data-cat="content" data-tools="files chat"><span class="uc-thumb"><img lang="ru" src="img/podcast-to-posts-thumb.png" alt="" loading="lazy"><img lang="en" src="img/podcast-to-posts-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Посты и моменты для клипов из подкаста или эфира</span><span lang="en">Posts and clip moments from a podcast or a stream</span></b><span class="uc-meta"><span lang="ru">Контент</span><span lang="en">Content</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Claude и ChatGPT</span><span lang="en">Claude & ChatGPT</span></span></span></span></a><a class="uc-card" href="lecture-notes.html" data-cat="education" data-tools="live offline"><span class="uc-thumb"><img lang="ru" src="img/lecture-notes-thumb.png" alt="" loading="lazy"><img lang="en" src="img/lecture-notes-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Конспект, карточки и вопросы для самопроверки по лекции</span><span lang="en">Notes, flashcards and self-test questions from a lecture</span></b><span class="uc-meta"><span lang="ru">Учёба</span><span lang="en">Education</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Запись звонка</span><span lang="en">Call recording</span></span><span class="uc-chip"><span lang="ru">Без интернета</span><span lang="en">Offline</span></span></span></span></a><a class="uc-card" href="research-synthesis.html" data-cat="product" data-tools="files cli claude-code"><span class="uc-thumb"><img lang="ru" src="img/research-synthesis-thumb.png" alt="" loading="lazy"><img lang="en" src="img/research-synthesis-thumb-en.png" alt="" loading="lazy"></span><span class="uc-card-b"><b><span lang="ru">Сводка по десяти интервью: боли по частоте и лучшие цитаты</span><span lang="en">A synthesis of ten interviews: pains by frequency and the best quotes</span></b><span class="uc-meta"><span lang="ru">Продукт и исследования</span><span lang="en">Product & research</span> · <span lang="ru">15 мин</span><span lang="en">15 min</span></span><span class="uc-card-chips"><span class="uc-chip"><span lang="ru">Файлы</span><span lang="en">Files</span></span><span class="uc-chip"><span lang="ru">Терминал</span><span lang="en">Terminal</span></span><span class="uc-chip"><span lang="ru">Claude Code</span><span lang="en">Claude Code</span></span></span></span></a></div>
+  </main>
+  <aside class="d-toc"></aside>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+
+<script src="../docs/docs.js"></script>
+<script src="uc.js"></script>
+<script src="../assets/consent.js" defer></script>
+</body>
+</html>

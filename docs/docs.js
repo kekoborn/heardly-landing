@@ -15,7 +15,7 @@
       { f: "dictation.html",     ru: "Как диктовать",            en: "How to dictate" },
       { f: "dictation-bar.html", ru: "Панель диктовки",          en: "The dictation bar" },
       { f: "replacements.html",  ru: "Словарь замен",            en: "Replacement list" },
-      { f: "muffle.html",        ru: "Звук других приложений",   en: "Silencing other apps" }
+      { f: "muffle.html",        ru: "Звук других приложений",   en: "Other apps’ sound" }
     ]},
     { ru: "Звонки и встречи", en: "Calls and meetings", items: [
       { f: "live.html",        ru: "Запись звонка без бота",  en: "Recording a call, no bot" },

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+.dock { display:flex; justify-content:center; margin-top:18px; }
+.term .box { white-space: pre-wrap; }
+.term .box.ringed { outline-offset: 3px; }
+
+.cols { display:grid; grid-template-columns: 290px 1fr; background:var(--paper); }
+.cols .rules { padding:22px 24px; border-right:1px solid var(--line); font:500 14px/2 var(--mono); }
+.cols .rules .lbl { font:600 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--t3); margin-bottom:6px; display:block; }
+.cols .cmp { padding:22px 26px; font-size:15px; display:flex; flex-direction:column; gap:16px; }
+.cols .cmp .lbl { font:600 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--t3); margin-bottom:6px; display:block; }
+.cols .cmp .bad { background:rgba(213,83,75,.13); border-radius:3px; padding:0 2px; }
+.cols .cmp .good { background:rgba(63,154,107,.18); border-radius:3px; padding:0 2px; font-weight:500; }
+.cols .cmp .blk { padding:12px 14px; border-radius:10px; background:var(--bg-3); }
+.thumb .tbox { background:#18181B; color:#E6E6E6; border-radius:14px; padding:22px 24px; font:400 19px/1.55 var(--mono); }
+.thumb .tbox .w { color:#fff; font-weight:600; } .thumb .tbox .d { color:#8B8C94; }
+</style></head>
+<body>
+<div class="shot" data-name="dictate-prompts-cover">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box"><span class="w">&gt;</span> Посмотри модуль оплаты в папке billing. Сейчас при смене тарифа счёт иногда выставляется дважды, если пользователь нажал кнопку два раза подряд. Думаю, запрос на создание счёта не идемпотентный. Нужен ключ из id пользователя и id тарифа. База у нас Postgres, ключ храним с уникальным индексом. Фронтенд, то есть React, не трогай, только бэкенд на TypeScript. Сначала покажи план: какие файлы поменяешь и какие тесты добавишь. Код пока не пиши. Если что-то неясно, спроси меня. В конце набросай текст задачи для Jira.</div><span class="o">●</span> Начинаю с плана. Читаю billing/ и ищу, где создаётся счёт…
+<span class="d">  ⎿  Read(billing/invoices.ts)</span>
+<span class="d">  ⎿  Search("createInvoice")</span></div></div>
+</div>
+<div class="shot" data-name="dictate-prompts-cover-en">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box"><span class="w">&gt;</span> Take a look at the billing module. Right now, when a user switches plans, the invoice is sometimes created twice if they click the button twice in a row. I think the create-invoice request isn't idempotent. We need a key made of the user id and the plan id. The database is Postgres, and we store the key with a unique index. Don't touch the frontend, that's React, only the TypeScript backend. First show me a plan: which files you'll change and which tests you'll add. Don't write code yet. If anything is unclear, ask me. At the end, draft the ticket text for Jira.</div><span class="o">●</span> Starting with a plan. Reading billing/ to find where the invoice is created…
+<span class="d">  ⎿  Read(billing/invoices.ts)</span>
+<span class="d">  ⎿  Search("createInvoice")</span></div></div>
+</div>
+<div class="shot thumb t-engineering" data-name="dictate-prompts-thumb">
+<div class="lbl">Диктовка → Claude Code</div>
+<div class="tbox"><span class="w">&gt;</span> Фронтенд, то есть React, не трогай. Сначала покажи план, код пока не пиши.</div>
+</div>
+<div class="shot thumb t-engineering" data-name="dictate-prompts-thumb-en">
+<div class="lbl">Dictation → Claude Code</div>
+<div class="tbox"><span class="w">&gt;</span> Don't touch the frontend, that's React. Show me a plan first, no code yet.</div>
+</div>
+<div class="shot" data-name="dictate-prompts-rules">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Словарь замен</div></div><div class="cols">
+<div class="rules"><span class="lbl">Словарь замен</span>реакт → React<br>тайпскрипт → TypeScript<br>постгрес → Postgres<br>джира → Jira<br>гитхаб → GitHub</div>
+<div class="cmp">
+<div><span class="lbl">Без правил</span><div class="blk">Фронтенд, то есть <span class="bad">реакт</span>, не трогай, только бэкенд на <span class="bad">тайпскрипт</span>. База у нас <span class="bad">постгрес</span>. Текст задачи для <span class="bad">джира</span>.</div></div>
+<div><span class="lbl">С правилами</span><div class="blk">Фронтенд, то есть <span class="good">React</span>, не трогай, только бэкенд на <span class="good">TypeScript</span>. База у нас <span class="good">Postgres</span>. Текст задачи для <span class="good">Jira</span>.</div></div>
+</div></div></div>
+</div>
+<div class="shot" data-name="dictate-prompts-rules-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Replacement list</div></div><div class="cols">
+<div class="rules"><span class="lbl">Replacement list</span>post gress → Postgres<br>type script → TypeScript<br>jeera → Jira<br>get hub → GitHub</div>
+<div class="cmp">
+<div><span class="lbl">Without rules</span><div class="blk">Only the backend in <span class="bad">type script</span>. The database is <span class="bad">post gress</span>. Draft the ticket for <span class="bad">jeera</span>.</div></div>
+<div><span class="lbl">With rules</span><div class="blk">Only the backend in <span class="good">TypeScript</span>. The database is <span class="good">Postgres</span>. Draft the ticket for <span class="good">Jira</span>.</div></div>
+</div></div></div>
+</div>
+<div class="shot pad" data-name="dictate-prompts-rec">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:170px"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box ringed"><span class="w">&gt;</span> <span class="cur"></span></div>
+<span class="d">курсор стоит в поле ввода терминала</span></div></div><div class="dock"><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:42</span></div></div>
+</div>
+<div class="shot pad" data-name="dictate-prompts-rec-en">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:170px"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box ringed"><span class="w">&gt;</span> <span class="cur"></span></div>
+<span class="d">the cursor sits in the terminal input</span></div></div><div class="dock"><div class="dbar"><div class="wave"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:9px"></span><span style="height:20px"></span><span style="height:13px"></span><span style="height:7px"></span></div><span class="tmr">0:42</span></div></div>
+</div>
+<div class="shot" data-name="dictate-prompts-inserted">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box ringed"><span class="w">&gt;</span> Посмотри модуль оплаты в папке billing. Сейчас при смене тарифа счёт иногда выставляется дважды, если пользователь нажал кнопку два раза подряд. Думаю, запрос на создание счёта не идемпотентный. Нужен ключ из id пользователя и id тарифа. База у нас Postgres, ключ храним с уникальным индексом. Фронтенд, то есть React, не трогай, только бэкенд на TypeScript. Сначала покажи план: какие файлы поменяешь и какие тесты добавишь. Код пока не пиши. Если что-то неясно, спроси меня. В конце набросай текст задачи для Jira.<span class="cur"></span></div><span class="d">⏎ отправить  ·  текст вставлен, его можно поправить руками</span></div></div>
+</div>
+<div class="shot" data-name="dictate-prompts-inserted-en">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/billing-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box ringed"><span class="w">&gt;</span> Take a look at the billing module. Right now, when a user switches plans, the invoice is sometimes created twice if they click the button twice in a row. I think the create-invoice request isn't idempotent. We need a key made of the user id and the plan id. The database is Postgres, and we store the key with a unique index. Don't touch the frontend, that's React, only the TypeScript backend. First show me a plan: which files you'll change and which tests you'll add. Don't write code yet. If anything is unclear, ask me. At the end, draft the ticket text for Jira.<span class="cur"></span></div><span class="d">⏎ send  ·  the text is in, you can edit it by hand</span></div></div>
+</div>
+</body></html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+.dock { display:flex; justify-content:center; margin-top:18px; }
+.term .box { white-space: pre-wrap; }
+.term .box.ringed { outline-offset: 3px; }
+
+.iss { background:var(--paper); padding:26px 32px 30px; font-size:14.5px; }
+.iss .top { display:flex; gap:12px; align-items:center; color:var(--t3); font:500 13px var(--mono); margin-bottom:8px; }
+.iss h1 { font-size:21px; margin:0 0 14px; letter-spacing:-.02em; line-height:1.3; }
+.iss h3 { font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:var(--t3); margin:16px 0 5px; }
+.iss ol, .iss ul { margin:0; padding-left:20px; } .iss li { margin:3px 0; }
+.iss .qt { border-left:3px solid var(--mic); padding:2px 0 2px 12px; color:var(--t2); font-style:italic; }
+.iss code, .term code { font:500 13px var(--mono); background:var(--bg-3); padding:1px 5px; border-radius:4px; }
+.iss .hyp { color:var(--warn); }
+.thumb .tk { background:#fff; border-radius:18px; padding:20px 24px; box-shadow:0 10px 30px -18px rgba(35,38,51,.4); }
+.thumb .tk .id { color:var(--t3); font:500 15px var(--mono); }
+.thumb .tk .ttl { font-weight:600; margin:6px 0 10px; line-height:1.3; }
+.thumb .tk .q { color:var(--t2); font-style:italic; font-size:17px; border-left:3px solid var(--mic); padding-left:12px; }
+.wincall .tx { grid-template-columns:auto auto 1fr; min-height:0; }
+.wincall .hd { display:flex; align-items:center; gap:10px; padding:12px 22px; background:var(--bg-2); border-bottom:1px solid var(--line); font-size:13px; }
+.wincall .hd .pill { margin-left:0; } .wincall .hd .stop { margin-left:auto; background:var(--t1); color:#fff; padding:5px 14px; border-radius:8px; font-weight:500; }
+</style></head>
+<body>
+<div class="shot" data-name="bug-from-call-cover">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/shop-app — claude</div></div><div class="term" style="min-height:0"><span class="o">●</span> Задача создана: <span class="w">APP-318</span>
+  CSV-экспорт отчёта пустой для роли «Менеджер» при периоде «Этот месяц»
+
+<span class="o">●</span> Где искать в коде <span class="y">(гипотеза, не проверено)</span>
+  <span class="b">src/reports/export.ts</span> · <span class="w">buildCsvRows()</span>
+  фильтр по роли применяется после пагинации: на странице с остатком строк остаётся пусто
+
+<span class="o">●</span> Не хватает в звонке: браузер и версия, точная дата начала, другие периоды
+<span class="cur"></span></div></div>
+</div>
+<div class="shot" data-name="bug-from-call-cover-en">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/shop-app — claude</div></div><div class="term" style="min-height:0"><span class="o">●</span> Issue created: <span class="w">APP-318</span>
+  CSV export of the report is empty for the “Manager” role with the “This month” period
+
+<span class="o">●</span> Where to look in the code <span class="y">(a hypothesis, not verified)</span>
+  <span class="b">src/reports/export.ts</span> · <span class="w">buildCsvRows()</span>
+  the role filter runs after pagination: a page with leftover rows ends up empty
+
+<span class="o">●</span> Missing from the call: browser and version, exact start date, other periods
+<span class="cur"></span></div></div>
+</div>
+<div class="shot thumb t-engineering" data-name="bug-from-call-thumb">
+<div class="tk"><div class="id">APP-318</div>
+<div class="ttl">CSV-экспорт пустой для роли «Менеджер»</div>
+<div class="q">«В файле одна строка — заголовки» <span class="tc">04:12</span></div></div>
+</div>
+<div class="shot thumb t-engineering" data-name="bug-from-call-thumb-en">
+<div class="tk"><div class="id">APP-318</div>
+<div class="ttl">CSV export is empty for the “Manager” role</div>
+<div class="q">“The file has one line, the headers” <span class="tc">04:12</span></div></div>
+</div>
+<div class="shot" data-name="bug-from-call-call">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Живая транскрипция</div></div><div class="wincall"><div class="hd"><span class="pill mic">Микрофон</span><span class="pill app">Приложения</span><span class="stop">Стоп</span></div><div class="tx"><span class="tm">14:11</span><span class="them">Компьютер</span><span><span>Выбираю период «Этот месяц», нажимаю «Выгрузить CSV».</span></span><span class="tm">14:12</span><span class="them">Компьютер</span><span><span class="ringed">Файл скачивается, а в нём одна строка — заголовки. На экране при этом триста сорок строк.</span></span><span class="tm">14:12</span><span class="me">Я</span><span><span>Это под вашей учётной записью? Под администратором так же?</span></span><span class="tm">14:13</span><span class="them">Компьютер</span><span><span class="ringed">Нет, у администратора всё выгружается. Я менеджер, у меня так. Началось после обновления во вторник.</span></span><span class="tm">14:13</span><span class="me">Я</span><span><span>Понял. Если выбрать период «Прошлый месяц», тоже пусто?</span></span></div></div></div>
+</div>
+<div class="shot" data-name="bug-from-call-call-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Live Transcription</div></div><div class="wincall"><div class="hd"><span class="pill mic">Mic</span><span class="pill app">Apps</span><span class="stop">Stop</span></div><div class="tx"><span class="tm">14:11</span><span class="them">Computer</span><span><span>I pick the “This month” period and press “Export CSV”.</span></span><span class="tm">14:12</span><span class="them">Computer</span><span><span class="ringed">The file downloads and there is only one line in it, the headers. On screen there are three hundred and forty rows.</span></span><span class="tm">14:12</span><span class="me">Me</span><span><span>Is that under your account? Is it the same under an admin?</span></span><span class="tm">14:13</span><span class="them">Computer</span><span><span class="ringed">No, the admin exports everything fine. I'm a manager, it happens to me. It started after Tuesday's update.</span></span><span class="tm">14:13</span><span class="me">Me</span><span><span>Got it. If you pick “Last month”, is it empty too?</span></span></div></div></div>
+</div>
+<div class="shot" data-name="bug-from-call-term">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/shop-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box"><span class="w">&gt;</span> Прочитай последний звонок в Heardly. Клиент описывает баг. Сделай задачу: заголовок, шаги, ожидаемый и фактический результат, цитата с временем…</div><span class="o">●</span> <span class="d">heardly - get_recording_transcript (MCP)</span>
+<span class="o">●</span> Звонок прочитан: 9 минут, говорят двое. Составляю задачу.
+<span class="o">●</span> <span class="d">Search("buildCsvRows")</span>
+<span class="o">●</span> Показываю текст задачи. Создать её в Linear? <span class="d">(y/n)</span>
+<span class="cur"></span></div></div>
+</div>
+<div class="shot" data-name="bug-from-call-term-en">
+<div class="win dark"><div class="tb"><i></i><i></i><i></i><div class="ttl">~/shop-app — claude</div></div><div class="term" style="min-height:0"><span class="o">✻</span> <span class="w">Claude Code</span>
+<div class="box"><span class="w">&gt;</span> Read the last call in Heardly. The client describes a bug. Write the issue: title, steps, expected and actual result, a quote with the time…</div><span class="o">●</span> <span class="d">heardly - get_recording_transcript (MCP)</span>
+<span class="o">●</span> Call read: 9 minutes, two people talking. Drafting the issue.
+<span class="o">●</span> <span class="d">Search("buildCsvRows")</span>
+<span class="o">●</span> Here is the issue text. Create it in Linear? <span class="d">(y/n)</span>
+<span class="cur"></span></div></div>
+</div>
+<div class="shot w680" data-name="bug-from-call-issue">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Задачи</div></div><div class="iss"><div class="top"><span>APP-318</span><span class="pill app">Баг</span><span class="pill">Backlog</span></div>
+<h1>CSV-экспорт отчёта пустой для роли «Менеджер» при периоде «Этот месяц»</h1>
+<h3>Шаги</h3><ol><li>Войти под учётной записью с ролью «Менеджер»</li><li>Открыть отчёт, выбрать период «Этот месяц»</li><li>Нажать «Выгрузить CSV»</li></ol>
+<h3>Ожидалось / получилось</h3><ul><li>Файл с 340 строками, как на экране</li><li>Файл с одной строкой заголовков</li></ul>
+<h3>Окружение</h3><ul><li>Под администратором не воспроизводится, началось после обновления во вторник</li></ul>
+<h3>Со слов клиента</h3><div class="qt">«Файл скачивается, а в нём одна строка — заголовки» <span class="tc">04:12</span></div>
+<h3>Нужно уточнить</h3><ul><li>Браузер и версия, точная дата начала, пусто ли при других периодах</li></ul></div></div>
+</div>
+<div class="shot w680" data-name="bug-from-call-issue-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Issues</div></div><div class="iss"><div class="top"><span>APP-318</span><span class="pill app">Bug</span><span class="pill">Backlog</span></div>
+<h1>CSV export of the report is empty for the “Manager” role with the “This month” period</h1>
+<h3>Steps</h3><ol><li>Sign in with a “Manager” account</li><li>Open the report, choose the “This month” period</li><li>Press “Export CSV”</li></ol>
+<h3>Expected / actual</h3><ul><li>A file with 340 rows, as on screen</li><li>A file with one header line</li></ul>
+<h3>Environment</h3><ul><li>Does not reproduce as an admin, started after Tuesday's update</li></ul>
+<h3>Client's words</h3><div class="qt">“The file downloads and there is only one line in it, the headers” <span class="tc">04:12</span></div>
+<h3>To clarify</h3><ul><li>Browser and version, exact start date, whether other periods are empty too</li></ul></div></div>
+</div>
+</body></html>

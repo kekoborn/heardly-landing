@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="kit.css">
+<style>
+.pop{width:330px;background:#FBF9F4;border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line-2),0 24px 60px -30px rgba(35,38,51,.45)}
+.pop .rt{background:#2A2B3D;color:#fff;border-radius:14px;padding:15px;text-align:center;font-weight:600;font-size:16px}
+.pop .rt::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--app);margin-right:10px}
+.pop .grp{background:#EFECE5;border-radius:14px;margin-top:12px;padding:2px 14px}
+.pop .row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.pop .row:last-child{border-bottom:0}
+.pop .ic{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:14px}
+.pop .ic.m{background:#DCDDF3}.pop .ic.a{background:#F4DFD2}
+.sw{width:44px;height:26px;border-radius:13px;background:#D7D2C6;position:relative;margin-left:auto;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.sw.on{background:#5E6AD2}.sw.on::after{left:21px}
+.center{display:flex;justify-content:center}
+.setw .side{width:170px;background:#EFECE5;padding:16px 12px;font-size:14px;color:var(--t2)}
+.setw .side div{padding:7px 10px;border-radius:8px}.setw .side .on{background:#E2DED3;color:var(--t1)}
+.setw .main{flex:1;padding:22px 26px;background:#FBF9F4}
+.setw h3{font:600 28px/1.1 Georgia,serif;margin:0 0 16px}
+.setw .box{background:#EFECE5;border-radius:14px;padding:4px 18px}
+.setw .r{display:flex;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.setw .r:last-child{border-bottom:0}
+.setw .r b{font-weight:500}.setw .r small{display:block;color:var(--t3);font-size:12.5px;margin-top:2px;max-width:380px}
+.chk{list-style:none;padding:0;margin:0}.chk li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.chk li:last-child{border:0}.chk .ok{width:26px;height:26px;border-radius:50%;background:rgba(63,154,107,.14);color:var(--ok);display:grid;place-items:center;font-weight:700;flex:none}
+.chk small{display:block;color:var(--t3);font-size:13px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:0}.cmp>div{padding:18px 22px;font-size:14.5px;line-height:1.6;white-space:pre-wrap}
+.cmp .l{background:#FBF3F2}.cmp .r{background:#F1F8F3}.cmp h5{margin:0 0 8px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--t3)}
+.cmp .hl.b{background:rgba(213,83,75,.18)}.cmp .hl.g{background:rgba(63,154,107,.22)}
+.fr{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:8px 22px;border-bottom:1px solid var(--line);font-size:14.5px;background:#fff}
+.fr .ar{color:var(--t3)}.fr code{font-family:var(--mono);font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="shot pad w680" data-name="private-conversations-cover">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Памятка</div></div><div class="doc" style="padding:24px 34px"><h1>Перед консультацией</h1><ul class="chk"><li><span class="ok">✓</span><span>Wi-Fi выключен<small>модель уже скачана, Heardly работает без сети</small></span></li><li><span class="ok">✓</span><span>«Живой звонок в чатах» выключен<small>текст не уходит ни в какой чат</small></span></li><li><span class="ok">✓</span><span>Папка расшифровок вне облака<small>обычные файлы только на этом Mac</small></span></li><li><span class="ok">✓</span><span>Клиент предупреждён<small>и согласен на запись</small></span></li></ul></div></div>
+</div>
+<div class="shot pad w680" data-name="private-conversations-cover-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Checklist</div></div><div class="doc" style="padding:24px 34px"><h1>Before the session</h1><ul class="chk"><li><span class="ok">✓</span><span>Wi-Fi is off<small>the model is downloaded, Heardly works without a network</small></span></li><li><span class="ok">✓</span><span>“Live call in chats” is off<small>the text goes to no chat</small></span></li><li><span class="ok">✓</span><span>Transcripts folder is outside cloud sync<small>plain files on this Mac only</small></span></li><li><span class="ok">✓</span><span>The client is told<small>and agrees to the recording</small></span></li></ul></div></div>
+</div>
+<div class="shot w560 pad" data-name="private-conversations-wifi">
+<div class="center"><div class="pop" style="width:340px"><div style="font-weight:600;font-size:17px;margin-bottom:10px">Wi-Fi</div><div class="grp" style="margin-top:0"><div class="row"><span>Wi-Fi</span><span class="sw ringed"></span></div><div class="row" style="color:var(--t3)"><span>Сети недоступны, пока Wi-Fi выключен</span></div></div></div></div>
+</div>
+<div class="shot w560 pad" data-name="private-conversations-wifi-en">
+<div class="center"><div class="pop" style="width:340px"><div style="font-weight:600;font-size:17px;margin-bottom:10px">Wi-Fi</div><div class="grp" style="margin-top:0"><div class="row"><span>Wi-Fi</span><span class="sw ringed"></span></div><div class="row" style="color:var(--t3)"><span>Networks are unavailable while Wi-Fi is off</span></div></div></div></div>
+</div>
+<div class="shot w680" data-name="private-conversations-switch">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Настройки</div></div><div class="setw" style="display:flex"><div class="side"><div class="">Статистика</div><div class="">Основные</div><div class="">Диктовка</div><div class="">Записи</div><div class="on">Система</div><div class="">Подписка</div></div><div class="main"><h3>Система</h3><div class="box"><div class="r"><span><b>Живой звонок в чатах</b><small>Чаты видят звонок, пока идёт запись. Выкл. — пауза, привязка остаётся</small></span><span class="sw ringed" style="margin-left:auto"></span></div><div class="r"><span><b>Отвязать чаты</b><small>Отключает все подключённые чаты, им придётся войти заново</small></span><span style="margin-left:auto;background:#E2DED3;padding:7px 14px;border-radius:8px">Отвязать</span></div></div></div></div></div>
+</div>
+<div class="shot w680" data-name="private-conversations-switch-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Settings</div></div><div class="setw" style="display:flex"><div class="side"><div class="">Statistics</div><div class="">General</div><div class="">Dictation</div><div class="">Recordings</div><div class="on">System</div><div class="">Subscription</div></div><div class="main"><h3>System</h3><div class="box"><div class="r"><span><b>Live call in chats</b><small>Chats see the call while it records. Off = pause, link stays</small></span><span class="sw ringed" style="margin-left:auto"></span></div><div class="r"><span><b>Unlink chats</b><small>Disconnects every chat you connected; they will ask to sign in again</small></span><span style="margin-left:auto;background:#E2DED3;padding:7px 14px;border-radius:8px">Unlink</span></div></div></div></div></div>
+</div>
+<div class="shot" data-name="private-conversations-anon">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Заметки — найти и заменить</div></div><div class="fr"><code>Иванов Пётр Сергеевич</code><span class="ar">→</span><code>Клиент А</code></div><div class="fr"><code>ООО «Ромашка»</code><span class="ar">→</span><code>[компания]</code></div><div class="fr"><code>+7 916 555-01-23</code><span class="ar">→</span><code>[телефон]</code></div><div class="fr"><code>4 800 000 ₽</code><span class="ar">→</span><code>[сумма]</code></div><div class="cmp"><div class="l"><h5>До</h5><span class="hl b">Иванов Пётр Сергеевич</span> просит вернуть <span class="hl b">4 800 000 ₽</span> от <span class="hl b">ООО «Ромашка»</span>. Звонить на <span class="hl b">+7 916 555-01-23</span>.</div><div class="r"><h5>После</h5><span class="hl g">Клиент А</span> просит вернуть <span class="hl g">[сумма]</span> от <span class="hl g">[компания]</span>. Звонить на <span class="hl g">[телефон]</span>.</div></div></div>
+</div>
+<div class="shot" data-name="private-conversations-anon-en">
+<div class="win"><div class="tb"><i></i><i></i><i></i><div class="ttl">Notes — Find and Replace</div></div><div class="fr"><code>Peter Ivanov</code><span class="ar">→</span><code>Client A</code></div><div class="fr"><code>Romashka LLC</code><span class="ar">→</span><code>[company]</code></div><div class="fr"><code>+1 415 555 0123</code><span class="ar">→</span><code>[phone]</code></div><div class="fr"><code>$48,000</code><span class="ar">→</span><code>[amount]</code></div><div class="cmp"><div class="l"><h5>Before</h5><span class="hl b">Peter Ivanov</span> wants <span class="hl b">$48,000</span> back from <span class="hl b">Romashka LLC</span>. Call <span class="hl b">+1 415 555 0123</span>.</div><div class="r"><h5>After</h5><span class="hl g">Client A</span> wants <span class="hl g">[amount]</span> back from <span class="hl g">[company]</span>. Call <span class="hl g">[phone]</span>.</div></div></div>
+</div>
+<div class="shot thumb t-sensitive" data-name="private-conversations-thumb">
+<div class="a" style="font-size:22px"><div class="lbl">Перед консультацией</div><ul class="chk" style="padding:0"><li><span class="ok">✓</span>Wi-Fi выключен</li><li><span class="ok">✓</span>Чаты выключены</li><li><span class="ok">✓</span>Файлы только на Mac</li></ul></div>
+</div>
+<div class="shot thumb t-sensitive" data-name="private-conversations-thumb-en">
+<div class="a" style="font-size:22px"><div class="lbl">Before the session</div><ul class="chk" style="padding:0"><li><span class="ok">✓</span>Wi-Fi off</li><li><span class="ok">✓</span>Chats off</li><li><span class="ok">✓</span>Files stay on the Mac</li></ul></div>
+</div>
+</body></html>
