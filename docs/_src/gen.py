@@ -19,6 +19,7 @@ OUT = pathlib.Path(
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "scripts"))
 import seo_ld  # noqa: E402
+import seo_meta  # noqa: E402
 
 SHELL = """<!doctype html>
 <html lang="ru" data-lang="ru">
@@ -26,13 +27,13 @@ SHELL = """<!doctype html>
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="{title_en} — Heardly">{title_ru} — Heardly</title>
-<meta name="description" content="{desc_ru}" data-en="{desc_en}">
+<title data-en="{mt_en} — Heardly">{mt_ru} — Heardly</title>
+<meta name="description" content="{md_ru}" data-en="{md_en}">
 <link rel="canonical" href="https://heardly.pro/docs/{slug}.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="{title_ru} — Heardly" data-en="{title_en} — Heardly">
-<meta property="og:description" content="{desc_ru}" data-en="{desc_en}">
+<meta property="og:title" content="{mt_ru} — Heardly" data-en="{mt_en} — Heardly">
+<meta property="og:description" content="{md_ru}" data-en="{md_en}">
 <meta property="og:url" content="https://heardly.pro/docs/{slug}.html">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -151,6 +152,12 @@ def bilingual_figures(body: str, slug: str) -> str:
     return FIGURE.sub(pair, body)
 
 
+def meta_for(slug, p):
+    tr, te, dr, de = seo_meta.lookup("docs", slug)
+    return dict(mt_ru=tr or p["title_ru"], mt_en=te or p["title_en"],
+                md_ru=(dr or p["lede_ru"]).replace('"', "&quot;"), md_en=(de or p["lede_en"]).replace('"', "&quot;"))
+
+
 def ld_for(slug, p):
     path = "/docs/" + slug + ".html"
     crumbs = [("Главная", "Home", "/"), ("Документация", "Docs", "/docs/")]
@@ -175,6 +182,7 @@ def build(pages):
             group_ru=p["group_ru"], group_en=p["group_en"],
             body=p["body"].rstrip() + "\n",
             ld=ld_for(slug, p),
+            **meta_for(slug, p),
         )
         (OUT / f"{slug}.html").write_text(html, encoding="utf-8")
         print("wrote", slug + ".html")

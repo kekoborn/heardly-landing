@@ -47,6 +47,7 @@ ORDER = [
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "scripts"))
 import seo_ld  # noqa: E402
+import seo_meta  # noqa: E402
 
 DL = "https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"
 
@@ -56,13 +57,13 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="{title_en} — Heardly">{title} — Heardly</title>
-<meta name="description" content="{desc}" data-en="{desc_en}">
+<title data-en="{mt_en} — Heardly">{mt} — Heardly</title>
+<meta name="description" content="{md}" data-en="{md_en}">
 <link rel="canonical" href="https://heardly.pro/use-cases/{canon}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="{title} — Heardly" data-en="{title_en} — Heardly">
-<meta property="og:description" content="{desc}" data-en="{desc_en}">
+<meta property="og:title" content="{mt} — Heardly" data-en="{mt_en} — Heardly">
+<meta property="og:description" content="{md}" data-en="{md_en}">
 <meta property="og:url" content="https://heardly.pro/use-cases/{canon}">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -160,6 +161,12 @@ def chips(p):
     return "".join(out)
 
 
+def meta_for(slug, title, title_en, desc, desc_en):
+    tr, te, dr, de = seo_meta.lookup("use-cases", slug)
+    return dict(mt=html.escape(tr) if tr else title, mt_en=html.escape(te) if te else title_en,
+                md=html.escape(dr, quote=True) if dr else desc, md_en=html.escape(de, quote=True) if de else desc_en)
+
+
 def card(slug, p):
     c = CATS[p["cat"]]
     data_tools = " ".join(p["tools"])
@@ -195,7 +202,7 @@ def page(slug, p, pages):
         rel = ('\n    <h2 id="more">' + bi("Ещё сценарии", "More use cases") + '</h2>\n    <div class="uc-grid uc-grid-s">'
                + "".join(card(r, pages[r]) for r in related) + "</div>")
     c = CATS[p["cat"]]
-    head = HEAD.format(title=html.escape(p["title_ru"]), desc=html.escape(p["lede_ru"], quote=True), title_en=html.escape(p["title_en"]), desc_en=html.escape(p["lede_en"], quote=True), canon=slug + ".html", dl=DL, cur_uc="", ld=seo_ld.block(seo_ld.breadcrumbs([("Главная","Home","/"),("Сценарии","Use cases","/use-cases/"),(p["title_ru"],p["title_en"],"/use-cases/"+slug+".html")]), seo_ld.article("/use-cases/"+slug+".html", p["title_ru"], p["title_en"], p["lede_ru"], p["lede_en"])))
+    head = HEAD.format(title=html.escape(p["title_ru"]), desc=html.escape(p["lede_ru"], quote=True), title_en=html.escape(p["title_en"]), desc_en=html.escape(p["lede_en"], quote=True), canon=slug + ".html", dl=DL, cur_uc="", **meta_for(slug, html.escape(p["title_ru"]), html.escape(p["title_en"]), html.escape(p["lede_ru"], quote=True), html.escape(p["lede_en"], quote=True)), ld=seo_ld.block(seo_ld.breadcrumbs([("Главная","Home","/"),("Сценарии","Use cases","/use-cases/"),(p["title_ru"],p["title_en"],"/use-cases/"+slug+".html")]), seo_ld.article("/use-cases/"+slug+".html", p["title_ru"], p["title_en"], p["lede_ru"], p["lede_en"])))
     main = f"""
 <div class="uc-shell">
   <main class="d-main uc-main">
@@ -222,7 +229,7 @@ def index(pages):
     ftool = "".join(f'<button type="button" data-f="tools" data-v="{k}">{bi(*TOOLS[k])}</button>' for k in used_tools)
     head = HEAD.format(title="Сценарии", desc="Как люди используют Heardly: от заметок после встречи до подсказок в Claude и ChatGPT во время звонка. Пошагово, с примерами запросов.",
                        title_en="Use cases", desc_en="How people use Heardly: from notes after a meeting to hints in Claude and ChatGPT during the call itself. Step by step, with example prompts.", canon="",
-                       dl=DL, cur_uc=' aria-current="page"', ld=seo_ld.block(seo_ld.breadcrumbs([("Главная","Home","/"),("Сценарии","Use cases","/use-cases/")])))
+                       dl=DL, cur_uc=' aria-current="page"', **meta_for("index", "Сценарии", "Use cases", "Как люди используют Heardly: от заметок после встречи до подсказок в Claude и ChatGPT во время звонка. Пошагово, с примерами запросов.", "How people use Heardly: from notes after a meeting to hints in Claude and ChatGPT during the call itself. Step by step, with example prompts."), ld=seo_ld.block(seo_ld.breadcrumbs([("Главная","Home","/"),("Сценарии","Use cases","/use-cases/")])))
     main = f"""
 <main class="uc-hub">
   <div class="d-eyebrow">{bi("Сценарии", "Use cases")}</div>
