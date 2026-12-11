@@ -25,7 +25,14 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>/* assets/fonts/fonts.css, вставлен сюда, чтобы шрифты не ждали отдельный запрос */
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("/assets/fonts/onest-cyrillic.woff2") format("woff2"); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("/assets/fonts/onest-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Onest"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("/assets/fonts/onest-latin.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("/assets/fonts/jetbrains-mono-cyrillic.woff2") format("woff2"); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("/assets/fonts/jetbrains-mono-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("/assets/fonts/jetbrains-mono-latin.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+</style>
 <style>
 :root {
   /* Страница */
@@ -882,7 +889,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <!-- 1. Первый экран -->
 <section class="hero center">
   <div class="wrap">
-    <h1 class="rv"><span class="hrot"><span class="hrot-i is-on"><span lang="ru">Говорите вместо печати в&nbsp;любое приложение</span><span lang="en">Speak instead of typing, into any app</span></span><span class="hrot-i" aria-hidden="true"><span lang="ru">Расшифровывайте аудио и&nbsp;видео</span><span lang="en">Transcribe audio and video</span></span><span class="hrot-i" aria-hidden="true"><span lang="ru">Читайте расшифровку прямо на&nbsp;созвоне</span><span lang="en">Read the transcript right on the call</span></span></span><span class="hrot-tail"><span lang="ru">Heardly превратит это в&nbsp;текст</span><span lang="en">Heardly turns it into text</span></span></h1>
+    <h1><span class="hrot" data-alt-ru="Расшифровывайте аудио и&nbsp;видео|Читайте расшифровку прямо на&nbsp;созвоне" data-alt-en="Transcribe audio and video|Read the transcript right on the call"><span class="hrot-i is-on is-vis"><span lang="ru">Говорите вместо печати в&nbsp;любое приложение</span><span lang="en">Speak instead of typing, into any app</span></span></span><span class="hrot-tail"><span lang="ru">Heardly превратит это в&nbsp;текст</span><span lang="en">Heardly turns it into text</span></span></h1>
     <p class="sub rv"><span lang="ru">Все записи и&nbsp;расшифровки хранятся только на&nbsp;вашем компьютере и&nbsp;никуда не&nbsp;передаются.</span><span lang="en">All recordings and transcripts are stored only on&nbsp;your computer and never sent anywhere.</span></p>
     <div class="cta rv">
       <a class="btn btn-w" data-place="hero" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><svg aria-hidden="true"><use href="#i-apple"/></svg><span lang="ru">Скачать для Mac</span><span lang="en">Download for Mac</span></a>
@@ -1686,9 +1693,18 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 (function () {
   var box = document.querySelector('.hrot');
   if (!box) return;
+  // В HTML лежит только первая фраза (её видят поисковики и экранные читалки, она красится сразу, без ожидания скрипта).
+  // Остальные варианты на текущем языке добавляем здесь из data-alt-ru / data-alt-en.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var L = (window.HeardlyLang && window.HeardlyLang.lang) === 'en' ? 'en' : 'ru';
+  (box.getAttribute('data-alt-' + L) || '').split('|').forEach(function (t) {
+    if (!t) return;
+    var n = document.createElement('span');
+    n.className = 'hrot-i'; n.setAttribute('aria-hidden', 'true'); n.textContent = t;
+    box.appendChild(n);
+  });
   var items = [].slice.call(box.querySelectorAll('.hrot-i'));
   if (items.length < 2) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var at = 0, grow;
   items[at].classList.add('is-vis');
