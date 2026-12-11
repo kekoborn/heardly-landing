@@ -127,7 +127,7 @@ PAGES["fix-mic"] = {
       <tr><td><span lang="ru">Устройство переключилось во время записи</span><span lang="en">The device switched mid-recording</span></td>
           <td><span lang="ru">Подключение наушников посреди диктовки меняет устройство ввода. Начните запись заново.</span><span lang="en">Plugging headphones in mid-dictation changes the input device. Start the recording over.</span></td></tr>
       <tr><td><span lang="ru">Волна двигается, но текст пустой</span><span lang="en">The waveform moves but the text is empty</span></td>
-          <td><span lang="ru">Проверьте <a href="model.html">язык распознавания</a>: при явно выбранном не том языке модель почти ничего не разберёт.</span><span lang="en">Check the <a href="model.html">recognition language</a>: with the wrong language explicitly selected the model will barely make anything out.</span></td></tr>
+          <td><span lang="ru">Фраза была слишком короткой или тихой: модели нужно хотя бы полторы секунды речи, а короткую запись без отчётливой речи Heardly не расшифровывает. Скажите чуть больше и ближе к микрофону.</span><span lang="en">The phrase was too short or too quiet: the model needs at least a second and a half of speech, and Heardly skips a short clip with no clear speech in it. Say a little more, closer to the microphone.</span></td></tr>
     </table>
 """,
 }

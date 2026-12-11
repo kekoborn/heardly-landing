@@ -35,8 +35,8 @@ PAGES["settings"] = {
           <td><span lang="ru">Большая панель или мини. У мини выбирается положение: внизу экрана или у значка в строке меню. <a href="dictation-bar.html">Как они выглядят</a>.</span><span lang="en">The large bar or the mini one. The mini bar has a position: bottom of the screen or under the menu bar icon. <a href="dictation-bar.html">How they look</a>.</span></td></tr>
       <tr><td><span lang="ru">Словарь замен</span><span lang="en">Replacement list</span></td>
           <td><span lang="ru">Правила для имён и терминов — <a href="replacements.html">как их писать</a>.</span><span lang="en">Rules for names and terms — <a href="replacements.html">how to write them</a>.</span></td></tr>
-      <tr><td><span lang="ru">Выключать звук других приложений</span><span lang="en">Silence other apps</span></td>
-          <td><span lang="ru">Приглушает остальные программы на время диктовки — <a href="muffle.html">зачем</a>.</span><span lang="en">Quiets other apps while you dictate — <a href="muffle.html">why</a>.</span></td></tr>
+      <tr><td><span lang="ru">Звук других приложений</span><span lang="en">Other apps' sound</span></td>
+          <td><span lang="ru">Что делать с остальными программами на время диктовки: не трогать, ставить на паузу, делать тише или выключать звук — <a href="muffle.html">подробнее</a>.</span><span lang="en">What happens to other apps while you dictate: leave alone, pause, turn down or silence — <a href="muffle.html">more</a>.</span></td></tr>
     </table>
 
     <h2 id="recordings"><span lang="ru">Записи</span><span lang="en">Recordings</span></h2>
@@ -108,8 +108,8 @@ PAGES["model"] = {
     </figure>
 
     <div class="note tip">
-      <b><span lang="ru">Говорите всегда на одном языке — выберите его явно</span><span lang="en">Always speaking one language? Name it</span></b>
-      <p><span lang="ru">Автоопределение иногда спотыкается на коротких фразах и на русской речи с английскими терминами. Если язык у вас постоянный, явный выбор надёжнее.</span><span lang="en">Auto-detect sometimes stumbles on short phrases, and on speech that mixes a language with English terms. If your language never changes, naming it is more reliable.</span></p>
+      <b><span lang="ru">Что меняет выбор языка</span><span lang="en">What the language choice changes</span></b>
+      <p><span lang="ru">Модель сама определяет язык каждой фразы, поэтому на точность распознавания выбор не влияет. Выбранный язык подсказывает Heardly, какие слова-паразиты убирать («ну», «типа» или “um”, “like”) и по какому словарю проверять написание.</span><span lang="en">The model detects the language of each phrase on its own, so the choice does not change recognition accuracy. The chosen language tells Heardly which filler words to remove (“um”, “like”, or Russian «ну», «типа») and which dictionary to check spelling against.</span></p>
     </div>
 
     <h2 id="offline"><span lang="ru">Работа без интернета</span><span lang="en">Working offline</span></h2>
@@ -177,7 +177,7 @@ PAGES["pricing"] = {
       <tr><td><span lang="ru">Бесплатная версия</span><span lang="en">Free</span></td>
           <td><span lang="ru">Диктовка без лимита. Живая расшифровка звонков — 40 минут в месяц, расшифровка файлов — ещё 40 минут в месяц, это два отдельных счётчика. Экспорт в TXT и SRT.</span><span lang="en">Unlimited dictation. Live call transcription gets 40 minutes a month and file transcription another 40 minutes a month, counted separately. Export to TXT and SRT.</span></td></tr>
       <tr><td>Pro</td>
-          <td><span lang="ru">Звонки и файлы без лимита, ИИ-панель с саммари в окне звонка, все восемь форматов экспорта и <a href="cli.html">команда <code>heardly</code></a> для подключения к ИИ.</span><span lang="en">Unlimited calls and files, the AI panel with a summary in the call window, all eight export formats and <a href="cli.html">the <code>heardly</code> command</a> for connecting to AI tools.</span></td></tr>
+          <td><span lang="ru">Звонки и файлы без лимита, все восемь форматов экспорта, <a href="cli.html">команда <code>heardly</code></a> и <a href="mcp.html">живой звонок в ChatGPT и Claude</a>.</span><span lang="en">Unlimited calls and files, all eight export formats, <a href="cli.html">the <code>heardly</code> command</a> and <a href="mcp.html">the live call in ChatGPT and Claude</a>.</span></td></tr>
     </table>
 
     <h2 id="price"><span lang="ru">Сколько стоит</span><span lang="en">What it costs</span></h2>
@@ -255,11 +255,11 @@ PAGES["license"] = {
 
     <h2 id="expired"><span lang="ru">Когда подписка кончилась</span><span lang="en">When the subscription ends</span></h2>
     <div lang="ru">
-      <p>Приложение переходит в <a href="pricing.html">бесплатную версию</a>: диктовка без лимита, по 40 минут в месяц на звонки и на файлы, экспорт в TXT и SRT. ИИ-панель и команда в терминале отключаются. Ничего из уже расшифрованного не пропадает — записи лежат текстовыми файлами в <a href="folder.html">вашей папке</a> и остаются доступны всегда.</p>
+      <p>Приложение переходит в <a href="pricing.html">бесплатную версию</a>: диктовка без лимита, по 40 минут в месяц на звонки и на файлы, экспорт в TXT и SRT. Команда в терминале и живой звонок в чатах отключаются. Ничего из уже расшифрованного не пропадает — записи лежат текстовыми файлами в <a href="folder.html">вашей папке</a> и остаются доступны всегда.</p>
       <p>Продлить можно там же, в «Настройках → Подписка».</p>
     </div>
     <div lang="en">
-      <p>The app falls back to the <a href="pricing.html">free version</a>: unlimited dictation, 40 minutes a month each for calls and for files, export to TXT and SRT. The AI panel and the terminal command switch off. Nothing you have already transcribed disappears — the entries are text files in <a href="folder.html">your folder</a> and stay available for good.</p>
+      <p>The app falls back to the <a href="pricing.html">free version</a>: unlimited dictation, 40 minutes a month each for calls and for files, export to TXT and SRT. The terminal command and the live call in chats switch off. Nothing you have already transcribed disappears — the entries are text files in <a href="folder.html">your folder</a> and stay available for good.</p>
       <p>You can renew in the same place, Settings → Subscription.</p>
     </div>
 
@@ -273,21 +273,21 @@ PAGES["license"] = {
 PAGES["privacy"] = {
     "group_ru": "Приватность", "group_en": "Privacy",
     "title_ru": "Что уходит в интернет", "title_en": "What leaves your Mac",
-    "lede_ru": "Короткий ответ: звук и расшифровки — никогда. Ниже разобрано, какие соединения Heardly всё же открывает и зачем.",
-    "lede_en": "The short answer: audio and transcripts, never. Below is an account of the connections Heardly does open, and why.",
+    "lede_ru": "Короткий ответ: звук — никогда, текст звонков — только если вы сами подключили Heardly к ChatGPT или Claude. Ниже разобрано, какие соединения Heardly открывает и зачем.",
+    "lede_en": "The short answer: audio, never; call text, only if you connected Heardly to ChatGPT or Claude yourself. Below is an account of the connections Heardly does open, and why.",
     "body": """
     <h2 id="never"><span lang="ru">Что остаётся на компьютере</span><span lang="en">What stays on the computer</span></h2>
     <div lang="ru">
       <ul>
         <li><b>Звук.</b> Ни запись с микрофона, ни звук приложений, ни загруженные файлы никуда не передаются. Распознавание целиком выполняет <a href="model.html">локальная модель</a>.</li>
-        <li><b>Текст расшифровок.</b> Лежит обычными файлами в <a href="folder.html">вашей папке</a>. Облака и синхронизации у Heardly нет.</li>
+        <li><b>Текст расшифровок.</b> Лежит обычными файлами в <a href="folder.html">вашей папке</a>. Облака и синхронизации у Heardly нет. Исключение — живой звонок в чатах, если вы его подключили: о нём ниже.</li>
         <li><b>Словарь замен и настройки.</b> Хранятся локально.</li>
       </ul>
     </div>
     <div lang="en">
       <ul>
         <li><b>Audio.</b> Neither the microphone recording, nor app audio, nor the files you drop in are ever transmitted. Recognition is done entirely by the <a href="model.html">local model</a>.</li>
-        <li><b>Transcript text.</b> Kept as ordinary files in <a href="folder.html">your folder</a>. Heardly has no cloud and no sync.</li>
+        <li><b>Transcript text.</b> Kept as ordinary files in <a href="folder.html">your folder</a>. Heardly has no cloud and no sync. The exception is the live call in chats, if you connected it; see below.</li>
         <li><b>The replacement list and your settings.</b> Stored locally.</li>
       </ul>
     </div>
@@ -299,15 +299,21 @@ PAGES["privacy"] = {
         <th><span lang="ru">Что уходит</span><span lang="en">What is sent</span></th>
       </tr>
       <tr><td><span lang="ru">Первый запуск</span><span lang="en">First launch</span></td>
-          <td><span lang="ru">Загрузка модели распознавания и её обновлений под русский язык.</span><span lang="en">Downloading the recognition model and its Russian-language updates.</span></td></tr>
+          <td><span lang="ru">Загрузка модели распознавания.</span><span lang="en">Downloading the recognition model.</span></td></tr>
+      <tr><td><span lang="ru">Запуск приложения</span><span lang="en">App launch</span></td>
+          <td><span lang="ru">Не чаще раза в шесть часов: признак устройства, версия приложения и состояние доступа (пробный период, бесплатная версия или Pro). Так мы считаем, сколько людей пользуется Heardly. Содержимого записей нет.</span><span lang="en">At most once every six hours: a device marker, the app version and the access state (trial, free or Pro). This is how we count how many people use Heardly. No recording content.</span></td></tr>
+      <tr><td><span lang="ru">Обновления модели</span><span lang="en">Model updates</span></td>
+          <td><span lang="ru">Раз в три дня и после обновления приложения: проверка доработки модели под русский язык и её загрузка, если вышла новая.</span><span lang="en">Every three days and after an app update: a check for a new Russian-language refinement of the model, and its download if there is one.</span></td></tr>
       <tr><td><span lang="ru">Проверка подписки</span><span lang="en">Subscription check</span></td>
-          <td><span lang="ru">Не чаще раза в сутки: email подписки и признак устройства. Никакого содержимого записей.</span><span lang="en">At most once a day: the subscription email and a device marker. No recording content whatsoever.</span></td></tr>
+          <td><span lang="ru">Не чаще раза в сутки: email подписки и признак устройства. Команда <code>heardly</code> в терминале проверяет подписку при каждом запуске. Никакого содержимого записей.</span><span lang="en">At most once a day: the subscription email and a device marker. The <code>heardly</code> terminal command checks the subscription on every run. No recording content whatsoever.</span></td></tr>
       <tr><td><span lang="ru">Оплата</span><span lang="en">Payment</span></td>
           <td><span lang="ru">Оформление идёт на стороне платёжного сервиса. Данные карты Heardly не видит и не хранит.</span><span lang="en">The purchase happens on the payment provider’s side. Heardly never sees or stores card details.</span></td></tr>
       <tr><td><span lang="ru">Обновления</span><span lang="en">Updates</span></td>
-          <td><span lang="ru">Проверка новой версии приложения и загрузка её файла.</span><span lang="en">Checking for a new version of the app and downloading its file.</span></td></tr>
+          <td><span lang="ru">Раз в час, пока приложение запущено: проверка новой версии и загрузка её файла.</span><span lang="en">Once an hour while the app is running: a check for a new version and the download of its file.</span></td></tr>
       <tr><td><span lang="ru">Сбой приложения</span><span lang="en">A crash</span></td>
-          <td><span lang="ru">Отчёт о падении или зависании: стек вызовов, версия приложения и macOS. Текст расшифровок и звук в отчёт не попадают.</span><span lang="en">A crash or freeze report: the call stack, the app version and the macOS version. No transcript text and no audio go into it.</span></td></tr>
+          <td><span lang="ru">Отчёт о падении или зависании: стек вызовов, версия приложения и macOS. Кроме того, для части запусков уходят замеры скорости работы. Текст расшифровок и звук туда не попадают.</span><span lang="en">A crash or freeze report: the call stack, the app version and the macOS version. For a share of sessions, performance timings are sent as well. No transcript text and no audio go into either.</span></td></tr>
+      <tr><td><span lang="ru">Живой звонок в чатах</span><span lang="en">Live call in chats</span></td>
+          <td><span lang="ru">Только если вы подключили Heardly к ChatGPT или Claude: по умолчанию выключено. Пока идёт запись, текст звонка (не звук) раз в одну-две секунды уходит на наш сервер-посредник, а оттуда в подключённый чат. Сервер хранит последние три звонка. Переключатель в Настройки → Система ставит отправку на паузу; убрать доступ и сохранённые звонки — кнопка «Отвязать чаты». <a href="mcp.html">Подробнее</a>.</span><span lang="en">Only if you connected Heardly to ChatGPT or Claude; off by default. While a recording runs, the call text (not audio) goes to our relay server every second or two and from there to the connected chat. The server keeps the last three calls. The switch in Settings → System pauses sending; to revoke access and the stored calls, use “Unlink chats”. <a href="mcp.html">More</a>.</span></td></tr>
     </table>
 
     <h2 id="calls"><span lang="ru">Про запись звонков</span><span lang="en">About recording calls</span></h2>

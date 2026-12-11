@@ -5,7 +5,7 @@
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Что уходит в интернет — Heardly</title>
-<meta name="description" content="Короткий ответ: звук и расшифровки — никогда. Ниже разобрано, какие соединения Heardly всё же открывает и зачем.">
+<meta name="description" content="Короткий ответ: звук — никогда, текст звонков — только если вы сами подключили Heardly к ChatGPT или Claude. Ниже разобрано, какие соединения Heardly открывает и зачем.">
 <meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
@@ -31,21 +31,21 @@
   <main class="d-main">
     <div class="d-eyebrow"><span lang="ru">Приватность</span><span lang="en">Privacy</span></div>
     <h1><span lang="ru">Что уходит в интернет</span><span lang="en">What leaves your Mac</span></h1>
-    <p class="d-lede"><span lang="ru">Короткий ответ: звук и расшифровки — никогда. Ниже разобрано, какие соединения Heardly всё же открывает и зачем.</span><span lang="en">The short answer: audio and transcripts, never. Below is an account of the connections Heardly does open, and why.</span></p>
+    <p class="d-lede"><span lang="ru">Короткий ответ: звук — никогда, текст звонков — только если вы сами подключили Heardly к ChatGPT или Claude. Ниже разобрано, какие соединения Heardly открывает и зачем.</span><span lang="en">The short answer: audio, never; call text, only if you connected Heardly to ChatGPT or Claude yourself. Below is an account of the connections Heardly does open, and why.</span></p>
 
 
     <h2 id="never"><span lang="ru">Что остаётся на компьютере</span><span lang="en">What stays on the computer</span></h2>
     <div lang="ru">
       <ul>
         <li><b>Звук.</b> Ни запись с микрофона, ни звук приложений, ни загруженные файлы никуда не передаются. Распознавание целиком выполняет <a href="model.html">локальная модель</a>.</li>
-        <li><b>Текст расшифровок.</b> Лежит обычными файлами в <a href="folder.html">вашей папке</a>. Облака и синхронизации у Heardly нет.</li>
+        <li><b>Текст расшифровок.</b> Лежит обычными файлами в <a href="folder.html">вашей папке</a>. Облака и синхронизации у Heardly нет. Исключение — живой звонок в чатах, если вы его подключили: о нём ниже.</li>
         <li><b>Словарь замен и настройки.</b> Хранятся локально.</li>
       </ul>
     </div>
     <div lang="en">
       <ul>
         <li><b>Audio.</b> Neither the microphone recording, nor app audio, nor the files you drop in are ever transmitted. Recognition is done entirely by the <a href="model.html">local model</a>.</li>
-        <li><b>Transcript text.</b> Kept as ordinary files in <a href="folder.html">your folder</a>. Heardly has no cloud and no sync.</li>
+        <li><b>Transcript text.</b> Kept as ordinary files in <a href="folder.html">your folder</a>. Heardly has no cloud and no sync. The exception is the live call in chats, if you connected it; see below.</li>
         <li><b>The replacement list and your settings.</b> Stored locally.</li>
       </ul>
     </div>
@@ -57,15 +57,21 @@
         <th><span lang="ru">Что уходит</span><span lang="en">What is sent</span></th>
       </tr>
       <tr><td><span lang="ru">Первый запуск</span><span lang="en">First launch</span></td>
-          <td><span lang="ru">Загрузка модели распознавания и её обновлений под русский язык.</span><span lang="en">Downloading the recognition model and its Russian-language updates.</span></td></tr>
+          <td><span lang="ru">Загрузка модели распознавания.</span><span lang="en">Downloading the recognition model.</span></td></tr>
+      <tr><td><span lang="ru">Запуск приложения</span><span lang="en">App launch</span></td>
+          <td><span lang="ru">Не чаще раза в шесть часов: признак устройства, версия приложения и состояние доступа (пробный период, бесплатная версия или Pro). Так мы считаем, сколько людей пользуется Heardly. Содержимого записей нет.</span><span lang="en">At most once every six hours: a device marker, the app version and the access state (trial, free or Pro). This is how we count how many people use Heardly. No recording content.</span></td></tr>
+      <tr><td><span lang="ru">Обновления модели</span><span lang="en">Model updates</span></td>
+          <td><span lang="ru">Раз в три дня и после обновления приложения: проверка доработки модели под русский язык и её загрузка, если вышла новая.</span><span lang="en">Every three days and after an app update: a check for a new Russian-language refinement of the model, and its download if there is one.</span></td></tr>
       <tr><td><span lang="ru">Проверка подписки</span><span lang="en">Subscription check</span></td>
-          <td><span lang="ru">Не чаще раза в сутки: email подписки и признак устройства. Никакого содержимого записей.</span><span lang="en">At most once a day: the subscription email and a device marker. No recording content whatsoever.</span></td></tr>
+          <td><span lang="ru">Не чаще раза в сутки: email подписки и признак устройства. Команда <code>heardly</code> в терминале проверяет подписку при каждом запуске. Никакого содержимого записей.</span><span lang="en">At most once a day: the subscription email and a device marker. The <code>heardly</code> terminal command checks the subscription on every run. No recording content whatsoever.</span></td></tr>
       <tr><td><span lang="ru">Оплата</span><span lang="en">Payment</span></td>
           <td><span lang="ru">Оформление идёт на стороне платёжного сервиса. Данные карты Heardly не видит и не хранит.</span><span lang="en">The purchase happens on the payment provider’s side. Heardly never sees or stores card details.</span></td></tr>
       <tr><td><span lang="ru">Обновления</span><span lang="en">Updates</span></td>
-          <td><span lang="ru">Проверка новой версии приложения и загрузка её файла.</span><span lang="en">Checking for a new version of the app and downloading its file.</span></td></tr>
+          <td><span lang="ru">Раз в час, пока приложение запущено: проверка новой версии и загрузка её файла.</span><span lang="en">Once an hour while the app is running: a check for a new version and the download of its file.</span></td></tr>
       <tr><td><span lang="ru">Сбой приложения</span><span lang="en">A crash</span></td>
-          <td><span lang="ru">Отчёт о падении или зависании: стек вызовов, версия приложения и macOS. Текст расшифровок и звук в отчёт не попадают.</span><span lang="en">A crash or freeze report: the call stack, the app version and the macOS version. No transcript text and no audio go into it.</span></td></tr>
+          <td><span lang="ru">Отчёт о падении или зависании: стек вызовов, версия приложения и macOS. Кроме того, для части запусков уходят замеры скорости работы. Текст расшифровок и звук туда не попадают.</span><span lang="en">A crash or freeze report: the call stack, the app version and the macOS version. For a share of sessions, performance timings are sent as well. No transcript text and no audio go into either.</span></td></tr>
+      <tr><td><span lang="ru">Живой звонок в чатах</span><span lang="en">Live call in chats</span></td>
+          <td><span lang="ru">Только если вы подключили Heardly к ChatGPT или Claude: по умолчанию выключено. Пока идёт запись, текст звонка (не звук) раз в одну-две секунды уходит на наш сервер-посредник, а оттуда в подключённый чат. Сервер хранит последние три звонка. Переключатель в Настройки → Система ставит отправку на паузу; убрать доступ и сохранённые звонки — кнопка «Отвязать чаты». <a href="mcp.html">Подробнее</a>.</span><span lang="en">Only if you connected Heardly to ChatGPT or Claude; off by default. While a recording runs, the call text (not audio) goes to our relay server every second or two and from there to the connected chat. The server keeps the last three calls. The switch in Settings → System pauses sending; to revoke access and the stored calls, use “Unlink chats”. <a href="mcp.html">More</a>.</span></td></tr>
     </table>
 
     <h2 id="calls"><span lang="ru">Про запись звонков</span><span lang="en">About recording calls</span></h2>
