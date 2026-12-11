@@ -301,10 +301,10 @@ EXTRA["live-telemost"] = _extra(
      "<b>A transcript</b> appears in Telemost only as part of the AI summary and is available to organisations on the Minimal, Basic, Chats and Calls and Corporate plans, when the call is created from an organisation account. Guests from other organisations never get it, and it takes up to 24 hours. The help does not describe a transcript for personal accounts. It does not name the transcript’s languages.",
      "<b>Notification.</b> Participants get a message when recording starts and when the call is being summarised. Heardly does not take part in the meeting, so tell the other people yourself.",
      "<b>Mac.</b> There is an app for macOS 12 and later and a browser version. Free Telemost allows up to 40 participants with no time limit; you can join by link without signing up."],
-    [("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/call/record", "Запись"),
-     ("https://yandex.ru/support/yandex-360/business/telemost/web/ru/call/summary", "ИИ-конспект и расшифровка"),
-     ("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/start/requirements", "Требования к macOS"),
-     ("https://360.yandex.ru/telemost/", "Телемост")])
+    [("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/call/record", "Recording"),
+     ("https://yandex.ru/support/yandex-360/business/telemost/web/ru/call/summary", "AI summary and transcript"),
+     ("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/start/requirements", "macOS requirements"),
+     ("https://360.yandex.ru/telemost/", "Telemost")])
 FAQX["live-telemost"] = _faq(1, "Телемост сам расшифровывает звонок?", "Does Telemost transcribe the call itself?",
     "Только в составе ИИ-конспекта на платных тарифах организации, и готовый текст приходит не сразу (до 24 часов). Heardly показывает текст прямо во время разговора и не требует аккаунта организации: он слушает звук приложения на вашем Mac.",
     "Only as part of the AI summary on an organisation’s paid plans, and the text arrives later (up to 24 hours). Heardly shows text during the conversation and needs no organisation account: it listens to the app’s audio on your Mac.")
@@ -320,7 +320,7 @@ EXTRA["live-telegram"] = _extra(
      "<b>Encryption.</b> Voice, video and group calls are stated to be end-to-end encrypted. That protects the call in transit; on your Mac you hear it as ordinary sound, and that sound is what Heardly takes.",
      "<b>Mac.</b> There is a macOS app; Premium features are supported in it."],
     [("https://telegram.org/faq", "FAQ"), ("https://telegram.org/faq_premium", "Premium"),
-     ("https://telegram.org/blog/voice-chats-on-steroids", "Голосовые чаты"), ("https://core.telegram.org/api/transcribe", "Voice to text API")])
+     ("https://telegram.org/blog/voice-chats-on-steroids", "Voice chats"), ("https://core.telegram.org/api/transcribe", "Voice to text API")])
 FAQX["live-telegram"] = _faq(1, "Нужен ли Telegram Premium, чтобы расшифровать звонок?", "Do I need Telegram Premium to transcribe a call?",
     "Нет. Premium нужен для встроенного перевода голосовых в текст. Heardly не зависит от подписки Telegram: он слышит звук звонка на вашем Mac, и подписка не нужна.",
     "No. Premium is for Telegram’s built-in voice-to-text. Heardly does not depend on a Telegram subscription: it hears the call’s audio on your Mac, and no subscription is needed.")
