@@ -257,6 +257,7 @@ PAGES["live"] = {
     <div lang="en">
       <p>All of them. Heardly takes the audio at system level, so it does not care whether the call runs in Zoom, Google Meet, Telegram, Discord or a browser tab. For the same reason it will transcribe a YouTube video or a voice message just as happily.</p>
     </div>
+    <p><span lang="ru">Пошагово по приложениям: <a href="live-zoom.html">Zoom</a>, <a href="live-meet.html">Google Meet</a>, <a href="live-telemost.html">Телемост</a>, <a href="live-telegram.html">Telegram</a>, <a href="live-teams.html">Teams</a>.</span><span lang="en">Step by step per app: <a href="live-zoom.html">Zoom</a>, <a href="live-meet.html">Google Meet</a>, <a href="live-telemost.html">Telemost</a>, <a href="live-telegram.html">Telegram</a>, <a href="live-teams.html">Teams</a>.</span></p>
 
     <div class="note warn">
       <b><span lang="ru">Предупредите собеседников</span><span lang="en">Tell the other side</span></b>

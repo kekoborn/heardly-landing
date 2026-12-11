@@ -19,7 +19,12 @@
     ]},
     { ru: "Звонки и встречи", en: "Calls and meetings", items: [
       { f: "live.html",        ru: "Запись звонка без бота",  en: "Recording a call, no bot" },
-      { f: "live-window.html", ru: "Окно живой расшифровки",  en: "The live window" }
+      { f: "live-window.html", ru: "Окно живой расшифровки",  en: "The live window" },
+      { f: "live-zoom.html",     ru: "Звонок в Zoom",          en: "A Zoom call" },
+      { f: "live-meet.html",     ru: "Звонок в Google Meet",   en: "A Google Meet call" },
+      { f: "live-telemost.html", ru: "Звонок в Телемосте",     en: "A Telemost call" },
+      { f: "live-telegram.html", ru: "Звонок в Telegram",      en: "A Telegram call" },
+      { f: "live-teams.html",    ru: "Звонок в Teams",         en: "A Teams call" }
     ]},
     { ru: "MCP / Чаты", en: "MCP / Chats", items: [
       { f: "mcp.html",         ru: "Heardly в ChatGPT и Claude", en: "Heardly in ChatGPT and Claude" },
