@@ -640,6 +640,30 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14p
   .hrot-i { transition: none; }
   .hrot-i.is-on { opacity: 1; transform: none; }
 }
+
+/* Сценарии: горизонтальная лента */
+.ucs-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 40px; }
+.ucs-nav { display: flex; gap: 8px; flex: none; }
+.ucs-arr { width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; background: var(--bg-2); box-shadow: 0 0 0 1px var(--line-2) inset; display: grid; place-items: center; transition: background-color .2s; }
+.ucs-arr:hover { background: var(--bg-3); } .ucs-arr:disabled { opacity: .35; cursor: default; }
+.ucs-arr svg { width: 18px; height: 18px; fill: none; stroke: var(--t1); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ucs-track { --pad: max(32px, calc((100vw - 1200px) / 2 + 32px)); display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--pad);
+  padding: 4px var(--pad) 24px; scrollbar-width: none; overscroll-behavior-x: contain; }
+.ucs-track::-webkit-scrollbar { display: none; }
+.ucs-card { flex: 0 0 340px; scroll-snap-align: start; display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; text-decoration: none; background: var(--bg-2);
+  box-shadow: 0 0 0 1px var(--line) inset; transition: box-shadow .25s, transform .3s var(--ease); }
+.ucs-card:hover { box-shadow: 0 0 0 1px var(--line-2) inset, 0 22px 50px -32px rgba(35,38,51,.4); transform: translateY(-3px); }
+.ucs-img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-3); }
+.ucs-img img { width: 100%; height: 100%; object-fit: cover; }
+.ucs-b { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px 22px; }
+.ucs-meta { font-size: 13px; color: var(--t3); }
+.ucs-card b { font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; }
+.ucs-lede { font-size: 14.5px; line-height: 1.5; color: var(--t2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ucs-all { justify-content: center; gap: 12px; padding: 28px; background: var(--t1); color: #FBFAF7; }
+.ucs-all .ucs-lede { color: rgba(251,250,247,.7); } .ucs-all b { font-size: 24px; }
+.ucs-go { margin-top: 8px; font-weight: 500; }
+.ucs-more { margin-top: 8px; }
+@media (max-width: 760px) { .ucs-head { display: block; } .ucs-nav { display: none; } .ucs-track { --pad: 18px; } .ucs-card { flex-basis: 82vw; } }
 </style>
 <script type="application/ld+json">
 {
@@ -844,7 +868,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <a href="#features"><span lang="ru">Возможности</span><span lang="en">Features</span></a>
       <a href="#pricing"><span lang="ru">Цены</span><span lang="en">Pricing</span></a>
       <a href="#faq"><span lang="ru">Вопросы</span><span lang="en">FAQ</span></a>
-      <a href="use-cases/"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="#use-cases"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
       <a href="docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
     </nav>
     <div class="nav-r">
@@ -1102,6 +1126,74 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="plaque"><span class="ic"><svg><use href="#i-gauge"/></svg></span><b lang="ru">Не&nbsp;тормозит даже на&nbsp;простом компьютере</b><b lang="en">Light even on a basic computer</b><p lang="ru">Пока Heardly расшифровывает, звонок и&nbsp;другие приложения работают без&nbsp;подвисаний.</p><p lang="en">While Heardly transcribes, calls and other apps keep running smoothly.</p></div>
     </div>
   </div>
+</section>
+
+<!-- 5b. Сценарии -->
+<section id="use-cases" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head ucs-head rv">
+      <div>
+        <h2><span lang="ru">Что можно сделать с&nbsp;Heardly</span><span lang="en">What you can do with&nbsp;Heardly</span></h2>
+        <p class="sub"><span lang="ru">Пошаговые сценарии: от&nbsp;заметок после встречи до&nbsp;подсказок в&nbsp;Claude и&nbsp;ChatGPT прямо во&nbsp;время звонка. С&nbsp;готовыми запросами и&nbsp;примером результата.</span><span lang="en">Step-by-step use cases, from notes after a&nbsp;meeting to hints in&nbsp;Claude and ChatGPT during the call. With ready-to-copy prompts and an example of the result.</span></p>
+      </div>
+      <div class="ucs-nav">
+        <button type="button" class="ucs-arr" data-d="-1" aria-label="Назад / Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="ucs-arr" data-d="1" aria-label="Дальше / Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="ucs-track rv" tabindex="0" aria-label="Сценарии / Use cases">
+      <a class="ucs-card" href="use-cases/meeting-summary.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/meeting-summary-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/meeting-summary-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span>
+        <b><span lang="ru">Резюме и задачи после любой встречи</span><span lang="en">A summary and action items after any meeting</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Heardly записывает звонок без бота, а чат превращает расшифровку в короткое резюме: что решили, кто что делает и к какому сроку, что осталось открытым.</span><span lang="en">Heardly records the call without a bot, and a chat turns the transcript into a short summary: what was decided, who does what by when, and what is still open.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/catch-up-live.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/catch-up-live-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/catch-up-live-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">5 мин</span><span lang="en">5 min</span></span>
+        <b><span lang="ru">Вернуться в разговор, не переспрашивая</span><span lang="en">Catch up mid-call without asking “sorry, what?”</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Отвлеклись или подключились с опозданием: спросите чат, подключённый к Heardly, что было за последние минуты, и ответьте по делу, не прося повторить.</span><span lang="en">Got distracted or joined late? Ask the chat connected to Heardly what happened in the last few minutes and answer on point, without asking anyone to repeat.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/sales-copilot.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/sales-copilot-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/sales-copilot-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Продажи</span><span lang="en">Sales</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span>
+        <b><span lang="ru">Подсказки по скрипту продаж во время звонка</span><span lang="en">Script-based hints during a sales call</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Встроенный помощник «Продажи» слушает звонок через Heardly и показывает на экране, какой вопрос задать следующим: про боль, бюджет, того, кто решает. Подсказку можно игнорировать, в ухе ничего не звучит.</span><span lang="en">The built-in “Sales” assistant listens to the call through Heardly and shows on screen which question to ask next: about the pain, the budget, who decides. You can ignore a hint, and nothing speaks in your ear.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/dictate-prompts.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/dictate-prompts-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/dictate-prompts-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Разработка</span><span lang="en">Engineering</span> · <span lang="ru">8 мин</span><span lang="en">8 min</span></span>
+        <b><span lang="ru">Длинные промпты для Claude Code, Cursor и ChatGPT голосом</span><span lang="en">Dictate long prompts into Claude Code, Cursor and ChatGPT</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Heardly вставляет надиктованный текст в любое поле, в том числе в терминал. Вы описываете задачу вслух и получаете промпт с контекстом, который было лень печатать, а словарь замен следит, чтобы React и Jira писались как надо.</span><span lang="en">Heardly inserts what you say into any text field, a terminal included. You describe the task out loud and get a prompt with the context you would not have bothered to type, while a replacement list keeps React and Jira spelled the way you write them.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/meeting-memory.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/meeting-memory-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/meeting-memory-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Встречи</span><span lang="en">Meetings</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span>
+        <b><span lang="ru">Память по всем встречам: что мы решили месяц назад</span><span lang="en">Meeting memory: what did we decide a month ago</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Найдите решение по старой встрече поиском в Истории Heardly, а если нужен вывод по десяткам встреч, попросите агента прочитать папку с расшифровками: он ответит с датами и цитатами.</span><span lang="en">Find a decision from an old meeting with Heardly History search, and when you need an answer across dozens of meetings, let an agent read the transcripts folder: it replies with dates and quotes.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/research-synthesis.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/research-synthesis-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/research-synthesis-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Продукт и исследования</span><span lang="en">Product & research</span> · <span lang="ru">15 мин</span><span lang="en">15 min</span></span>
+        <b><span lang="ru">Сводка по десяти интервью: боли по частоте и лучшие цитаты</span><span lang="en">A synthesis of ten interviews: pains by frequency and the best quotes</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Расшифруйте всю папку записей одной командой в терминале, отдайте тексты Claude Code и получите таблицу болей с цитатами и таймкодами. Без терминала то же делается через экспорт из Heardly.</span><span lang="en">Transcribe a whole folder of recordings with one terminal command, hand the texts to Claude Code and get a table of pains with quotes and timecodes. Without a terminal the same works through Heardly’s export.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/youtube-subtitles-chapters.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/youtube-subtitles-chapters-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/youtube-subtitles-chapters-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Контент</span><span lang="en">Content</span> · <span lang="ru">10 мин</span><span lang="en">10 min</span></span>
+        <b><span lang="ru">Субтитры, главы и описание для видео на YouTube</span><span lang="en">Subtitles, chapters and a description for a YouTube video</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Heardly расшифровывает видеофайл на вашем Mac и отдаёт субтитры SRT. Потом чат берёт текст с таймкодами и собирает главы, описание и теги.</span><span lang="en">Heardly transcribes a video file on your Mac and gives you SRT subtitles. Then a chat takes the timecoded text and builds chapters, a description and tags.</span></span></span>
+      </a>
+      <a class="ucs-card" href="use-cases/private-conversations.html">
+        <span class="ucs-img"><img lang="ru" src="use-cases/img/private-conversations-thumb.png" alt="" loading="lazy" width="640" height="400"><img lang="en" src="use-cases/img/private-conversations-thumb-en.png" alt="" loading="lazy" width="640" height="400"></span>
+        <span class="ucs-b"><span class="ucs-meta"><span lang="ru">Конфиденциально</span><span lang="en">Sensitive work</span> · <span lang="ru">15 мин</span><span lang="en">15 min</span></span>
+        <b><span lang="ru">Записать закрытую консультацию и ничего не выпустить из Mac</span><span lang="en">Record a confidential session and keep it on your Mac</span></b>
+        <span class="ucs-lede noic"><span lang="ru">Для юриста, психолога, врача или проекта под NDA: звук остаётся на Mac, распознавание идёт на нём, а расшифровки лежат обычными файлами. Когда модель скачана, Heardly работает и без интернета. Текст уходит в чат, только если вы подключили Heardly к чату или сами вставили его туда, и тогда имена и суммы лучше заменить заранее.</span><span lang="en">For a lawyer, therapist, doctor or an NDA project: audio stays on your Mac, recognition runs on it, and transcripts are plain files. Once the model is downloaded, Heardly also works without the internet. Text leaves the Mac only if you connected Heardly to a chat or paste it into one yourself, and then it is better to replace names and amounts first.</span></span></span>
+      </a>
+      <a class="ucs-card ucs-all" href="use-cases/index.html"><b><span lang="ru">Все 20 сценариев</span><span lang="en">All 20 use cases</span></b><span class="ucs-lede noic"><span lang="ru">Встречи, продажи, найм, разработка, контент, учёба и конфиденциальная работа.</span><span lang="en">Meetings, sales, hiring, engineering, content, study and confidential work.</span></span><span class="ucs-go"><span lang="ru">Открыть →</span><span lang="en">Open →</span></span></a>
+  </div>
+  <div class="wrap"><a class="btn btn-g ucs-more" href="use-cases/index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a></div>
 </section>
 
 <!-- 6. Цены -->
@@ -1575,6 +1667,17 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   }
   resizeAll();
   setLang(lang);
+})();
+</script>
+<script>
+/* Лента сценариев: стрелки листают на ширину видимых карточек и гаснут на краях */
+(function () {
+  var t = document.querySelector(".ucs-track"); if (!t) return;
+  var arr = document.querySelectorAll(".ucs-arr");
+  function upd() { arr[0].disabled = t.scrollLeft < 8; arr[1].disabled = t.scrollLeft + t.clientWidth > t.scrollWidth - 8; }
+  arr.forEach(function (b) { b.addEventListener("click", function () {
+    var step = Math.max(t.clientWidth - 200, 300) * +b.dataset.d; t.scrollBy({ left: step, behavior: "smooth" }); }); });
+  t.addEventListener("scroll", upd, { passive: true }); window.addEventListener("resize", upd); upd();
 })();
 </script>
 <script src="assets/consent.js" defer></script>

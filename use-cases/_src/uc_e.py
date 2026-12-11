@@ -351,8 +351,8 @@ PAGES["lecture-notes"] = {
 PAGES["private-conversations"] = {
     "title_ru": "Записать закрытую консультацию и ничего не выпустить из Mac",
     "title_en": "Record a confidential session and keep it on your Mac",
-    "lede_ru": "Для юриста, психолога, врача или проекта под NDA: Звук остаётся на Mac, распознавание идёт на нём, а расшифровки лежат обычными файлами. Когда модель скачана, Heardly работает и без интернета. Текст уходит в чат, только если вы подключили Heardly к чату или сами вставили его туда, и тогда имена и суммы лучше заменить заранее.",
-    "lede_en": "For a lawyer, therapist, doctor or an NDA project: Audio stays on your Mac, recognition runs on it, and transcripts are plain files. Once the model is downloaded, Heardly also works without the internet. Text leaves the Mac only if you connected Heardly to a chat or paste it into one yourself, and then it is better to replace names and amounts first.",
+    "lede_ru": "Для юриста, психолога, врача или проекта под NDA: звук остаётся на Mac, распознавание идёт на нём, а расшифровки лежат обычными файлами. Когда модель скачана, Heardly работает и без интернета. Текст уходит в чат, только если вы подключили Heardly к чату или сами вставили его туда, и тогда имена и суммы лучше заменить заранее.",
+    "lede_en": "For a lawyer, therapist, doctor or an NDA project: audio stays on your Mac, recognition runs on it, and transcripts are plain files. Once the model is downloaded, Heardly also works without the internet. Text leaves the Mac only if you connected Heardly to a chat or paste it into one yourself, and then it is better to replace names and amounts first.",
     "cat": "sensitive", "tools": ["offline", "live", "files"], "minutes": 15, "plan": "mixed",
     "cover": "private-conversations-cover", "thumb": "private-conversations-thumb",
     "related": ["meeting-memory", "lecture-notes", "voice-messages"],
