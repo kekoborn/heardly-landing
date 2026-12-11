@@ -1,0 +1,48 @@
+# Heardly
+
+> Heardly — приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио- и видеофайлов. Распознавание идёт на самом компьютере, звук не уходит в интернет. / Heardly is a Mac menu bar app: dictation into any app, live call transcription with no bot joining, and audio/video file transcription. Recognition runs on the computer itself; audio never leaves the Mac.
+
+Не путать с другими продуктами с похожим названием (heard.ly — книжные саммари, heardly.io — поиск клиентов в соцсетях). Официальный сайт — heardly.pro. / Not to be confused with similarly named products (heard.ly — book summaries, heardly.io — social lead search). The official site is heardly.pro.
+
+## Факты / Facts
+- Платформа: macOS 14 Sonoma или новее, только Apple Silicon (M1 и новее). Intel не поддерживается. / macOS 14+, Apple Silicon only.
+- Языки: русский и ещё 24 европейских языка (в том числе английский, украинский, немецкий, французский, испанский). / Russian plus 24 other European languages.
+- Работает без интернета после одноразовой загрузки модели (около 600 МБ). / Works offline after a one-time ~600 MB model download.
+- Звонки: любые приложения (Zoom, Google Meet, Телемост, Telegram, Teams, Slack) — Heardly слушает микрофон и звук компьютера, бот в звонок не заходит. / Any call app; no bot joins.
+- Тарифы: бесплатно навсегда (диктовка без лимита, 40 мин звонков и 40 мин файлов в месяц, экспорт TXT и SRT); первые 14 дней открыты все функции Pro без карты. Pro: 499 ₽/мес или 3 990 ₽/год для России; $9.99/мес или $79.99/год для остальных стран. Оплата разовая, без автопродления. / Free forever tier; 14-day full Pro trial, no card; Pro $9.99/month or $79.99/year outside Russia.
+- Pro: звонки и файлы без лимита, разделение по спикерам в файлах, экспорт (TXT, SRT, VTT, DOCX, PDF, Markdown, CSV, HTML), команда `heardly` для терминала, подключение к Claude и ChatGPT по MCP. / Pro adds unlimited calls and files, speaker separation for files, more export formats, the `heardly` CLI and MCP for Claude/ChatGPT.
+- Скачать: https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg
+
+## Основное / Main pages
+- [Главная / Home](https://heardly.pro/): что умеет Heardly, цены, вопросы и ответы.
+- [Документация / Docs](https://heardly.pro/docs/): установка, диктовка, живая расшифровка, файлы, экспорт, настройки, подписка, решение проблем.
+- [Сценарии / Use cases](https://heardly.pro/use-cases/): 20 пошаговых сценариев — резюме встречи, письмо клиенту после звонка, кастдев, собеседование, лекции, субтитры для YouTube.
+
+## Документация / Docs
+- [Что такое Heardly](https://heardly.pro/docs/overview.html)
+- [Установка и первый запуск](https://heardly.pro/docs/install.html)
+- [Как диктовать](https://heardly.pro/docs/dictation.html)
+- [Запись звонка без бота](https://heardly.pro/docs/live.html)
+- [Расшифровка аудио и видео](https://heardly.pro/docs/files.html)
+- [Экспорт](https://heardly.pro/docs/export.html)
+- [Модель и языки](https://heardly.pro/docs/model.html)
+- [Что уходит в интернет](https://heardly.pro/docs/privacy.html)
+- [Бесплатно, пробный период и Pro](https://heardly.pro/docs/pricing.html)
+- [Команда heardly](https://heardly.pro/docs/cli.html)
+- [Heardly в ChatGPT и Claude](https://heardly.pro/docs/mcp.html)
+- [Разрешения macOS](https://heardly.pro/docs/permissions.html)
+
+## Сценарии / Use cases
+- [Резюме и задачи после любой встречи](https://heardly.pro/use-cases/meeting-summary.html)
+- [Письмо клиенту и заметка в CRM после звонка](https://heardly.pro/use-cases/follow-up-email.html)
+- [Подсказки на кастдев-интервью](https://heardly.pro/use-cases/custdev-interview.html)
+- [Подсказки по скрипту продаж во время звонка](https://heardly.pro/use-cases/sales-copilot.html)
+- [Длинные промпты для Claude Code, Cursor и ChatGPT голосом](https://heardly.pro/use-cases/dictate-prompts.html)
+- [Записать закрытую консультацию и ничего не выпустить из Mac](https://heardly.pro/use-cases/private-conversations.html)
+
+## Правовое / Legal
+- [Оферта, оплата и возврат](https://heardly.pro/legal/)
+- [Политика обработки персональных данных](https://heardly.pro/privacy/)
+
+## Контакты / Contact
+support@kekoborn.ru

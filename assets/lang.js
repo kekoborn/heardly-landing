@@ -19,4 +19,20 @@
   document.documentElement.dataset.lang = lang;
   document.documentElement.lang = lang;
   window.HeardlyLang = { lang: lang, pinned: !!pin, tz: tz, ruTz: RU_TZ };
+
+  // Заголовок и описание на выбранном языке. Русский текст лежит в атрибутах как есть,
+  // английский — в data-en (title, description, og:title, og:description).
+  function localizeHead() {
+    if (window.HeardlyLang.lang !== "en") return;
+    var nodes = document.head.querySelectorAll("[data-en]");
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i], v = n.getAttribute("data-en");
+      if (n.tagName === "TITLE") document.title = v;
+      else if (n.tagName === "META") n.setAttribute("content", v);
+    }
+    var loc = document.head.querySelector('meta[property="og:locale"]');
+    if (loc) loc.setAttribute("content", "en_US");
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", localizeHead);
+  else localizeHead();
 })();

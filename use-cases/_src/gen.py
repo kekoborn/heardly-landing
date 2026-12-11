@@ -53,8 +53,20 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} — Heardly</title>
-<meta name="description" content="{desc}">
+<title data-en="{title_en} — Heardly">{title} — Heardly</title>
+<meta name="description" content="{desc}" data-en="{desc_en}">
+<link rel="canonical" href="https://heardly.pro/use-cases/{canon}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heardly">
+<meta property="og:title" content="{title} — Heardly" data-en="{title_en} — Heardly">
+<meta property="og:description" content="{desc}" data-en="{desc_en}">
+<meta property="og:url" content="https://heardly.pro/use-cases/{canon}">
+<meta property="og:image" content="https://heardly.pro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
@@ -69,7 +81,7 @@ HEAD = """<!doctype html>
   <div class="d-nav">
     <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></span></a>
     <nav class="uc-top">
-      <a href="index.html"{cur_uc}><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a href="./"{cur_uc}><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
       <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
     </nav>
     <div class="d-nav-r">
@@ -84,7 +96,7 @@ FOOT = """
   <div class="in">
     <span>© 2026 Heardly</span>
     <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
-    <a href="index.html"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
+    <a href="./"><span lang="ru">Все сценарии</span><span lang="en">All use cases</span></a>
     <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
     <a href="../docs/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
   </div>
@@ -179,11 +191,11 @@ def page(slug, p, pages):
         rel = ('\n    <h2 id="more">' + bi("Ещё сценарии", "More use cases") + '</h2>\n    <div class="uc-grid uc-grid-s">'
                + "".join(card(r, pages[r]) for r in related) + "</div>")
     c = CATS[p["cat"]]
-    head = HEAD.format(title=html.escape(p["title_ru"]), desc=html.escape(p["lede_ru"], quote=True), dl=DL, cur_uc="")
+    head = HEAD.format(title=html.escape(p["title_ru"]), desc=html.escape(p["lede_ru"], quote=True), title_en=html.escape(p["title_en"]), desc_en=html.escape(p["lede_en"], quote=True), canon=slug + ".html", dl=DL, cur_uc="")
     main = f"""
 <div class="uc-shell">
   <main class="d-main uc-main">
-    <a class="uc-back" href="index.html">{bi("← Все сценарии", "← All use cases")}</a>
+    <a class="uc-back" href="./">{bi("← Все сценарии", "← All use cases")}</a>
     <div class="uc-eyebrow"><span class="uc-cat">{bi(*c)}</span><span>{bi(str(p["minutes"]) + " мин", str(p["minutes"]) + " min")}</span><span class="uc-plan">{bi(*plan_label(p["plan"]))}</span>{chips(p)}</div>
     <h1>{bi(p["title_ru"], p["title_en"])}</h1>
     <p class="d-lede">{bi(p["lede_ru"], p["lede_en"])}</p>
@@ -205,6 +217,7 @@ def index(pages):
     fcat = "".join(f'<button type="button" data-f="cat" data-v="{k}">{bi(*CATS[k])}</button>' for k in used_cats)
     ftool = "".join(f'<button type="button" data-f="tools" data-v="{k}">{bi(*TOOLS[k])}</button>' for k in used_tools)
     head = HEAD.format(title="Сценарии", desc="Как люди используют Heardly: от заметок после встречи до подсказок в Claude и ChatGPT во время звонка. Пошагово, с примерами запросов.",
+                       title_en="Use cases", desc_en="How people use Heardly: from notes after a meeting to hints in Claude and ChatGPT during the call itself. Step by step, with example prompts.", canon="",
                        dl=DL, cur_uc=' aria-current="page"')
     main = f"""
 <main class="uc-hub">

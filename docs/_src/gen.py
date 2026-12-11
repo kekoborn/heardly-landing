@@ -23,8 +23,20 @@ SHELL = """<!doctype html>
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title_ru} — Heardly</title>
-<meta name="description" content="{desc_ru}">
+<title data-en="{title_en} — Heardly">{title_ru} — Heardly</title>
+<meta name="description" content="{desc_ru}" data-en="{desc_en}">
+<link rel="canonical" href="https://heardly.pro/docs/{slug}.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heardly">
+<meta property="og:title" content="{title_ru} — Heardly" data-en="{title_en} — Heardly">
+<meta property="og:description" content="{desc_ru}" data-en="{desc_en}">
+<meta property="og:url" content="https://heardly.pro/docs/{slug}.html">
+<meta property="og:image" content="https://heardly.pro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
@@ -39,7 +51,7 @@ SHELL = """<!doctype html>
     <button class="d-burger" type="button" aria-label="Разделы / Sections"><i></i></button>
     <a class="d-brand" href="../"><img src="img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Документация</span><span lang="en">Docs</span></span></a>
     <div class="d-nav-r">
-      <a class="d-navlink" href="../use-cases/index.html"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a class="d-navlink" href="../use-cases/"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
       <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
     </div>
   </div>
@@ -65,7 +77,7 @@ SHELL = """<!doctype html>
   <div class="in">
     <span>© 2026 Heardly</span>
     <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
-    <a href="index.html"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
+    <a href="./"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
     <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
   </div>
 </footer>
@@ -140,8 +152,10 @@ def build(pages):
     for slug, p in pages.items():
         p = dict(p, body=bilingual_figures(p["body"], slug))
         html = SHELL.format(
+            slug=slug,
             title_ru=p["title_ru"], title_en=p["title_en"],
             desc_ru=p["lede_ru"].replace('"', "&quot;"),
+            desc_en=p["lede_en"].replace('"', "&quot;"),
             lede_ru=p["lede_ru"], lede_en=p["lede_en"],
             group_ru=p["group_ru"], group_en=p["group_en"],
             body=p["body"].rstrip() + "\n",
