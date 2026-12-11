@@ -126,6 +126,26 @@
     </ol>
     <div lang="ru"><p>Heardly не привязан к конкретному сервису: он берёт звук на уровне системы, поэтому ему всё равно, в каком приложении идёт звонок — работает с любым приложением, через которое идёт звук.</p></div>
     <div lang="en"><p>Heardly is not tied to a particular service: it takes the audio at system level, so it does not matter which app the call runs in — it works with any app that plays sound.</p></div>
+    <h2 id="builtin"><span lang="ru">Что умеет сам Teams — и чем это отличается</span><span lang="en">What Teams itself can do — and how this differs</span></h2>
+    <div lang="ru">
+      <ul>
+        <li><b>Запись и расшифровка</b> в Teams есть: расшифровка идёт в реальном времени с именем говорящего и временем, при записи включается автоматически. Её запускает и останавливает организатор, соорганизаторы и докладчики; участник из другой организации запустить не может, но видит её.</li>
+        <li><b>Условия.</b> Расшифровку должна разрешить политика администратора; в звонках запись и расшифровку тоже разрешает ИТ-администратор. Выбрать, кому разрешено записывать, можно с Teams Premium или Copilot. Перевод расшифровки требует Teams Premium.</li>
+        <li><b>Русский</b> есть в списке языков расшифровки и субтитров; перед запуском нужно указать один язык встречи.</li>
+        <li><b>Уведомление.</b> Все участники получают сообщение, когда запись начинается; в некоторых регионах нужно согласие, а администратор может включить обязательное согласие и голосовое объявление. Heardly в встрече не участвует, поэтому предупредите собеседников сами.</li>
+        <li><b>Mac.</b> Есть приложение для macOS и веб-версия (Edge, Chrome, Firefox, Safari).</li>
+      </ul>
+    </div>
+    <div lang="en">
+      <ul>
+        <li><b>Recording and transcription</b> exist in Teams: the transcript runs in real time with the speaker’s name and time and turns on automatically with a recording. The organizer, co-organizers and presenters start and stop it; a participant from another organisation cannot start it but sees it.</li>
+        <li><b>Conditions.</b> A policy set by an admin must allow transcription; in calls the IT admin also allows recording and transcription. Choosing who may record needs Teams Premium or Copilot. Translating the transcript needs Teams Premium.</li>
+        <li><b>Russian</b> is in the language list for transcripts and captions; you must confirm one meeting language before starting.</li>
+        <li><b>Notification.</b> All participants get a message when recording starts; some regions require consent, and an admin can turn on mandatory consent and a spoken announcement. Heardly does not take part in the meeting, so tell the other people yourself.</li>
+        <li><b>Mac.</b> There is a macOS app and a web version (Edge, Chrome, Firefox, Safari).</li>
+      </ul>
+    </div>
+    <p class="d-small"><span lang="ru">Источники (официальные страницы, сверено 11.12.2026): <a href="https://support.microsoft.com/en-us/teams/meetings/start-stop-and-download-live-transcripts-in-microsoft-teams-meetings" rel="noopener" target="_blank">Live transcripts</a>, <a href="https://support.microsoft.com/en-us/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams" rel="noopener" target="_blank">Recordings</a>, <a href="https://learn.microsoft.com/en-us/microsoftteams/meeting-transcription-captions" rel="noopener" target="_blank">Transcription and captions</a>, <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-client-system-requirements" rel="noopener" target="_blank">System requirements</a>. Условия меняются, проверьте у сервиса.</span><span lang="en">Sources (official pages, checked 11 Dec 2026): <a href="https://support.microsoft.com/en-us/teams/meetings/start-stop-and-download-live-transcripts-in-microsoft-teams-meetings" rel="noopener" target="_blank">Live transcripts</a>, <a href="https://support.microsoft.com/en-us/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams" rel="noopener" target="_blank">Recordings</a>, <a href="https://learn.microsoft.com/en-us/microsoftteams/meeting-transcription-captions" rel="noopener" target="_blank">Transcription and captions</a>, <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-client-system-requirements" rel="noopener" target="_blank">System requirements</a>. Terms change, confirm with the service.</span></p>
 
     <h2 id="permissions"><span lang="ru">Какие разрешения нужны</span><span lang="en">Which permissions you need</span></h2>
     <div lang="ru">
@@ -220,6 +240,9 @@
     <h3 id="faq1"><span lang="ru">Работает ли Heardly с Microsoft Teams?</span><span lang="en">Does Heardly work with Microsoft Teams?</span></h3>
     <div lang="ru"><p>Heardly работает с любым приложением, через которое идёт звук: он слушает систему, а не конкретный сервис. Если звонок слышно в наушниках или колонках Mac, Heardly его расшифрует.</p></div>
     <div lang="en"><p>Heardly works with any app that plays sound: it listens to the system, not to a particular service. If you can hear the call through your Mac’s headphones or speakers, Heardly can transcribe it.</p></div>
+    <h3 id="faqx1"><span lang="ru">Что делать, если администратор запретил запись в Teams?</span><span lang="en">What if my admin has banned recording in Teams?</span></h3>
+    <div lang="ru"><p>Политика администратора управляет встроенной записью и расшифровкой Teams. Heardly работает на вашем Mac и ей не управляется, но в компании могут быть свои правила записи разговоров. Если не уверены, спросите ИТ-отдел или руководителя до начала встречи.</p></div>
+    <div lang="en"><p>An admin policy controls Teams’ built-in recording and transcription. Heardly runs on your Mac and is not controlled by it, but your company may have its own rules on recording conversations. If unsure, ask IT or your manager before the meeting.</p></div>
     <h3 id="faq2"><span lang="ru">Нужен ли бот или плагин?</span><span lang="en">Do I need a bot or a plugin?</span></h3>
     <div lang="ru"><p>Нет. Heardly слышит звук на уровне системы: ваш голос с микрофона, собеседников — из звука приложения. Ничего подключать к звонку не нужно.</p></div>
     <div lang="en"><p>No. Heardly takes the audio at system level: your voice from the microphone, the other side from the app’s sound. Nothing needs to be attached to the call.</p></div>

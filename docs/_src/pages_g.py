@@ -41,7 +41,7 @@ BODY = """
     </ol>
     <div lang="ru"><p>%(app_ru)s</p></div>
     <div lang="en"><p>%(app_en)s</p></div>
-
+%(extra)s
     <h2 id="permissions"><span lang="ru">Какие разрешения нужны</span><span lang="en">Which permissions you need</span></h2>
     <div lang="ru">
       <p>Для звонка нужны два разрешения macOS, и Heardly сам попросит их, когда они понадобятся впервые:</p>
@@ -131,6 +131,7 @@ BODY = """
     <h3 id="faq1"><span lang="ru">%(q1_ru)s</span><span lang="en">%(q1_en)s</span></h3>
     <div lang="ru"><p>%(a1_ru)s</p></div>
     <div lang="en"><p>%(a1_en)s</p></div>
+%(faq_extra)s
     <h3 id="faq2"><span lang="ru">Нужен ли бот или плагин?</span><span lang="en">Do I need a bot or a plugin?</span></h3>
     <div lang="ru"><p>Нет. Heardly слышит звук на уровне системы: ваш голос с микрофона, собеседников — из звука приложения. Ничего подключать к звонку не нужно.</p></div>
     <div lang="en"><p>No. Heardly takes the audio at system level: your voice from the microphone, the other side from the app’s sound. Nothing needs to be attached to the call.</p></div>
@@ -154,6 +155,29 @@ GENERIC_APP_RU = ("Heardly не привязан к конкретному се�
                   "в каком приложении идёт звонок — работает с любым приложением, через которое идёт звук.")
 GENERIC_APP_EN = ("Heardly is not tied to a particular service: it takes the audio at system level, so it does not matter "
                   "which app the call runs in — it works with any app that plays sound.")
+
+
+def _src(items):
+    links = ", ".join(f'<a href="{u}" rel="noopener" target="_blank">{t}</a>' for u, t in items)
+    return (f'    <p class="d-small"><span lang="ru">Источники (официальные страницы, сверено 11.12.2026): {links}. Условия меняются, проверьте у сервиса.</span>'
+            f'<span lang="en">Sources (official pages, checked 11 Dec 2026): {links}. Terms change, confirm with the service.</span></p>\n')
+
+
+def _extra(h_ru, h_en, ru, en, items, hid="builtin"):
+    """Блок «что умеет сам сервис»: ru/en — списки пунктов (HTML)."""
+    li = lambda xs: "\n".join(f"        <li>{x}</li>" for x in xs)
+    return (f'    <h2 id="{hid}"><span lang="ru">{h_ru}</span><span lang="en">{h_en}</span></h2>\n'
+            f'    <div lang="ru">\n      <ul>\n{li(ru)}\n      </ul>\n    </div>\n'
+            f'    <div lang="en">\n      <ul>\n{li(en)}\n      </ul>\n    </div>\n' + _src(items))
+
+
+def _faq(n, q_ru, q_en, a_ru, a_en):
+    return (f'    <h3 id="faqx{n}"><span lang="ru">{q_ru}</span><span lang="en">{q_en}</span></h3>\n'
+            f'    <div lang="ru"><p>{a_ru}</p></div>\n    <div lang="en"><p>{a_en}</p></div>')
+
+
+EXTRA = {}
+FAQX = {}
 
 APPS = {
     "live-zoom": dict(
@@ -233,10 +257,98 @@ APPS = {
     ),
 }
 
+EXTRA["live-zoom"] = _extra(
+    "Что умеет сам Zoom — и чем это отличается", "What Zoom itself can do — and how this differs",
+    ["<b>Локальная запись</b> есть на бесплатном и платных тарифах, но только в приложении для компьютера; включает хост или участник, которому хост дал право. Расшифровки у такой записи нет.",
+     "<b>Расшифровка записи</b> (audio transcript) у Zoom делается только для <i>облачных</i> записей на тарифах Pro, Business, Education и Enterprise.",
+     "<b>Живые субтитры</b> может включить любой участник, если хост не ограничил это; русский язык в списке есть. С 18 мая 2026 Zoom не даёт сохранить сами субтитры: вместо них есть «Meeting transcript», который запускает хост, а участники могут запросить.",
+     "<b>Уведомление.</b> О встроенной записи Zoom всегда предупреждает участников. Heardly в встрече не участвует, поэтому предупредите собеседников сами."],
+    ["<b>Local recording</b> is available on the free and paid plans, but only in the desktop app; the host starts it or lets a participant. That recording has no transcript.",
+     "<b>Recording transcript</b> (audio transcript) is made by Zoom only for <i>cloud</i> recordings on Pro, Business, Education and Enterprise plans.",
+     "<b>Live captions</b> can be turned on by any participant unless the host restricts it; Russian is in the language list. Since 18 May 2026 Zoom no longer lets you save the captions themselves: there is “Meeting transcript” instead, which the host starts and participants can request.",
+     "<b>Notification.</b> Zoom always tells participants about its built-in recording. Heardly does not take part in the meeting, so tell the other people yourself."],
+    [("https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0076922", "Local recording"),
+     ("https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0065911", "Audio transcript"),
+     ("https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063899", "Captions saving"),
+     ("https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068228", "Recording notification")])
+FAQX["live-zoom"] = _faq(1, "Нужно ли разрешение хоста Zoom, чтобы расшифровывать?", "Do I need the Zoom host’s permission to transcribe?",
+    "Право записи в Zoom относится к встроенной записи Zoom. Heardly работает на вашем Mac и берёт звук вашего компьютера, поэтому этими настройками не управляется. Но согласие участников может требоваться по закону или правилам вашей компании, так что лучше спросить заранее.",
+    "Recording rights in Zoom apply to Zoom’s built-in recording. Heardly runs on your Mac and takes your computer’s audio, so those settings do not control it. But participants’ consent can be required by law or by your company’s rules, so it is better to ask in advance.")
+
+EXTRA["live-meet"] = _extra(
+    "Что умеет сам Google Meet — и чем это отличается", "What Google Meet itself can do — and how this differs",
+    ["<b>Запись</b> в Meet есть на компьютере и в Android и доступна на платных тарифах Workspace (Business Standard и Plus, Essentials, Enterprise, Education Plus, Workspace Individual) и у подписчиков Google One от 2 ТБ. Бесплатный личный аккаунт в этом списке не указан. Запись должен разрешить администратор.",
+     "<b>Расшифровка (transcript)</b> тоже привязана к платным тарифам, и русского в списке её языков нет. Живые субтитры на русском есть, но они показываются только вам.",
+     "<b>Уведомление.</b> Участники получают сообщение, когда запись начинается или заканчивается; о включённой расшифровке они видят значок. Heardly в встрече не участвует, поэтому предупредите собеседников сами.",
+     "<b>Mac.</b> Meet работает в Chrome, Firefox, Edge и Safari; отдельного приложения для Mac на справочных страницах Google нет, есть установка как веб-приложение из Chrome. Для Heardly это просто звук браузера."],
+    ["<b>Recording</b> in Meet is on computer and Android and is available on paid Workspace plans (Business Standard and Plus, Essentials, Enterprise, Education Plus, Workspace Individual) and for Google One subscribers from 2 TB. A free personal account is not in that list. An administrator has to allow it.",
+     "<b>Transcript</b> is also tied to paid plans, and Russian is not in the transcript’s language list. Live captions in Russian exist, but only you see them.",
+     "<b>Notification.</b> Participants get a message when recording starts or stops; they see an icon when a transcript is on. Heardly does not take part in the meeting, so tell the other people yourself.",
+     "<b>Mac.</b> Meet runs in Chrome, Firefox, Edge and Safari; Google’s help pages list no separate Mac app, only installing it as a web app from Chrome. To Heardly it is just the browser’s sound."],
+    [("https://support.google.com/meet/answer/9308681", "Recording"), ("https://support.google.com/meet/answer/12849897", "Transcript"),
+     ("https://support.google.com/meet/answer/15077804", "Captions"), ("https://support.google.com/meet/answer/7317473", "Browsers")])
+FAQX["live-meet"] = _faq(1, "Что, если в моём аккаунте Google нет записи и расшифровки?", "What if my Google account has no recording or transcript?",
+    "Heardly от тарифа Google не зависит: он слышит звук вашего Mac, а не работает внутри Meet. Так что на бесплатном личном аккаунте расшифровка тоже получится. Предупредить участников о записи при этом нужно самому.",
+    "Heardly does not depend on your Google plan: it hears your Mac’s audio rather than working inside Meet. So a transcript works on a free personal account too. You still have to tell participants about the recording yourself.")
+
+EXTRA["live-telemost"] = _extra(
+    "Что умеет сам Телемост — и чем это отличается", "What Telemost itself can do — and how this differs",
+    ["<b>Запись видео</b> есть на любом аккаунте, в том числе бесплатном: файл сохраняется на компьютер. Записывать можно в Яндекс Браузере, Chrome и приложении для компьютера (Firefox не поддерживается); в Chrome запись ограничена 30 минутами.",
+     "<b>Расшифровка</b> у Телемоста появляется только как часть ИИ-конспекта и доступна организациям на тарифах «Минимальный», «Основной», «Чаты и звонки» и «Корпоративный», если звонок создан с аккаунта организации. Гости из других организаций расшифровку не получают, готовится она до 24 часов. Для личных аккаунтов в справке расшифровка не описана. Язык расшифровки справка не называет.",
+     "<b>Уведомление.</b> Участники получают сообщение о начале записи и о том, что звонок конспектируется. Heardly в встрече не участвует, поэтому предупредите собеседников сами.",
+     "<b>Mac.</b> Есть приложение для macOS 12 и новее и версия в браузере. В бесплатном Телемосте до 40 участников, без ограничения времени; по ссылке можно войти без регистрации."],
+    ["<b>Video recording</b> exists on any account, the free one included: the file is saved to your computer. You can record in Yandex Browser, Chrome and the desktop app (Firefox is not supported); in Chrome recording is capped at 30 minutes.",
+     "<b>A transcript</b> appears in Telemost only as part of the AI summary and is available to organisations on the Minimal, Basic, Chats and Calls and Corporate plans, when the call is created from an organisation account. Guests from other organisations never get it, and it takes up to 24 hours. The help does not describe a transcript for personal accounts. It does not name the transcript’s languages.",
+     "<b>Notification.</b> Participants get a message when recording starts and when the call is being summarised. Heardly does not take part in the meeting, so tell the other people yourself.",
+     "<b>Mac.</b> There is an app for macOS 12 and later and a browser version. Free Telemost allows up to 40 participants with no time limit; you can join by link without signing up."],
+    [("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/call/record", "Запись"),
+     ("https://yandex.ru/support/yandex-360/business/telemost/web/ru/call/summary", "ИИ-конспект и расшифровка"),
+     ("https://yandex.ru/support/yandex-360/customers/telemost/desktop/ru/start/requirements", "Требования к macOS"),
+     ("https://360.yandex.ru/telemost/", "Телемост")])
+FAQX["live-telemost"] = _faq(1, "Телемост сам расшифровывает звонок?", "Does Telemost transcribe the call itself?",
+    "Только в составе ИИ-конспекта на платных тарифах организации, и готовый текст приходит не сразу (до 24 часов). Heardly показывает текст прямо во время разговора и не требует аккаунта организации: он слушает звук приложения на вашем Mac.",
+    "Only as part of the AI summary on an organisation’s paid plans, and the text arrives later (up to 24 hours). Heardly shows text during the conversation and needs no organisation account: it listens to the app’s audio on your Mac.")
+
+EXTRA["live-telegram"] = _extra(
+    "Что умеет сам Telegram — и чем это отличается", "What Telegram itself can do — and how this differs",
+    ["<b>Запись звонков.</b> В официальном FAQ и блоге о звонках встроенной записи и расшифровки обычных звонков не описано. Запись есть только в голосовых чатах групп и каналов, и включают её администраторы; в чате при этом горит красный индикатор.",
+     "<b>Голосовые сообщения в текст</b> — функция Telegram Premium (позже добавлена и для видеосообщений). Без Premium есть пробная недельная квота; сколько именно, документация не указывает. Список языков, в том числе русский, на официальных страницах не назван.",
+     "<b>Шифрование.</b> Голосовые, видеозвонки и групповые звонки заявлены со сквозным шифрованием. Оно защищает разговор в пути; на вашем Mac вы слышите его обычным звуком, и Heardly берёт именно этот звук.",
+     "<b>Mac.</b> Есть приложение для macOS; функции Premium в нём поддерживаются."],
+    ["<b>Call recording.</b> The official FAQ and the blog on calls describe no built-in recording or transcript for ordinary calls. Recording exists only in voice chats of groups and channels, started by admins; a red indicator shows in the chat.",
+     "<b>Voice messages to text</b> is a Telegram Premium feature (later added for video messages too). Without Premium there is a trial weekly quota; the documentation does not say how large. The language list, Russian included, is not named on the official pages.",
+     "<b>Encryption.</b> Voice, video and group calls are stated to be end-to-end encrypted. That protects the call in transit; on your Mac you hear it as ordinary sound, and that sound is what Heardly takes.",
+     "<b>Mac.</b> There is a macOS app; Premium features are supported in it."],
+    [("https://telegram.org/faq", "FAQ"), ("https://telegram.org/faq_premium", "Premium"),
+     ("https://telegram.org/blog/voice-chats-on-steroids", "Голосовые чаты"), ("https://core.telegram.org/api/transcribe", "Voice to text API")])
+FAQX["live-telegram"] = _faq(1, "Нужен ли Telegram Premium, чтобы расшифровать звонок?", "Do I need Telegram Premium to transcribe a call?",
+    "Нет. Premium нужен для встроенного перевода голосовых в текст. Heardly не зависит от подписки Telegram: он слышит звук звонка на вашем Mac, и подписка не нужна.",
+    "No. Premium is for Telegram’s built-in voice-to-text. Heardly does not depend on a Telegram subscription: it hears the call’s audio on your Mac, and no subscription is needed.")
+
+EXTRA["live-teams"] = _extra(
+    "Что умеет сам Teams — и чем это отличается", "What Teams itself can do — and how this differs",
+    ["<b>Запись и расшифровка</b> в Teams есть: расшифровка идёт в реальном времени с именем говорящего и временем, при записи включается автоматически. Её запускает и останавливает организатор, соорганизаторы и докладчики; участник из другой организации запустить не может, но видит её.",
+     "<b>Условия.</b> Расшифровку должна разрешить политика администратора; в звонках запись и расшифровку тоже разрешает ИТ-администратор. Выбрать, кому разрешено записывать, можно с Teams Premium или Copilot. Перевод расшифровки требует Teams Premium.",
+     "<b>Русский</b> есть в списке языков расшифровки и субтитров; перед запуском нужно указать один язык встречи.",
+     "<b>Уведомление.</b> Все участники получают сообщение, когда запись начинается; в некоторых регионах нужно согласие, а администратор может включить обязательное согласие и голосовое объявление. Heardly в встрече не участвует, поэтому предупредите собеседников сами.",
+     "<b>Mac.</b> Есть приложение для macOS и веб-версия (Edge, Chrome, Firefox, Safari)."],
+    ["<b>Recording and transcription</b> exist in Teams: the transcript runs in real time with the speaker’s name and time and turns on automatically with a recording. The organizer, co-organizers and presenters start and stop it; a participant from another organisation cannot start it but sees it.",
+     "<b>Conditions.</b> A policy set by an admin must allow transcription; in calls the IT admin also allows recording and transcription. Choosing who may record needs Teams Premium or Copilot. Translating the transcript needs Teams Premium.",
+     "<b>Russian</b> is in the language list for transcripts and captions; you must confirm one meeting language before starting.",
+     "<b>Notification.</b> All participants get a message when recording starts; some regions require consent, and an admin can turn on mandatory consent and a spoken announcement. Heardly does not take part in the meeting, so tell the other people yourself.",
+     "<b>Mac.</b> There is a macOS app and a web version (Edge, Chrome, Firefox, Safari)."],
+    [("https://support.microsoft.com/en-us/teams/meetings/start-stop-and-download-live-transcripts-in-microsoft-teams-meetings", "Live transcripts"),
+     ("https://support.microsoft.com/en-us/teams/meetings/start-stop-and-find-meeting-recordings-in-microsoft-teams", "Recordings"),
+     ("https://learn.microsoft.com/en-us/microsoftteams/meeting-transcription-captions", "Transcription and captions"),
+     ("https://learn.microsoft.com/en-us/microsoftteams/teams-client-system-requirements", "System requirements")])
+FAQX["live-teams"] = _faq(1, "Что делать, если администратор запретил запись в Teams?", "What if my admin has banned recording in Teams?",
+    "Политика администратора управляет встроенной записью и расшифровкой Teams. Heardly работает на вашем Mac и ей не управляется, но в компании могут быть свои правила записи разговоров. Если не уверены, спросите ИТ-отдел или руководителя до начала встречи.",
+    "An admin policy controls Teams’ built-in recording and transcription. Heardly runs on your Mac and is not controlled by it, but your company may have its own rules on recording conversations. If unsure, ask IT or your manager before the meeting.")
+
 for _slug, _a in APPS.items():
     PAGES[_slug] = {
         "group_ru": "Звонки и встречи", "group_en": "Calls and meetings",
         "title_ru": _a["t_ru"], "title_en": _a["t_en"],
         "lede_ru": _a["lede_ru"], "lede_en": _a["lede_en"],
-        "body": BODY % {k: v for k, v in _a.items()},
+        "body": BODY % dict(_a, extra=EXTRA[_slug], faq_extra=FAQX[_slug]),
     }
