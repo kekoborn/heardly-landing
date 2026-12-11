@@ -685,7 +685,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14p
    "applicationCategory": "BusinessApplication",
    "operatingSystem": "macOS 14 or later",
    "softwareRequirements": "Apple Silicon Mac (M1 or later), macOS 14 Sonoma or newer",
-   "description": "Heardly is a Mac menu bar app that turns speech into text on the computer itself: dictation into any app, live transcription of calls without a bot, and transcription of audio and video files. Audio never leaves the Mac. / Heardly — приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио и видео. Звук не уходит с компьютера.",
+   "description": "Heardly is a Mac menu bar app that turns speech into text on the computer itself: dictation into any app, live transcription of calls without a bot, and transcription of audio and video files. Audio never leaves the Mac. ||| Heardly — приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио и видео. Звук не уходит с компьютера.",
    "featureList": [
     "Dictation into any app by hotkey",
     "Live call transcription from microphone and app audio, no bot joins the call",
@@ -1454,7 +1454,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     if (!d || !PRICES[d.region]) return;
     region = d.region;
     // Воркер видит ещё и IP: россиянин с чужим часовым поясом получит и рубли, и русский.
-    if (!HeardlyLang.pinned && (region === "ru" ? "ru" : "en") !== lang) setLang(region === "ru" ? "ru" : "en"); else renderPrices();
+    if (!HeardlyLang.pinned && !HeardlyLang.fixed && (region === "ru" ? "ru" : "en") !== lang) setLang(region === "ru" ? "ru" : "en"); else renderPrices();
   }).catch(() => {});
   form.addEventListener("change", renderPrices);
   const dlg = $("payDlg");

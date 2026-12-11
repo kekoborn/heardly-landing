@@ -4,6 +4,8 @@
 
 Не путать с другими продуктами с похожим названием (heard.ly — книжные саммари, heardly.io — поиск клиентов в соцсетях). Официальный сайт — heardly.pro. / Not to be confused with similarly named products (heard.ly — book summaries, heardly.io — social lead search). The official site is heardly.pro.
 
+English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/en/docs/, use cases: https://heardly.pro/en/use-cases/). Русская версия — https://heardly.pro/.
+
 ## Факты / Facts
 - Платформа: macOS 14 Sonoma или новее, только Apple Silicon (M1 и новее). Intel не поддерживается. / macOS 14+, Apple Silicon only.
 - Языки: русский и ещё 24 европейских языка (в том числе английский, украинский, немецкий, французский, испанский). / Russian plus 24 other European languages.

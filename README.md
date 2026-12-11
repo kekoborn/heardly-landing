@@ -5,7 +5,13 @@
 в ветке `claude/heardy-docs-sections-47d461` осталась архивом и помечена тегом
 `landing-archive-2026-10-21`.
 
-Публикуется GitHub Pages из ветки `main`, из корня, без шага сборки. Живой адрес —
+Публикуется GitHub Pages через GitHub Actions (`.github/workflows/pages.yml`): на каждый пуш в `main`
+`scripts/build_site.py` собирает из двуязычных исходников две версии: **RU по прежним адресам** и **EN под `/en/`**
+(вырезает `lang="en"` / `lang="ru"`, ставит canonical и hreflang, строит `sitemap.xml`), затем `scripts/check_site.py`
+проверяет ссылки и остатки чужого языка. Исходники править как раньше: оба языка рядом в одном файле.
+Локально: `python3 scripts/build_site.py _site && python3 scripts/check_site.py _site`.
+Страницы вне списка (`activate`, `admin`, `gift`, `invite`, `404`) собираются без изменений. Откат: в Settings → Pages
+вернуть источник «Deploy from a branch» (`main`, `/`), исходники остаются рабочими и так (тогда будет прежняя двуязычная версия). Живой адрес —
 <https://heardly.pro> (`CNAME`).
 
 В репозиторий пушит не только один человек. **Перед любым пушем — `git pull`.**
