@@ -83,12 +83,10 @@ PAGES["model"] = {
     <h2 id="model"><span lang="ru">Модель</span><span lang="en">The model</span></h2>
     <div lang="ru">
       <p>Heardly использует Parakeet Ultra. Модель скачивается один раз при первом запуске, занимает около 600 МБ и лежит в <code>~/Library/Application&nbsp;Support/FluidAudio/Models/</code>.</p>
-      <p>Поверх базовой модели Heardly доставляет собственную доработку под русскую речь: она подтягивается отдельным небольшим обновлением и улучшает разбор русского, не трогая остальные языки.</p>
       <p>Выбора между моделями в приложении нет — она одна. Облачных моделей и ключей к чужим API тоже нет.</p>
     </div>
     <div lang="en">
       <p>Heardly uses Parakeet Ultra. The model is downloaded once on first launch, takes about 600 MB and sits in <code>~/Library/Application&nbsp;Support/FluidAudio/Models/</code>.</p>
-      <p>On top of the base model Heardly ships its own refinement for Russian speech: it arrives as a separate small update and improves Russian without touching the other languages.</p>
       <p>There is no model picker in the app — there is only one. There are no cloud models and no keys to third-party APIs either.</p>
     </div>
 
