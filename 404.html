@@ -1,31 +1,187 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-lang="ru">
 <head>
 <meta charset="utf-8">
+<script src="/assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Страницы нет — Heardly</title>
+<title data-en="Page not found — Heardly">Страницы нет — Heardly</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6F4EF">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F6F4EF;color:#1D1F2A;font:400 17px/1.6 "Onest",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:center;padding:24px}
-img{width:56px;height:56px;border-radius:14px;margin:0 auto 24px;display:block}
-h1{font-size:34px;letter-spacing:-.03em;margin:0 0 12px}
-p{margin:0 0 28px;color:#4F515C}
-.l{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-a{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:500;color:#1D1F2A;box-shadow:0 0 0 1px rgba(35,38,51,.16) inset}
-a.p{background:#1D1F2A;color:#FBFAF7;box-shadow:none}
-html[lang=en] [data-r],html[lang=ru] [data-e]{display:none}
+:root { --bg:#F6F4EF; --line:rgba(35,38,51,.09); --line-2:rgba(35,38,51,.16); --t1:#1D1F2A; --t2:#4F515C; --t3:#686A74;
+  --a-surface:#FBF9F4; --a-fill:#EFEBE2; --a-border:#E6E1D6; --a-ink:#232633; --a-ink2:#6B6C76; --a-ink3:#8E8D93;
+  --mic:#5E6AD2; --app:#D9845A; --rec:#2A2E44; --dot:#E8735A; --danger:#D5534B;
+  --sans:"Onest",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace; --serif:ui-serif,Georgia,serif; --ease:cubic-bezier(.22,1,.36,1); color-scheme:light; }
+* { box-sizing:border-box; }
+html[data-lang="ru"] [lang="en"]:not(html), html[data-lang="en"] [lang="ru"]:not(html) { display:none !important; }
+body { margin:0; min-height:100vh; background:var(--bg); color:var(--t1); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; overflow-x:hidden; position:relative; }
+a { color:inherit; }
+:focus-visible { outline:2px solid var(--mic); outline-offset:3px; }
+.light { position:fixed; inset:0; pointer-events:none; z-index:0; }
+.light::before,.light::after { content:""; position:absolute; border-radius:50%; filter:blur(90px); opacity:.42; }
+.light::before { width:46vw; height:46vh; left:6%; top:14%; background:radial-gradient(closest-side,rgba(94,106,210,.55),transparent); }
+.light::after { width:40vw; height:42vh; right:4%; bottom:8%; background:radial-gradient(closest-side,rgba(217,132,90,.4),transparent); }
+header { position:relative; z-index:1; max-width:1200px; margin:0 auto; padding:22px 32px; }
+.brand { display:inline-flex; align-items:center; gap:10px; font-weight:600; font-size:18px; letter-spacing:-.02em; text-decoration:none; }
+.brand img { width:28px; height:28px; border-radius:7px; }
+main { position:relative; z-index:1; max-width:760px; margin:0 auto; padding:28px 24px 80px; text-align:center; }
+.num { font-weight:600; font-size:15px; letter-spacing:.14em; color:var(--t3); font-family:var(--mono); }
+h1 { margin:14px 0 0; font-weight:600; font-size:clamp(38px,6vw,64px); line-height:1.05; letter-spacing:-.035em; text-wrap:balance; }
+.sub { margin:20px auto 0; max-width:560px; color:var(--t2); font-size:clamp(17px,1.6vw,20px); line-height:1.55; text-wrap:pretty; }
+.win { margin:44px auto 0; text-align:left; background:var(--a-surface); color:var(--a-ink); border-radius:16px; font-family:var(--sys);
+  box-shadow:0 0 0 1px var(--a-border) inset,0 24px 60px -24px rgba(35,38,51,.28); overflow:hidden; }
+.bar { display:flex; align-items:center; gap:8px; padding:12px 14px; border-bottom:1px solid var(--a-border); }
+.bar .lights { display:flex; gap:6px; } .bar .lights i { width:10px; height:10px; border-radius:50%; background:#DAD5C9; }
+.bar b { font:600 14px var(--serif); margin-left:6px; }
+.st { margin-left:auto; display:flex; align-items:center; gap:6px; font-size:11px; color:var(--a-ink2); }
+.st i { width:7px; height:7px; border-radius:50%; background:var(--a-ink3); }
+.st.live i { background:var(--dot); animation:pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity:.35; } }
+canvas { display:block; width:100%; height:64px; background:var(--a-fill); }
+.tr { padding:16px 16px 6px; min-height:176px; }
+.ln { display:grid; grid-template-columns:44px 1fr; gap:10px; margin:0 0 14px; font-size:15px; line-height:1.5; }
+.ln time { font:500 11.5px var(--mono); color:var(--a-ink3); padding-top:3px; }
+.ln .who { display:flex; align-items:center; gap:6px; font-size:11.5px; font-weight:600; letter-spacing:.01em; margin-bottom:2px; }
+.ln .who i { width:7px; height:7px; border-radius:50%; } .who.m { color:var(--mic); } .who.m i { background:var(--mic); } .who.s { color:var(--app); } .who.s i { background:var(--app); }
+.path { font:500 14px var(--mono); background:var(--a-fill); border-radius:7px; padding:1px 7px; word-break:break-all; }
+.caret::after { content:""; display:inline-block; width:2px; height:1.05em; margin-left:2px; vertical-align:-2px; background:var(--mic); animation:blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity:0; } }
+.hide { opacity:0; transform:translateY(6px); } .ln { transition:opacity .5s var(--ease),transform .5s var(--ease); }
+.sug { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.sug a { display:inline-flex; flex-direction:column; text-decoration:none; padding:8px 12px; border-radius:12px; background:var(--a-fill); box-shadow:0 0 0 1px var(--a-border) inset; transition:background-color .25s,transform .25s var(--ease); max-width:100%; }
+.sug a:hover { background:#fff; transform:translateY(-1px); } .sug a small { font:500 11.5px var(--mono); color:var(--a-ink3); } .sug a span { font-weight:500; font-size:14.5px; }
+.foot { display:flex; gap:14px; align-items:center; padding:10px 16px 14px; border-top:1px solid var(--a-border); font-size:12px; color:var(--a-ink3); }
+.foot kbd { font:500 11px var(--mono); padding:1px 6px; border-radius:5px; box-shadow:0 0 0 1px var(--a-border) inset; background:#fff; }
+.cta { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:36px; }
+.btn { display:inline-flex; align-items:center; height:50px; padding:0 24px; border-radius:999px; text-decoration:none; font-weight:500; font-size:16px; transition:background-color .3s,transform .3s var(--ease); box-shadow:0 0 0 1px var(--line-2) inset; }
+.btn:hover { background:rgba(35,38,51,.05); } .btn.p { background:var(--t1); color:#FBFAF7; box-shadow:none; } .btn.p:hover { background:#000; transform:translateY(-1px); }
+.note { margin-top:26px; font-size:13.5px; color:var(--t3); }
+@media (max-width:560px) { header { padding:18px; } .ln { grid-template-columns:38px 1fr; } .foot { flex-wrap:wrap; } }
+@media (prefers-reduced-motion:reduce) { .caret::after,.st.live i { animation:none; } .ln { transition:none; } }
 </style>
-<script>try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone||"";if(!/^(Europe\/(Moscow|Kaliningrad|Simferopol|Kirov|Volgograd|Astrakhan|Saratov|Ulyanovsk|Samara)|Asia\/)/.test(z))document.documentElement.lang="en"}catch(e){}</script>
 </head>
 <body>
+<div class="light"></div>
+<header><a class="brand" href="/"><img src="/assets/logo.png" alt="" width="28" height="28">Heardly</a></header>
 <main>
-<img src="/assets/logo.png" alt="Heardly" width="56" height="56">
-<h1><span data-r>Такой страницы нет</span><span data-e>Page not found</span></h1>
-<p><span data-r>Ссылка устарела или в адресе опечатка.</span><span data-e>The link is outdated or the address has a typo.</span></p>
-<div class="l"><a class="p" href="/"><span data-r>На главную</span><span data-e>Home</span></a><a href="/docs/"><span data-r>Документация</span><span data-e>Docs</span></a><a href="/use-cases/"><span data-r>Сценарии</span><span data-e>Use cases</span></a></div>
+  <div class="num">404</div>
+  <h1><span lang="ru">Эту страницу не расслышали</span><span lang="en">We didn’t catch that page</span></h1>
+  <p class="sub"><span lang="ru">Такого адреса на сайте нет. Heardly записал, что вы запросили, и подобрал, куда пойти дальше.</span><span lang="en">There is no such address on the site. Heardly wrote down what you asked for and found where to go next.</span></p>
+
+  <div class="win" role="img" aria-label="Живая расшифровка Heardly: запрошенный адрес не найден">
+    <div class="bar"><span class="lights"><i></i><i></i><i></i></span><b><span lang="ru">Живая расшифровка</span><span lang="en">Live transcript</span></b>
+      <span class="st live" id="st"><i></i><span lang="ru" id="stRu">Слушаю</span><span lang="en" id="stEn">Listening</span></span></div>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <div class="tr" aria-live="polite">
+      <div class="ln" id="l1"><time>0:01</time><div><div class="who m"><i></i><span lang="ru">Вы</span><span lang="en">You</span></div>
+        <span lang="ru">Открой страницу </span><span lang="en">Open the page </span><span class="path caret" id="typed"></span></div></div>
+      <div class="ln hide" id="l2"><time>0:03</time><div><div class="who s"><i></i>Heardly</div>
+        <span lang="ru">Такой страницы не слышно. Возможно, вы искали:</span><span lang="en">I can’t hear a page like that. Maybe you meant:</span>
+        <div class="sug" id="sug"></div></div></div>
+    </div>
+    <div class="foot"><span><kbd>⌘</kbd> <kbd>L</kbd> <span lang="ru">— проверьте адрес</span><span lang="en">— check the address</span></span><span style="margin-left:auto"><span lang="ru">Подвигайте мышью: волна услышит</span><span lang="en">Move the mouse: the wave will hear it</span></span></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn p" href="/"><span lang="ru">На главную</span><span lang="en">Home</span></a>
+    <a class="btn" href="/docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a class="btn" href="/use-cases/"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+  </div>
+  <p class="note"><span lang="ru">Если ссылка вела отсюда, напишите на <a href="mailto:support@kekoborn.ru">support@kekoborn.ru</a>: починим.</span><span lang="en">If a link on our site led you here, write to <a href="mailto:support@kekoborn.ru">support@kekoborn.ru</a> and we will fix it.</span></p>
 </main>
+
+<script>
+(function () {
+  var en = (window.HeardlyLang && window.HeardlyLang.lang) === "en";
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /*PAGES*/var PAGES = [{"p":"/docs/","r":"Документация Heardly","e":"Heardly documentation"},{"p":"/","r":"Heardly — диктовка, звонки и файлы в текст на Mac","e":"Heardly — dictation, calls and files to text on Mac"},{"p":"/legal/","r":"Heardly — публичная оферта, оплата и возврат","e":""},{"p":"/use-cases/","r":"Сценарии","e":"Use cases"},{"p":"/docs/cli.html","r":"Команда heardly","e":"The heardly command"},{"p":"/docs/dictation-bar.html","r":"Панель диктовки","e":"The dictation bar"},{"p":"/docs/dictation.html","r":"Как диктовать","e":"How to dictate"},{"p":"/docs/export.html","r":"Экспорт","e":"Export"},{"p":"/docs/files.html","r":"Расшифровка аудио и видео","e":"Transcribing audio and video"},{"p":"/docs/fix-audio.html","r":"Нет звука приложений","e":"No app audio"},{"p":"/docs/fix-dictation.html","r":"Текст не вставляется","e":"Text is not inserted"},{"p":"/docs/fix-mic.html","r":"Микрофон и Bluetooth","e":"Microphone and Bluetooth"},{"p":"/docs/folder.html","r":"Папка расшифровок","e":"Transcripts folder"},{"p":"/docs/history.html","r":"История","e":"History"},{"p":"/docs/install.html","r":"Установка и первый запуск","e":"Install and first launch"},{"p":"/docs/license.html","r":"Лицензия и устройства","e":"Licence and devices"},{"p":"/docs/live-window.html","r":"Окно живой расшифровки","e":"The live window"},{"p":"/docs/live.html","r":"Запись звонка без бота","e":"Recording a call, no bot"},{"p":"/docs/mcp-chatgpt.html","r":"Подключить ChatGPT","e":"Connect ChatGPT"},{"p":"/docs/mcp-claude.html","r":"Подключить Claude","e":"Connect Claude"},{"p":"/docs/mcp-copilot.html","r":"Помощник на звонке","e":"Call copilot"},{"p":"/docs/mcp.html","r":"Heardly в ChatGPT и Claude","e":"Heardly in ChatGPT and Claude"},{"p":"/docs/model.html","r":"Модель и языки","e":"Model and languages"},{"p":"/docs/muffle.html","r":"Звук других приложений","e":"Other apps’ sound"},{"p":"/docs/overview.html","r":"Что такое Heardly","e":"What Heardly is"},{"p":"/docs/permissions.html","r":"Разрешения macOS","e":"macOS permissions"},{"p":"/docs/pricing.html","r":"Бесплатно, пробный период и Pro","e":"Free, trial and Pro"},{"p":"/docs/privacy.html","r":"Что уходит в интернет","e":"What leaves your Mac"},{"p":"/docs/quickstart.html","r":"Первая диктовка","e":"Your first dictation"},{"p":"/docs/replacements.html","r":"Словарь замен","e":"Replacement list"},{"p":"/docs/settings.html","r":"Справочник настроек","e":"Settings reference"},{"p":"/docs/stats.html","r":"Статистика","e":"Statistics"},{"p":"/docs/support.html","r":"Сообщить о проблеме","e":"Report a problem"},{"p":"/docs/updates.html","r":"Обновления","e":"Updates"},{"p":"/use-cases/brain-dump-to-plan.html","r":"Из потока мыслей в план: наговорите, а чат разложит","e":"From a brain dump to a plan: talk it out, let a chat sort it"},{"p":"/use-cases/bug-from-call.html","r":"Баг со звонка: задача с шагами и цитатой и место в коде","e":"A bug from a call: an issue with steps and a quote, and a place in the code"},{"p":"/use-cases/catch-up-live.html","r":"Вернуться в разговор, не переспрашивая","e":"Catch up mid-call without asking “sorry, what?”"},{"p":"/use-cases/client-revisions.html","r":"Правки клиента одним списком по слайдам и экранам","e":"A client’s revisions as one list by slide and screen"},{"p":"/use-cases/custdev-interview.html","r":"Подсказки на кастдев-интервью и разбор сразу после","e":"Hints during a customer interview and a debrief right after"},{"p":"/use-cases/dictate-prompts.html","r":"Длинные промпты для Claude Code, Cursor и ChatGPT голосом","e":"Dictate long prompts into Claude Code, Cursor and ChatGPT"},{"p":"/use-cases/follow-up-email.html","r":"Письмо клиенту и заметка в CRM через пять минут после звонка","e":"A follow-up email and a CRM note five minutes after the call"},{"p":"/use-cases/foreign-language-call.html","r":"Звонок на иностранном языке: понять, перевести, ответить","e":"A call in another language: follow it, translate it, reply"},{"p":"/use-cases/hiring-interview.html","r":"Собеседование: что ещё не спросили и скоркарта с цитатами","e":"A job interview: what is not asked yet and a scorecard with quotes"},{"p":"/use-cases/lecture-notes.html","r":"Конспект, карточки и вопросы для самопроверки по лекции","e":"Notes, flashcards and self-test questions from a lecture"},{"p":"/use-cases/meeting-memory.html","r":"Память по всем встречам: что мы решили месяц назад","e":"Meeting memory: what did we decide a month ago"},{"p":"/use-cases/meeting-summary.html","r":"Резюме и задачи после любой встречи","e":"A summary and action items after any meeting"},{"p":"/use-cases/own-call-script.html","r":"Свой скрипт звонка: помощник ведёт вас по вашим этапам","e":"Your own call script: the assistant follows your stages"},{"p":"/use-cases/podcast-to-posts.html","r":"Посты и моменты для клипов из подкаста или эфира","e":"Posts and clip moments from a podcast or a stream"},{"p":"/use-cases/private-conversations.html","r":"Записать закрытую консультацию и ничего не выпустить из Mac","e":"Record a confidential session and keep it on your Mac"},{"p":"/use-cases/proposal-from-call.html","r":"Коммерческое предложение по звонку: словами клиента, с вашим прайсом","e":"A commercial proposal from a call: in the client’s words, with your price list"},{"p":"/use-cases/research-synthesis.html","r":"Сводка по десяти интервью: боли по частоте и лучшие цитаты","e":"A synthesis of ten interviews: pains by frequency and the best quotes"},{"p":"/use-cases/sales-copilot.html","r":"Подсказки по скрипту продаж во время звонка","e":"Script-based hints during a sales call"},{"p":"/use-cases/voice-messages.html","r":"Письма и сообщения голосом: почта, Slack, Telegram","e":"Emails and messages by voice: mail, Slack, Telegram"},{"p":"/use-cases/youtube-subtitles-chapters.html","r":"Субтитры, главы и описание для видео на YouTube","e":"Subtitles, chapters and a description for a YouTube video"}];/*END*/
+  var raw = location.pathname + location.search.replace(/[?&]lang=(ru|en)\b/g, "").replace(/^&/, "?").replace(/^\?$/, "");
+  var shown; try { shown = decodeURIComponent(raw); } catch (e) { shown = raw; }
+  if (shown.length > 90) shown = shown.slice(0, 87) + "…";
+
+  /* ── Подбор страниц: по словам и опечаткам в последнем сегменте адреса ── */
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    for (i = 0; i <= m; i++) d[i] = [i];
+    for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[m][n];
+  }
+  var SYN = { price: "pricing", prices: "pricing", cena: "pricing", tarif: "pricing", buy: "pricing", pay: "pricing", download: "install",
+    skachat: "install", setup: "install", help: "support", faq: "support", api: "mcp", claude: "mcp-claude", chatgpt: "mcp-chatgpt",
+    zoom: "live", meet: "live", call: "live", calls: "live", zvonok: "live", record: "live", file: "files", audio: "files", video: "files",
+    voice: "dictation", dictate: "dictation", diktovka: "dictation", security: "privacy", ru: "", en: "" };
+  var GENERIC = { html: 1, htm: 1, index: 1, docs: 1, doc: 1, use: 1, cases: 1, www: 1, php: 1, com: 1, pro: 1, lang: 1 };
+  var words = raw.toLowerCase().split(/[^a-zа-яё0-9]+/i).filter(Boolean).map(function (w) { return SYN[w] !== undefined ? SYN[w] : w; }).filter(function (w) { return w.length > 3 && !GENERIC[w]; });
+  var last = (location.pathname.replace(/\/+$/, "").split("/").pop() || "").replace(/\.html?$/, "").toLowerCase();
+  var scored = PAGES.map(function (p) {
+    var slug = p.p.replace(/\/+$/, "").split("/").pop().replace(/\.html?$/, "").toLowerCase(), s = 0;
+    words.forEach(function (w) { if (slug.indexOf(w) >= 0) s += 3; if (p.p.toLowerCase().indexOf(w) >= 0) s += 1; });
+    if (last && slug) { var dist = lev(last, slug); if (dist <= Math.max(2, Math.floor(slug.length / 3))) s += 6 - Math.min(dist, 5); }
+    return { p: p, s: s };
+  }).filter(function (x) { return x.s >= 3; }).sort(function (a, b) { return b.s - a.s; }).slice(0, 3).map(function (x) { return x.p; });
+  if (!scored.length) {
+    ["/", "/docs/", "/use-cases/"].forEach(function (u) { PAGES.forEach(function (p) { if (p.p === u && scored.length < 3) scored.push(p); }); });
+  }
+  var sug = document.getElementById("sug");
+  scored.forEach(function (p) {
+    var a = document.createElement("a"); a.href = p.p;
+    var t = document.createElement("span"); t.textContent = (en && p.e) || p.r;
+    var u = document.createElement("small"); u.textContent = p.p;
+    a.appendChild(t); a.appendChild(u); sug.appendChild(a);
+  });
+
+  /* ── Печать запрошенного адреса, как диктовка ── */
+  var typed = document.getElementById("typed"), l2 = document.getElementById("l2"), st = document.getElementById("st");
+  function done() {
+    typed.classList.remove("caret");
+    l2.classList.remove("hide");
+    st.classList.remove("live");
+    document.getElementById("stRu").textContent = "Не расслышал"; document.getElementById("stEn").textContent = "Didn’t catch it";
+  }
+  if (reduce) { typed.textContent = shown; done(); }
+  else {
+    var i = 0, tick = function () {
+      typed.textContent = shown.slice(0, ++i);
+      if (i < shown.length) setTimeout(tick, 34 + Math.random() * 40); else setTimeout(done, 700);
+    };
+    setTimeout(tick, 600);
+  }
+
+  /* ── Волна: тихая линия, оживает от мыши, касаний и клавиш ── */
+  var cv = document.getElementById("wave"), cx = cv.getContext("2d"), N = 56, amp = new Array(N).fill(0), lastX = null, lastT = 0, dpr = 1, W = 0, H = 0;
+  function size() { dpr = Math.min(window.devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; }
+  function poke(x, power) { if (reduce) return; var c = Math.round(x * N); for (var k = -3; k <= 3; k++) { var j = c + k; if (j >= 0 && j < N) amp[j] = Math.min(1, amp[j] + power * (1 - Math.abs(k) / 4)); } }
+  function move(e) {
+    var r = cv.getBoundingClientRect(), x = Math.max(0, Math.min(1, (e.clientX - r.left) / Math.max(r.width, 1))), now = performance.now();
+    if (lastX !== null) poke(x, Math.min(Math.abs(e.clientX - lastX) / Math.max(now - lastT, 8) * .18, .5));
+    lastX = e.clientX; lastT = now;
+  }
+  addEventListener("pointermove", move, { passive: true });
+  addEventListener("keydown", function () { poke(Math.random(), .6); });
+  addEventListener("resize", size); size();
+  function frame() {
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
+    var gap = W / N, bw = Math.max(2, gap * .5), mid = H / 2, t = performance.now();
+    for (var k = 0; k < N; k++) {
+      amp[k] *= .93;
+      var idle = 1.5 + (reduce ? 0 : Math.sin(t / 900 + k * .5) * .5);
+      var h = idle + amp[k] * (H * .78) * (.55 + .45 * Math.abs(Math.sin(k * 1.7 + t / 220)));
+      cx.fillStyle = k < N / 2 ? "#5E6AD2" : "#D9845A"; cx.globalAlpha = .35 + Math.min(.65, amp[k] * 1.2);
+      var x = k * gap + (gap - bw) / 2;
+      cx.beginPath(); if (cx.roundRect) cx.roundRect(x, mid - h / 2, bw, h, bw / 2); else cx.rect(x, mid - h / 2, bw, h); cx.fill();
+    }
+    cx.globalAlpha = 1;
+    if (!reduce) requestAnimationFrame(frame);
+  }
+  frame();
+})();
+</script>
 </body>
 </html>
