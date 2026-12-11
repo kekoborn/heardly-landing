@@ -82,7 +82,7 @@ SHELL = """<!doctype html>
 ALT_EN = {
     "menubar-popup": "The Heardly menu bar panel: record button, microphone and app audio switches, word statistics and a file drop zone",
     "settings-general": "The General section of Heardly settings: shortcut, dictation activation, microphone and recognition language",
-    "settings-dictation": "The Dictation section: bar style, replacement list and silencing other apps",
+    "settings-dictation": "The Dictation section: view, mini view position, replacement list and the Other apps’ sound row",
     "settings-recordings": "The Recordings section: the transcripts folder path and the button that opens History",
     "settings-statistics": "The Statistics section: speaking speed, time saved, total words, a breakdown by recording type and an activity calendar",
     "settings-subscription": "The Subscription section of Heardly settings",

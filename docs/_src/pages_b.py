@@ -122,7 +122,7 @@ PAGES["dictation-bar"] = {
 
     <h2 id="choose"><span lang="ru">Где переключить</span><span lang="en">Where to switch</span></h2>
     <figure>
-      <img src="img/settings-dictation.png" alt="Раздел «Диктовка» в настройках: вид панели, словарь замен, выключение звука других приложений">
+      <img src="img/settings-dictation.png" alt="Раздел «Диктовка» в настройках: вид диктовки, положение мини-панели, словарь замен и строка «Звук других приложений»">
       <figcaption><span lang="ru">Настройки → Диктовка: вид панели и, для мини-варианта, её положение на экране.</span><span lang="en">Settings → Dictation: the bar style and, for the mini one, where it sits on screen.</span></figcaption>
     </figure>
 

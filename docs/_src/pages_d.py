@@ -28,7 +28,7 @@ PAGES["settings"] = {
 
     <h2 id="dictation"><span lang="ru">Диктовка</span><span lang="en">Dictation</span></h2>
     <figure>
-      <img src="img/settings-dictation.png" alt="Раздел «Диктовка»: вид панели, словарь замен, выключение звука других приложений">
+      <img src="img/settings-dictation.png" alt="Раздел «Диктовка»: вид диктовки, положение мини-панели, словарь замен и строка «Звук других приложений»">
     </figure>
     <table class="ref">
       <tr><td><span lang="ru">Вид диктовки</span><span lang="en">Bar style</span></td>
