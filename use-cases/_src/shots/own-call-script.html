@@ -63,7 +63,7 @@
 3. Главная задача на 2 недели
 <span class="muted">… ещё 4 этапа и правила</span></div>
       <div class="tool"><b>Heardly</b> · save_call_script</div>
-      <div class="a"><p>Скрипт «Онбординг клиента» сохранён. Он появится в списке помощников на звонке и в списке команд Heardly.</p></div>
+      <div class="a"><p>Скрипт «Онбординг клиента» сохранён. Запуск: start_call_assistant с mode=own-онбординг-клиента. В Claude Code и claude.ai он также появится в списке команд.</p></div>
       <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
     </div>
   </div>
@@ -80,7 +80,7 @@ Goal of the call: in 30 minutes agree what we set up in the first two weeks.
 3. The main task for the two weeks
 <span class="muted">… 4 more stages and the rules</span></div>
       <div class="tool"><b>Heardly</b> · save_call_script</div>
-      <div class="a"><p>The script “Client onboarding” is saved. It will show up in the call assistants list and in the Heardly command list.</p></div>
+      <div class="a"><p>The script “Client onboarding” is saved. Start it with start_call_assistant, mode=own-client-onboarding. In Claude Code and claude.ai it also appears in the command list.</p></div>
       <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
     </div>
   </div>
@@ -96,10 +96,13 @@ Goal of the call: in 30 minutes agree what we set up in the first two weeks.
       <div class="a">
         <p>Доступные помощники:</p>
         <div class="lst">
-          <div class="r"><b>Продажи</b><span>Готовый: вопросы по скрипту продаж</span></div>
-          <div class="r"><b>CustDev</b><span>Готовый: вопросы о прошлом опыте</span></div>
-          <div class="r"><b>Расшивка и интервью</b><span>Готовый</span></div>
-          <div class="r own ringed"><b>Онбординг клиента</b><span>Ваш скрипт «Онбординг клиента»</span></div>
+          <div class="r"><b>Продажи</b><span>sales · подсказки по скрипту продаж</span></div>
+          <div class="r"><b>CustDev</b><span>custdev · вопросы о прошлом опыте</span></div>
+          <div class="r"><b>Расшивка и интервью</b><span>interview · подсказки на интервью</span></div>
+          <div class="r"><b>Саммари по ходу звонка</b><span>summary-live · конспект, пока идёт звонок</span></div>
+          <div class="r"><b>Саммари звонка</b><span>summary · итог одним ответом</span></div>
+          <div class="r"><b>Heardly</b><span>heardly · состояние звонка и вопросы по нему</span></div>
+          <div class="r own ringed"><b>Онбординг клиента</b><span>own-онбординг-клиента · ваш скрипт</span></div>
         </div>
       </div>
       <div class="composer"><span class="txt ph">Напишите сообщение…</span><span class="send"></span></div>
@@ -115,10 +118,13 @@ Goal of the call: in 30 minutes agree what we set up in the first two weeks.
       <div class="a">
         <p>Available assistants:</p>
         <div class="lst">
-          <div class="r"><b>Sales</b><span>Built in: questions from a sales script</span></div>
-          <div class="r"><b>CustDev</b><span>Built in: questions about past behaviour</span></div>
-          <div class="r"><b>Interview</b><span>Built in</span></div>
-          <div class="r own ringed"><b>Client onboarding</b><span>Your script “Client onboarding”</span></div>
+          <div class="r"><b>Продажи</b><span>sales · hints from a sales script</span></div>
+          <div class="r"><b>CustDev</b><span>custdev · questions about past behaviour</span></div>
+          <div class="r"><b>Расшивка и интервью</b><span>interview · interview hints</span></div>
+          <div class="r"><b>Саммари по ходу звонка</b><span>summary-live · notes while the call runs</span></div>
+          <div class="r"><b>Саммари звонка</b><span>summary · a one-reply recap</span></div>
+          <div class="r"><b>Heardly</b><span>heardly · call state and questions about it</span></div>
+          <div class="r own ringed"><b>Client onboarding</b><span>own-client-onboarding · your script</span></div>
         </div>
       </div>
       <div class="composer"><span class="txt ph">Write a message…</span><span class="send"></span></div>
@@ -131,9 +137,12 @@ Goal of the call: in 30 minutes agree what we set up in the first two weeks.
   <div class="win dark">
     <div class="tb"><i></i><i></i><i></i><div class="ttl">~ — claude</div></div>
     <div class="term" style="min-height:230px"><div class="box"><span class="w">&gt;</span> /mcp__heardly__<span class="cur"></span></div>
-<span class="d">  /mcp__heardly__sales</span>
 <span class="d">  /mcp__heardly__custdev</span>
+<span class="d">  /mcp__heardly__heardly</span>
 <span class="d">  /mcp__heardly__interview</span>
+<span class="d">  /mcp__heardly__sales</span>
+<span class="d">  /mcp__heardly__summary-live</span>
+<span class="d">  /mcp__heardly__summary</span>
 <span class="y" style="outline:2px solid #EBA27E;outline-offset:2px;border-radius:4px">  /mcp__heardly__own-онбординг-клиента</span>  <span class="d">Ваш скрипт «Онбординг клиента»</span></div>
   </div>
 </div>
@@ -141,9 +150,12 @@ Goal of the call: in 30 minutes agree what we set up in the first two weeks.
   <div class="win dark">
     <div class="tb"><i></i><i></i><i></i><div class="ttl">~ — claude</div></div>
     <div class="term" style="min-height:230px"><div class="box"><span class="w">&gt;</span> /mcp__heardly__<span class="cur"></span></div>
-<span class="d">  /mcp__heardly__sales</span>
 <span class="d">  /mcp__heardly__custdev</span>
+<span class="d">  /mcp__heardly__heardly</span>
 <span class="d">  /mcp__heardly__interview</span>
+<span class="d">  /mcp__heardly__sales</span>
+<span class="d">  /mcp__heardly__summary-live</span>
+<span class="d">  /mcp__heardly__summary</span>
 <span class="y" style="outline:2px solid #EBA27E;outline-offset:2px;border-radius:4px">  /mcp__heardly__own-client-onboarding</span>  <span class="d">Your script “Client onboarding”</span></div>
   </div>
 </div>

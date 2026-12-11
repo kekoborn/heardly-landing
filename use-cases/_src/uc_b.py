@@ -18,8 +18,8 @@ PAGES["sales-copilot"] = {
         + need([
             ("Heardly на Mac, запись звонка без бота: Zoom, Meet, Telegram, браузер — любое приложение.",
              "Heardly on your Mac and bot-free call recording: Zoom, Meet, Telegram, a browser tab — any app.", "req"),
-            ("Heardly 1.9.16 или новее, подписка Pro и Heardly, подключённый к Claude или ChatGPT один раз. Как подключить — на странице <a href=\"../docs/mcp.html\">«Heardly в ChatGPT и Claude»</a>.",
-             "Heardly 1.9.16 or newer, a Pro subscription, and Heardly connected to Claude or ChatGPT once. How to connect is on the <a href=\"../docs/mcp.html\">“Heardly in ChatGPT and Claude”</a> page.", "pro"),
+            ("Heardly 1.9.16 или новее, подписка Pro и Heardly, подключённый к Claude или ChatGPT один раз. Как подключить — на странице <a href=\"../docs/mcp.html\">«Heardly в ChatGPT и Claude»</a>. При входе Heardly на Mac покажет код: сверьте его со страницей и нажмите «Разрешить».",
+             "Heardly 1.9.16 or newer, a Pro subscription, and Heardly connected to Claude or ChatGPT once. How to connect is on the <a href=\"../docs/mcp.html\">“Heardly in ChatGPT and Claude”</a> page. When you sign in, Heardly on the Mac shows a code: compare it with the page and press “Allow”.", "pro"),
             ("Второй монитор или окно чата рядом с Zoom: подсказки нужно видеть краем глаза.",
              "A second monitor, or the chat window next to Zoom: you need to see the hints out of the corner of your eye.", "opt"),
         ])
@@ -38,8 +38,8 @@ PAGES["sales-copilot"] = {
             "Start recording the call as usual: “Microphone” and “App Audio”, then “Real-time mode”. Then start the assistant in the chat. Do it again for every call and add one line about the client: Heardly does not know names and has no calendar, so the context comes from you.")
         + steps([
             ("Выберите помощника «Продажи»", "Pick the “Sales” assistant",
-             p("В claude.ai и Claude Desktop: меню «+» → Heardly → «Продажи». В Claude Code — команда <code>/mcp__heardly__sales</code>. В ChatGPT напишите фразой, как в блоке ниже.",
-               "In claude.ai and Claude Desktop: the “+” menu → Heardly → “Sales”. In Claude Code use the command <code>/mcp__heardly__sales</code>. In ChatGPT write a phrase, like in the block below.")
+             p("В claude.ai и Claude Desktop: меню «+» → Heardly → «Помощник на звонке: Продажи». Названия помощников на русском в любом языке интерфейса. В Claude Code — команда <code>/mcp__heardly__sales</code>. В ChatGPT напишите фразой, как в блоке ниже.",
+               "In claude.ai and Claude Desktop: the “+” menu → Heardly → “Помощник на звонке: Продажи” (“Call assistant: Sales”). Assistant names are in Russian whatever the interface language. In Claude Code use the command <code>/mcp__heardly__sales</code>. In ChatGPT write a phrase, like in the block below.")
              + fig("sales-copilot-menu", "Меню «+» в чате: пункт Heardly, в нём список помощников и «Продажи»",
                    "The “+” menu in a chat: the Heardly item and its list of assistants with “Sales”", size="mid")),
             ("Добавьте строку о клиенте", "Add a line about the client",
@@ -51,8 +51,8 @@ PAGES["sales-copilot"] = {
                       "/mcp__heardly__sales The client is Anna, a coffee shop chain, a plan for 5 people. Goal: book a demo.",
                       label_ru="Команда для Claude Code", label_en="Command for Claude Code")),
             ("Убедитесь, что карточка открылась", "Check that the card opened",
-             p("В чате появится карточка Heardly Live с репликами звонка. Если её нет, напишите <code>@Heardly</code>. Подсказки будут появляться в этой же карточке, в блоке «Подсказки».",
-               "A Heardly Live card with the call lines appears in the chat. If it is missing, type <code>@Heardly</code>. Hints show up in the same card, in the “Hints” block.")
+             p("В чате появится карточка Heardly Live с репликами звонка. Если её нет, напишите <code>@Heardly</code>. Подсказки будут появляться в этой же карточке, в блоке «Подсказки». В Claude Code (терминал) карточки нет, подсказки смотрите в ленте чата.",
+               "A Heardly Live card with the call lines appears in the chat. If it is missing, type <code>@Heardly</code>. Hints show up in the same card, in the “Hints” block. Claude Code (a terminal) has no card, so look for the hints in the chat feed.")
              + real("mcp-copilot", "Карточка Heardly Live с репликами звонка и блоком подсказок",
                     "The Heardly Live card with the call lines and a hints block")),
         ])
@@ -63,25 +63,25 @@ PAGES["sales-copilot"] = {
         + fig("sales-copilot-hint", "Карточка Heardly Live: реплики клиента и подсказка с вопросом и этапом скрипта",
               "The Heardly Live card: the client’s lines and a hint with a question and the script stage")
         + ul([
-            ("Подсказка на экране, не в наушнике: вы смотрите на неё, когда удобно, и задаёте вопрос своими словами. Не подошла — пропустите.",
-             "The hint is on the screen, not in an earpiece: you look when it suits you and ask the question in your own words. If it does not fit, skip it."),
+            ("Подсказка появляется на экране. Смотрите на неё, когда успеваете, и задавайте вопрос своими словами. Не подошла — пропустите.",
+             "The hint appears on the screen. Look at it when you can and ask the question in your own words. If it does not fit, skip it."),
             ("Помощник не подсказывает клиенту ответы, не оценивает вас и не ведёт разговор вместо вас.",
              "The assistant does not feed answers to the client, does not grade you and does not run the conversation for you."),
-            ("Новая подсказка появляется не чаще, чем раз в 20 секунд, и только если по скрипту есть что уточнить.",
-             "A new hint comes no more often than once every 20 seconds, and only when the script has something to clarify."),
-            ("Возражения помощник разбирает вопросом: на «дорого» подскажет «С чем сравниваете?», а не готовую отговорку.",
-             "Objections get a question, not a rebuttal: for “too expensive” it suggests “What are you comparing it to?”, not a canned reply."),
+            ("Помощнику велено писать подсказку не чаще, чем раз в 20 секунд, и только если по скрипту есть что уточнить.",
+             "The assistant is told to write a hint no more often than once every 20 seconds, and only when the script has something to clarify."),
+            ("Возражения помощник разбирает вопросом: на «дорого» подскажет «С чем сравниваете?».",
+             "Objections get a question, not a rebuttal: for “too expensive” it suggests “What are you comparing it to?”."),
         ])
 
         + h2("restart", "4. Если помощник замолчал", "4. If the assistant goes quiet")
-        + p("Каждый клиент ограничивает, сколько может длиться один ход ответа. На длинном звонке ход иногда обрывается, и подсказки перестают приходить. Просто запустите помощника ещё раз: он начнёт с последних реплик и продолжит с того же этапа.",
-            "Every client limits how long one reply turn may run. On a long call the turn sometimes gets cut off and the hints stop. Just start the assistant again: it begins from the latest lines and continues from the same stage.")
+        + p("Каждый клиент ограничивает, сколько может длиться один ход ответа. На длинном звонке ход иногда обрывается, и подсказки перестают приходить. Запустите помощника ещё раз: он начнёт с последних реплик и продолжит с того же этапа.",
+            "Every client limits how long one reply turn may run. On a long call the turn sometimes gets cut off and the hints stop. Start the assistant again: it begins from the latest lines and continues from the same stage.")
         + fig("sales-copilot-restart", "Ответ помощника оборвался, и в чате написано «запусти помощника снова»",
               "The assistant’s reply was cut off and the chat says “start the assistant again”", size="mid")
 
         + h2("result", "5. Что получится", "5. What you get")
-        + p("Пример по 25-минутному звонку с кофейней. Вы видели подсказки по ходу разговора, а когда нажали «Стоп», помощник сверил звонок со скриптом.",
-            "An example from a 25-minute call with a coffee shop chain. You saw hints as the conversation went on, and when you pressed Stop the assistant checked the call against the script.")
+        + p("Пример по 25-минутному звонку с кофейней. Вы видели подсказки по ходу разговора, а когда нажали «Стоп», помощник написал в чат, что по скрипту не закрыто.",
+            "An example from a 25-minute call with a coffee shop chain. You saw hints as the conversation went on, and when you pressed Stop the assistant wrote in the chat what was left open in the script.")
         + result(
             "<h4>Подсказки по ходу звонка</h4><ul>"
             "<li><span class=\"tc\">03:20</span> ▸ Спроси: Во сколько вам обходится одна потерянная заявка?<br><i>Этап: Боль · оценить цену проблемы</i></li>"
@@ -114,11 +114,11 @@ PAGES["sales-copilot"] = {
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
             ("tip-script", "Встроенный скрипт — пример", "The built-in script is an example",
-             "Готовый скрипт общий: контакт, ситуация, боль, решение, бюджет, следующий шаг, ответы на возражения вопросом, цену не называть, пока не выяснена боль. Если ваш процесс другой, сохраните свой скрипт: <a href=\"own-call-script.html\">как это сделать</a>.",
-             "The ready-made script is generic: contact, situation, pain, decision, budget, next step, objections answered with a question, no price until the pain is clear. If your process is different, save your own script: <a href=\"own-call-script.html\">here is how</a>."),
+             "Готовый скрипт общий: контакт, ситуация, боль, решение, бюджет и сроки, следующий шаг, ответы на возражения вопросом, цену не называть до этапа «Бюджет и сроки», если клиент не спросил сам. Если ваш процесс другой, сохраните свой скрипт: <a href=\"own-call-script.html\">как это сделать</a>.",
+             "The ready-made script is generic: contact, situation, pain, decision, budget and timing, next step, objections answered with a question, no price before the budget stage unless the client asks. If your process is different, save your own script: <a href=\"own-call-script.html\">here is how</a>."),
             ("tip-delay", "Подсказка приходит с задержкой", "Hints arrive with a delay",
-             "Heardly показывает фразу, когда человек её закончил, и только потом чат решает, нужна ли подсказка. Между словом клиента и подсказкой проходит несколько секунд. Для вопроса «а что дальше» этого хватает, но мгновенной реплики на возражение ждать не стоит. Каждый круг прослушивания — это ход в чате, поэтому на долгих звонках помощник расходует лимит вашей подписки на чат.",
-             "Heardly shows a phrase once the person has finished it, and only then does the chat decide whether a hint is needed. A few seconds pass between the client’s words and the hint. That is enough for a “what next” question, but do not expect an instant reply to an objection. Every listening round is a turn in the chat, so on long calls the assistant uses up your chat subscription’s limit."),
+             "Heardly показывает фразу, когда человек её закончил, и только потом чат решает, нужна ли подсказка. Между словом клиента и подсказкой проходит пауза, так что мгновенной реакции на возражение ждать не стоит. Помощник слушает звонок всё время, и на долгих звонках это может расходовать лимит вашей подписки на чат.",
+             "Heardly shows a phrase once the person has finished it, and only then does the chat decide whether a hint is needed. There is a pause between the client’s words and the hint, so do not expect an instant reaction to an objection. The assistant listens for the whole call, and on long calls that can use up your chat subscription’s limit."),
             ("tip-verified", "Что проверено", "What is verified",
              "На живом сервере проверен только Claude Code. Меню «+» в claude.ai и Claude Desktop и запуск фразой в ChatGPT собраны по справке клиентов: пункты в вашей версии могут называться иначе. Если подсказки приходят не на том языке, добавьте в строку о клиенте, на каком языке писать.",
              "Only Claude Code is verified on the live server. The “+” menu in claude.ai and Claude Desktop and starting by phrase in ChatGPT follow the clients’ own help, so items in your version may be named differently. If hints come in the wrong language, say in the client line which language to use."),
@@ -182,15 +182,15 @@ PAGES["own-call-script"] = {
         ])
 
         + h2("write", "1. Напишите скрипт", "1. Write the script")
-        + p("Хороший скрипт короткий и конкретный: цель звонка, нумерованные этапы, под каждым обязательные вопросы, в конце несколько правил. Помощник не импровизирует вместо вас, он сверяет звонок с этим текстом и подсказывает, что ещё не спросили.",
-            "A good script is short and concrete: the goal of the call, numbered stages, required questions under each, and a few rules at the end. The assistant does not improvise for you, it checks the call against this text and points out what has not been asked yet.")
+        + p("Хороший скрипт короткий и конкретный: цель звонка, нумерованные этапы, под каждым обязательные вопросы, в конце несколько правил. Помощник сверяет звонок с этим текстом и подсказывает, что ещё не спросили.",
+            "A good script is short and concrete: the goal of the call, numbered stages, required questions under each, and a few rules at the end. The assistant checks the call against this text and points out what has not been asked yet.")
         + prompt(
             "сохрани мой скрипт «Онбординг клиента»\n\n" + _SCRIPT_RU,
             "save my script “Client onboarding”\n\n" + _SCRIPT_EN,
             label_ru="Запрос со скриптом", label_en="Prompt with a script")
         + ul([
-            ("Название — до 60 знаков, без кавычек и скобок. По названию скрипт потом находят и запускают.",
-             "The title is up to 60 characters, with no quotation marks or brackets. The script is found and started by its title later."),
+            ("Название — до 60 знаков, в одну строку, без прямых кавычек, фигурных скобок и обратных апострофов, с буквой или цифрой. По названию скрипт потом находят и запускают.",
+             "The title is up to 60 characters, on one line, with no straight double quotes, curly braces or backticks, and with a letter or a digit. The script is found and started by its title later."),
             ("Текст — до 12 000 знаков, меньше 20 знаков Heardly не примет. Всего можно хранить до 20 своих скриптов.",
              "The text is up to 12,000 characters; under 20 characters is not accepted. You can keep up to 20 of your own scripts."),
             ("Не кладите в скрипт пароли, закрытые цены и персональные данные клиентов: скрипт хранится на сервере-посреднике Heardly за вашим аккаунтом.",
@@ -206,18 +206,18 @@ PAGES["own-call-script"] = {
         + h2("list", "3. Найдите его в списке и запустите", "3. Find it in the list and run it")
         + steps([
             ("Проверьте список", "Check the list",
-             p("Спросите чат, какие помощники есть. Рядом со встроенными «Продажи», «CustDev» и интервью появится ваш скрипт.",
-               "Ask the chat which assistants you have. Next to the built-in Sales, CustDev and interview ones, your script appears.")
+             p("Спросите чат, какие помощники есть. В списке будут встроенные помощники («Продажи», «CustDev», «Расшивка и интервью», «Саммари звонка» и другие) и ваш скрипт.",
+               "Ask the chat which assistants you have. The list shows the built-in assistants and your script. The built-in names are in Russian: Продажи is Sales, Расшивка и интервью is Interview, Саммари звонка is the call summary.")
              + prompt("какие у меня есть помощники на звонке?", "which call assistants do I have?")
-             + fig("own-call-script-list", "Список помощников: три встроенных и ваш скрипт «Онбординг клиента»",
-                   "The list of assistants: three built-in ones and your script “Client onboarding”")),
+             + fig("own-call-script-list", "Список помощников: шесть встроенных и ваш скрипт «Онбординг клиента»",
+                   "The list of assistants: six built-in ones and your script “Client onboarding”")),
             ("Включите запись и запустите скрипт", "Start recording and run the script",
-             p("Начните запись звонка в Heardly, затем запустите помощника по названию скрипта. В Claude Code и claude.ai он ещё и появится в списке команд.",
-               "Start recording the call in Heardly, then start the assistant by the script’s title. In Claude Code and claude.ai it also shows up in the command list.")
+             p("Начните запись звонка в Heardly, затем запустите помощника по названию скрипта. В Claude Code и claude.ai он ещё и появится в списке команд: имя строится из названия, «Онбординг клиента» превращается в <code>own-онбординг-клиента</code> (до 40 знаков).",
+               "Start recording the call in Heardly, then start the assistant by the script’s title. In Claude Code and claude.ai it also shows up in the command list: the name is built from the title, so “Client onboarding” becomes <code>own-client-onboarding</code> (up to 40 characters).")
              + prompt("запусти помощника на звонке, Онбординг клиента. Клиент — студия «Лоскут», первый звонок после оплаты.",
                       "start the call assistant, Client onboarding. The client is Loskut studio, first call after payment.")
-             + fig("own-call-script-commands", "Список команд Heardly в Claude Code: три встроенных и команда своего скрипта",
-                   "The Heardly command list in Claude Code: three built-in ones and the command of your own script", size="mid")),
+             + fig("own-call-script-commands", "Список команд Heardly в Claude Code: встроенные и команда своего скрипта",
+                   "The Heardly command list in Claude Code: the built-in ones and the command of your own script", size="mid")),
             ("Следите за подсказками", "Watch the hints",
              p("Работает так же, как встроенный «Продажи»: на экране появляется один вопрос и этап скрипта, а по команде «стоп» или когда запись закончилась, помощник перечисляет, что по скрипту осталось незакрытым. Подробнее о подсказках — в разборе <a href=\"sales-copilot.html\">«Подсказки по скрипту продаж во время звонка»</a>.",
                "It works the same as the built-in Sales assistant: one question and the script stage appear on screen, and when the recording ends the assistant lists what was left unclosed. More about the hints in <a href=\"sales-copilot.html\">“Script-based hints during a sales call”</a>.")),
@@ -262,9 +262,9 @@ PAGES["own-call-script"] = {
 
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
-            ("tip-short", "Короткий скрипт работает лучше", "A short script works better",
-             "Пять-семь этапов и по два вопроса на этап. Длинное полотно на 12 000 знаков помощник читает целиком, но подсказки по нему получаются размытыми. Правила в конце («один вопрос за раз», «цену не обсуждаем») помощник соблюдает.",
-             "Five to seven stages with two questions each. The assistant reads a 12,000-character wall of text in full, but the hints from it come out vague. It follows the rules at the end (“one question at a time”, “we do not discuss prices”)."),
+            ("tip-short", "Хватит короткого скрипта", "A short script is enough",
+             "Пять-семь этапов и по два вопроса на этап — достаточно. Правила в конце («один вопрос за раз», «цену не обсуждаем») уходят помощнику вместе с этапами, и он их учитывает. 12 000 знаков — только верхний предел.",
+             "Five to seven stages with two questions each is plenty. The rules at the end (“one question at a time”, “we do not discuss prices”) go to the assistant together with the stages, and it takes them into account. 12,000 characters is only the upper limit."),
             ("tip-team", "Скрипты привязаны к аккаунту", "Scripts belong to the account",
              "Скрипт видят чаты, где вы вошли под этим же аккаунтом. Общих рабочих пространств для команды пока нет: если скрипт нужен нескольким менеджерам, им нужен общий аккаунт.",
              "Chats where you are signed in under the same account see the script. There are no shared team workspaces yet: if several managers need one script, they need a shared account."),
@@ -272,8 +272,8 @@ PAGES["own-call-script"] = {
              "Файла со скриптом нет: он хранится на сервере-посреднике, а не на вашем Mac. Копию текста держите у себя, чтобы править его и заново отправлять в чат.",
              "There is no script file: it is stored on the relay, not on your Mac. Keep a copy of the text yourself so you can edit it and send it to the chat again."),
             ("tip-verified", "Что проверено", "What is verified",
-             "Лимиты (20 скриптов, 12 000 знаков), сохранение под названием и удаление описаны в справке и в коде релея. На живом сервере проверен только Claude Code; имя команды своего скрипта строится из названия, и как именно оно выглядит в вашем клиенте, зависит от клиента. Звук не покидает Mac, а текст звонка во время подсказок уходит на сервер-посредник и в чат. Предупредите собеседника о записи.",
-             "The limits (20 scripts, 12,000 characters), saving under a title and deleting are described in the docs and in the relay code. Only Claude Code is verified on the live server; the command name of your own script is built from its title and how it looks in your client depends on the client. Audio never leaves your Mac, but during hints the call text goes to the relay and the chat. Tell the other person about the recording."),
+             "Лимиты (20 скриптов, 12 000 знаков), сохранение под названием и удаление взяты из кода сервера-посредника. На живом сервере проверен только Claude Code, а как команда своего скрипта выглядит в вашем клиенте, зависит от клиента. Звук не покидает Mac, а текст звонка во время подсказок уходит на сервер-посредник и в чат. Предупредите собеседника о записи.",
+             "The limits (20 scripts, 12,000 characters), saving under a title and deleting are taken from the relay code. Only Claude Code is verified on the live server, and how the command for your own script looks in your client depends on the client. Audio never leaves your Mac, but during hints the call text goes to the relay and the chat. Tell the other person about the recording."),
         ])
     ),
 }
@@ -282,8 +282,8 @@ PAGES["own-call-script"] = {
 PAGES["follow-up-email"] = {
     "title_ru": "Письмо клиенту и заметка в CRM через пять минут после звонка",
     "title_en": "A follow-up email and a CRM note five minutes after the call",
-    "lede_ru": "Звонок закончился, чат уже прочитал его: он пишет письмо с договорённостями и сроками и отдельную заметку для CRM. Вам остаётся проверить и отправить.",
-    "lede_en": "The call has ended and the chat has already read it: it writes an email with the agreements and dates and a separate note for your CRM. You only check and send.",
+    "lede_ru": "Звонок закончился: чат читает его и пишет письмо с договорённостями и сроками и отдельную заметку для CRM. Вам остаётся проверить и отправить.",
+    "lede_en": "The call has ended: the chat reads it and writes an email with the agreements and dates, plus a separate note for your CRM. You only check and send.",
     "cat": "sales", "tools": ["chat"], "minutes": 5, "plan": "pro",
     "cover": "follow-up-email-cover", "thumb": "follow-up-email-thumb",
     "related": ["meeting-summary", "proposal-from-call", "sales-copilot"],
@@ -309,8 +309,8 @@ PAGES["follow-up-email"] = {
         + real("history-calls", "История, раздел «Звонки и встречи»: запись звонка с расшифровкой и кнопкой «Копировать»",
                "History, Calls and meetings: a call recording with a transcript and the Copy button")
         + h3("get-mcp", "Вариант Б. Чат читает звонок сам", "Option B. The chat reads the call itself")
-        + p("Если Heardly подключён к чату, текст копировать не нужно: напишите <code>@Heardly</code> и запрос. Чат помнит три последних звонка.",
-            "If Heardly is connected to the chat, there is nothing to copy: type <code>@Heardly</code> and the prompt. The chat keeps the last three calls.")
+        + p("Если Heardly подключён к чату, текст копировать не нужно: напишите <code>@Heardly</code> и запрос. Для чата Heardly хранит три последних звонка.",
+            "If Heardly is connected to the chat, there is nothing to copy: type <code>@Heardly</code> and the prompt. Heardly keeps the last three calls for the chat.")
 
         + h2("ask", "2. Попросите письмо и заметку", "2. Ask for the email and the note")
         + steps([
@@ -386,7 +386,7 @@ PAGES["follow-up-email"] = {
                    "Первый вариант почти всегда можно ужать.",
                    "The first version can almost always be tightened.",
                    "Сократи письмо вдвое, оставь только договорённости и срок. Тон мягче, без «фиксирую».",
-                   "Cut the email in half, keep only the agreements and the date. Softer tone, no “as agreed”.")
+                   "Cut the email in half, keep only the agreements and the date. Softer tone, no “Here is what we agreed”.")
         + followup("next-promises", "Что я пообещал", "What I promised",
                    "Перед отправкой проверьте, что в письме не потеряно ни одного вашего обещания.",
                    "Before sending, check that none of your promises got lost from the email.",
@@ -400,7 +400,7 @@ PAGES["follow-up-email"] = {
 
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
-            ("tip-names", "Имя клиента вы знаете, Heardly нет", "You know the client’s name, Heardly does not",
+            ("tip-names", "Heardly не знает имени клиента", "Heardly does not know the client’s name",
              "Heardly подписывает реплики по источнику звука: «Я» — микрофон, «Компьютер» — собеседники. Имена и название компании чат берёт из того, что прозвучало на звонке. Если клиента не назвали по имени, напишите его в запросе: «клиент — Анна, магазин Лоскут».",
              "Heardly labels lines by the source of the sound: “Me” is the microphone, “Computer” is everyone else. The chat takes names and the company from what was said on the call. If the client was never named, put it in the prompt: “the client is Anna, the Loskut store”."),
             ("tip-empty", "Пусть пишет «не названо»", "Let it write “not named”",
@@ -442,8 +442,8 @@ Everything in Basic plus a new product page.
 PAGES["proposal-from-call"] = {
     "title_ru": "Коммерческое предложение по звонку: словами клиента, с вашим прайсом",
     "title_en": "A commercial proposal from a call: in the client’s words, with your price list",
-    "lede_ru": "После discovery-звонка чат собирает предложение из слов клиента, цен из вашего прайса и подходящего кейса. Отдельным списком он называет то, чего не хватает: бюджет, решающего, сроки, а не придумывает.",
-    "lede_en": "After a discovery call the chat builds a proposal from the client’s own words, the prices from your price list and a fitting case. In a separate list it names what is missing: the budget, the decision maker, the dates, instead of guessing.",
+    "lede_ru": "После discovery-звонка чат собирает предложение из слов клиента, цен из вашего прайса и подходящего кейса. Чего в звонке не хватает (бюджет, кто решает, сроки), чат выписывает отдельным списком, если попросить об этом в запросе.",
+    "lede_en": "After a discovery call the chat builds a proposal from the client’s own words, the prices from your price list and a fitting case. What the call did not cover (the budget, who decides, the dates) the chat writes out in a separate list, if the prompt asks for it.",
     "cat": "sales", "tools": ["chat"], "minutes": 15, "plan": "pro",
     "cover": "proposal-from-call-cover", "thumb": "proposal-from-call-thumb",
     "related": ["follow-up-email", "sales-copilot", "meeting-summary"],
@@ -563,15 +563,15 @@ PAGES["proposal-from-call"] = {
             ("tip-files", "Прайс и кейсы читает чат, не Heardly", "The chat reads the price list and cases, not Heardly",
              "Heardly отдаёт чату только текст звонка. Файлы проекта чат берёт из Claude или ChatGPT. Если цена изменилась, поправьте файл в проекте, а не запрос.",
              "Heardly gives the chat only the call text. The chat takes the project files from Claude or ChatGPT. When a price changes, edit the file in the project, not the prompt."),
-            ("tip-fill", "Пустое место честнее догадки", "A gap is more honest than a guess",
+            ("tip-fill", "Пусть назовёт пробелы", "Let it list the gaps",
              "Чат может «додумать» бюджет или решающего, если не запретить. Строка «лучше пустое место, чем догадка» и отдельный список пробелов — защита от цены, которую клиент не называл. Всё равно прочитайте предложение целиком перед отправкой.",
              "A chat may “fill in” a budget or a decision maker if you do not forbid it. The “a gap is better than a guess” line and a separate gap list guard against a number the client never said. Still read the whole proposal before sending."),
-            ("tip-voices", "Один микрофон на нескольких клиентов", "One microphone for several client people",
+            ("tip-voices", "Несколько человек на одном микрофоне", "Several people on one microphone",
              "Heardly размечает реплики по источнику звука, не по голосу: если рядом с вами говорят двое, обе реплики окажутся под «Я». В звонке по сети клиенты идут под «Компьютер». Кто из них что сказал, чат определит только по обращениям, поэтому на звонке называйте людей по имени.",
              "Heardly labels lines by the source of the sound, not by voice: if two people speak next to you, both lines land under “Me”. In an online call the client’s side comes under “Computer”. The chat can only tell who said what from how people address each other, so use first names on the call."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac. Текст звонка уходит на сервер-посредник Heardly и в подключённый чат, а файлы проекта — к провайдеру чата. Для клиентов под NDA выключите «Живой звонок в чатах» и проверьте условия вашего чата. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
-             'Audio never leaves your Mac. The call text goes to the Heardly relay and the connected chat, and the project files go to the chat provider. For clients under NDA turn “Live call in chats” off and check your chat’s terms. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
+             'Звук не покидает Mac. Текст звонка уходит на сервер-посредник Heardly и в подключённый чат, а файлы проекта — к провайдеру чата. Для клиентов под NDA заранее сверьтесь с договором и условиями вашего чата. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
+             'Audio never leaves your Mac. The call text goes to the Heardly relay and the connected chat, and the project files go to the chat provider. For clients under NDA, check your contract and your chat’s terms beforehand. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
         ])
     ),
 }

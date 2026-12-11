@@ -42,8 +42,8 @@ PAGES["meeting-summary"] = {
         ])
 
         + h2("ask", "2. Попросите резюме", "2. Ask for the summary")
-        + p("Есть два пути. Первый работает в любой версии Heardly, второй избавляет от копирования.",
-            "There are two ways. The first works in any version of Heardly, the second saves you the copying.")
+        + p("Есть два пути. Первый работает на любом тарифе, второй избавляет от копирования.",
+            "There are two ways. The first works on any plan, the second saves you the copying.")
         + h3("ask-paste", "Вариант А. Вставить расшифровку в чат", "Option A. Paste the transcript into a chat")
         + p("Откройте запись в Истории, нажмите «Копировать» и вставьте текст в чат вместе с запросом ниже. Подойдёт любой чат, в том числе бесплатный.",
             "Open the recording in History, press Copy and paste the text into a chat together with the prompt below. Any chat will do, including a free one.")
@@ -89,21 +89,21 @@ PAGES["meeting-summary"] = {
 
         + h2("next", "4. Что спросить дальше", "4. Follow-up prompts")
         + followup("next-email", "Письмо участникам", "An email to the attendees",
-                   "Тот же чат напишет письмо с итогами — его останется проверить и отправить.",
+                   "Тот же чат напишет письмо с итогами, а вы проверите его и отправите.",
                    "The same chat writes the recap email; you only check it and send it.",
                    "Напиши короткое письмо участникам с итогами: решения и задачи списком, без вступлений. Тон — дружелюбный, на «вы».",
                    "Write a short recap email to the attendees: decisions and action items as lists, no preamble. Friendly tone.")
         + followup("next-mine", "Только мои задачи", "Only my action items",
-                   "Когда встреча большая, удобно вытащить только своё.",
-                   "In a big meeting it helps to pull out just your own part.",
+                   "Если на встрече много людей, попросите выделить только ваши задачи.",
+                   "In a big meeting, ask for just your own part.",
                    "Какие задачи на этой встрече взял на себя я? Приведи мою фразу, где я это пообещал.",
                    "Which action items did I take on in this meeting? Quote the line where I promised each one.")
 
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
             ("tip-names", "Назовите имена вслух", "Say the names out loud",
-             "Heardly подписывает реплики «Я» и «Компьютер» по источнику звука, а не по голосу. Если на звонке четверо, чат поймёт, кто есть кто, только по обращениям: «Олег, возьмёшь оплату?». Проговаривайте имя и срок, когда раздаёте задачи.",
-             "Heardly labels lines “Me” and “Computer” by where the sound came from, not by voice. With four people on the call, the chat can only tell who is who from how people address each other: “Oleg, can you take payments?”. Say the name and the date when you hand out a task."),
+             "Подпись «Я» или «Компьютер» зависит от источника звука, голоса Heardly не различает. Если на звонке четверо, чат поймёт, кто есть кто, только по обращениям: «Олег, возьмёшь оплату?». Проговаривайте имя и срок, когда раздаёте задачи.",
+             "Heardly labels a line “Me” or “Computer” by where the sound came from; it does not tell voices apart. With four people on the call, the chat can only tell who is who from how people address each other: “Oleg, can you take payments?”. Say the name and the date when you hand out a task."),
             ("tip-check", "Сверяйте сроки с расшифровкой", "Check dates against the transcript",
              "Чат может перепутать «к среде» и «в среду». Прежде чем рассылать резюме, откройте запись и проверьте сроки по времени реплики.",
              "A chat can mix up “by Wednesday” and “on Wednesday”. Before you send the summary, open the recording and check the dates at the time of the line."),
@@ -129,19 +129,19 @@ PAGES["catch-up-live"] = {
         + need([
             ("Heardly на Mac и звонок в любом приложении: Zoom, Meet, Telegram, браузер.",
              "Heardly on your Mac and a call in any app: Zoom, Meet, Telegram, a browser tab.", "req"),
-            ("Heardly, подключённый к Claude или ChatGPT, и включённый переключатель «Живой звонок в чатах». Подключение делается один раз, по <a href=\"../docs/mcp.html\">инструкции</a>.",
-             "Heardly connected to Claude or ChatGPT, with the “Live call in chats” switch on. You connect once, following <a href=\"../docs/mcp.html\">the guide</a>.", "pro"),
+            ("Heardly, подключённый к Claude или ChatGPT, и включённый переключатель «Живой звонок в чатах». Подключение делается один раз, по <a href=\"../docs/mcp.html\">инструкции</a>; переключатель включается при подключении.",
+             "Heardly connected to Claude or ChatGPT, with the “Live call in chats” switch on. You connect once, following <a href=\"../docs/mcp.html\">the guide</a>; the switch turns on when you connect.", "pro"),
             ("Чат открыт рядом со звонком, например в соседнем окне или на втором экране.",
              "The chat open next to the call, for example in a second window or on a second screen.", "opt"),
         ])
 
         + h2("setup", "1. Подготовьтесь до звонка", "1. Set up before the call")
-        + p("Всё настраивается за минуту, а потом работает на любом звонке.",
-            "It takes a minute to set up, and then it works on every call.")
+        + p("Подключение чата делается один раз, дальше этот шаг не повторяется.",
+            "You connect a chat once; after that this step is not repeated.")
         + steps([
-            ("Включите «Живой звонок в чатах»", "Turn on “Live call in chats”",
-             p("В Heardly откройте «Настройки» → «Система» и включите переключатель. Пока он включён, подключённые чаты видят звонок, пока идёт запись. Если выключить, чаты просто перестанут его видеть: это пауза.",
-               "In Heardly open Settings → System and turn the switch on. While it is on, connected chats see the call as long as a recording is running. Turning it off is a pause: the chats simply stop seeing the call.")
+            ("Проверьте «Живой звонок в чатах»", "Check “Live call in chats”",
+             p("В Heardly откройте «Настройки» → «Система». Переключатель включается, когда вы подключаете чат и подтверждаете доступ на Mac; если он выключен, включите его. Пока он включён, подключённые чаты видят звонок, пока идёт запись. Если выключить, чаты перестанут его видеть: это пауза, привязка остаётся.",
+               "In Heardly open Settings → System. The switch turns on when you connect a chat and approve access on the Mac; if it is off, turn it on. While it is on, connected chats see the call as long as a recording is running. Turning it off is a pause: the chats stop seeing the call, and the link stays.")
              + real("mcp-settings", "Настройки → Система: переключатель «Живой звонок в чатах»",
                     "Settings → System: the “Live call in chats” switch")),
             ("Начните запись в режиме реального времени", "Start recording in real-time mode",
@@ -157,8 +157,8 @@ PAGES["catch-up-live"] = {
         ])
 
         + h2("ask", "2. Спросите, что вы пропустили", "2. Ask what you missed")
-        + p("В момент, когда поняли, что потеряли нить, напишите в чат. Не ждите паузы в разговоре: чат отвечает за несколько секунд, а вы пока слушаете дальше.",
-            "The moment you notice you lost the thread, type into the chat. Do not wait for a pause: the chat answers in a few seconds while you keep listening.")
+        + p("В момент, когда поняли, что потеряли нить, напишите в чат. Не ждите паузы в разговоре: пишите сразу и слушайте дальше, пока чат отвечает.",
+            "The moment you notice you lost the thread, type into the chat. Do not wait for a pause: type right away and keep listening while the chat answers.")
         + prompt(
             "@Heardly я отвлёкся на пару минут. Что я пропустил? Коротко: о чём говорили, что решили и был ли вопрос ко мне. Сейчас 14:37.",
             "@Heardly I got distracted for a couple of minutes. What did I miss? Keep it short: what was discussed, what was decided, and was there a question for me. It is 14:37 now.")
@@ -173,8 +173,8 @@ PAGES["catch-up-live"] = {
             "@Heardly я зашёл на звонок в 14:20. Что обсуждали с 14:05 до этого момента? Три-четыре пункта и последний открытый вопрос.",
             "@Heardly I joined the call at 14:20. What was discussed between 14:05 and then? Three or four points and the last open question.")
         + note("tip", "Бесплатный путь", "The free way",
-               "Без Pro и подключения к чату можно открыть окно живой расшифровки, нажать «Последние» (копирует только последние реплики) и вставить текст в любой чат с тем же запросом. Копирование занимает несколько секунд.",
-               "Without Pro and the chat connection you can open the live window, press “Last” (it copies only the last few lines) and paste the text into any chat with the same prompt. The copying takes a few seconds.")
+               "Без Pro и подключения к чату можно открыть окно живой расшифровки, нажать «Последние» (она копирует расшифровку за последние секунды: число вы задаёте сами) и вставить текст в любой чат с тем же запросом.",
+               "Without Pro and the chat connection you can open the live window, press “Copy last” (it copies the last stretch of the transcript, and you set the number of seconds) and paste the text into any chat with the same prompt.")
 
         + h2("result", "3. Что получится", "3. What you get")
         + p("Пример: вы отвлеклись на пять минут во время планёрки о запуске.",
@@ -212,8 +212,8 @@ PAGES["catch-up-live"] = {
              "Heardly добавляет реплику, когда человек договорил, поэтому есть задержка в несколько секунд. Если спрашиваете «что только что сказали», подождите пару секунд или переспросите.",
              "Heardly adds a line when the speaker finishes it, so there is a delay of a few seconds. If you ask “what was just said”, wait a moment or ask again."),
             ("tip-names", "Имён участников Heardly не знает", "Heardly does not know participants’ names",
-             "Реплики подписаны «Я» и «Компьютер» по источнику звука, а не по голосу. Чат узнаёт Андрея и Марину только по обращениям в разговоре.",
-             "Lines are labelled “Me” and “Computer” by sound source, not by voice. The chat only learns who Andrew and Marina are from how people address each other."),
+             "Реплики подписаны «Я» и «Компьютер» по источнику звука; голоса Heardly не различает. Чат узнаёт Андрея и Марину только по обращениям в разговоре.",
+             "Lines are labelled “Me” and “Computer” by sound source; Heardly does not tell voices apart. The chat only learns who Andrew and Marina are from how people address each other."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
              "Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка (не звук) каждые 1–2 секунды уходит на сервер-посредник Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Heardly никого не уведомляет о записи, поэтому предупредите участников. Подробнее — <a href=\"../docs/mcp-copilot.html#privacy\">о приватности</a>.",
              "Audio never leaves your Mac. While “Live call in chats” is on, the call text (not the audio) goes to the Heardly relay and the connected chat every 1–2 seconds. Turn the switch off for sensitive calls. Heardly does not notify anyone about the recording, so tell the participants. Details are in <a href=\"../docs/mcp-copilot.html#privacy\">the privacy section</a>."),
@@ -225,8 +225,8 @@ PAGES["catch-up-live"] = {
 PAGES["foreign-language-call"] = {
     "title_ru": "Звонок на иностранном языке: понять, перевести, ответить",
     "title_en": "A call in another language: follow it, translate it, reply",
-    "lede_ru": "Выберите язык звонка в Heardly, а чат переведёт последние минуты, объяснит термины и подготовит вашу реплику. Распознаёт речь Heardly, перевод делает чат.",
-    "lede_en": "Pick the call’s language in Heardly, and the chat translates the last minutes, explains terms and drafts your reply. Heardly recognises the speech; the chat does the translating.",
+    "lede_ru": "Heardly записывает звонок на языке оригинала, а чат переведёт последние минуты, объяснит термины и подготовит вашу реплику.",
+    "lede_en": "Heardly records the call in its original language, and the chat translates the last minutes, explains terms and drafts your reply.",
     "cat": "meetings", "tools": ["live", "chat"], "minutes": 7, "plan": "pro",
     "cover": "foreign-language-call-cover", "thumb": "foreign-language-call-thumb",
     "related": ["catch-up-live", "meeting-summary", "lecture-notes"],
@@ -241,9 +241,9 @@ PAGES["foreign-language-call"] = {
              "Heardly connected to Claude or ChatGPT with “Live call in chats” on: the chat reads the call itself, no copying. You connect following <a href=\"../docs/mcp.html\">the guide</a>.", "pro"),
         ])
 
-        + h2("lang", "1. Выберите язык распознавания", "1. Choose the recognition language")
-        + p("Heardly записывает речь на том языке, на котором её произносят. Он ничего не переводит. Автоопределение иногда ошибается на коротких фразах и на речи, где язык смешан с английскими терминами, поэтому для звонка на известном языке лучше указать его явно. Подробнее — на странице <a href=\"../docs/model.html\">«Модель и языки»</a>.",
-            "Heardly writes down speech in the language it is spoken in. It translates nothing. Auto-detect sometimes stumbles on short phrases and on speech that mixes a language with English terms, so for a call in a known language it is better to name the language. More on <a href=\"../docs/model.html\">Model and languages</a>.")
+        + h2("lang", "1. Проверьте язык распознавания", "1. Check the recognition language")
+        + p("Heardly записывает речь на том языке, на котором её произносят, и ничего не переводит. Язык каждой фразы модель определяет сама. Строка «Язык распознавания» влияет на очистку слов-паразитов и на проверку орфографии, поэтому её стоит выставить на язык звонка. Подробнее — на странице <a href=\"../docs/model.html\">«Модель и языки»</a>.",
+            "Heardly writes down speech in the language it is spoken in and translates nothing. The model detects the language of each phrase itself. The “Recognition language” row only drives the filler-word cleanup and the spell check, so set it to the language of the call. More on <a href=\"../docs/model.html\">Model and languages</a>.")
         + steps([
             ("Откройте «Настройки» → «Основные»", "Open Settings → General",
              p("Найдите строку «Язык распознавания» и нажмите «Изменить».",
@@ -251,14 +251,14 @@ PAGES["foreign-language-call"] = {
              + real("settings-general", "Настройки → Основные: строка «Язык распознавания» с кнопкой «Изменить»",
                     "Settings → General: the “Recognition language” row with the “Change” button")),
             ("Выберите язык звонка", "Pick the language of the call",
-             p("В окне «Язык распознавания» нажмите на нужный язык: выбранный обведён. Для звонка по-английски это «Английский», для звонка по-немецки это «Немецкий». Нажмите «Готово». Автоопределение справа сверху лучше оставить выключенным.",
-               "In the “Recognition language” sheet click the language you will hear: the chosen one is outlined. For a call in English that is “English”, for a call in German it is “German”. Press “Done”. Keep Auto-detect at the top right off.")
+             p("В окне «Язык распознавания» нажмите на нужный язык: выбранный обведён. Для звонка по-английски это «Английский», для звонка по-немецки это «Немецкий». Нажмите «Готово». Переключатель «Автоопределение» справа сверху лучше выключить: тогда очистка идёт по выбранному языку.",
+               "In the “Recognition language” sheet click the language you will hear: the chosen one is outlined. For a call in English that is “English”, for a call in German it is “German”. Press “Done”. Switch “Auto-detect” at the top right off, so the cleanup follows the language you picked.")
              + real("language-sheet", "Окно «Язык распознавания»: список языков, выбранный язык обведён, кнопка «Готово»",
                     "The “Recognition language” sheet: the language list, the chosen language outlined, the “Done” button", size="mid")),
         ])
         + note("warn", "Один язык на запись", "One language per recording",
-               "Язык выбирается один для всей записи. Если на звонке говорят на двух языках, выберите тот, на котором говорят чаще, и просматривайте текст: фразы на втором языке могут распознаться хуже.",
-               "The language is set once for the whole recording. If two languages are spoken on the call, pick the one used more, and read the text with that in mind: phrases in the other language may come out worse.")
+               "Выбранный язык один на всю запись. Если на звонке говорят на двух языках, выберите тот, на котором говорят чаще, и перечитайте текст: в живой записи Heardly определяет язык разговора по первым словам и может пропустить короткие реплики на втором языке.",
+               "The language is set once for the whole recording. If two languages are spoken on the call, pick the one used more and reread the text: in a live recording Heardly works out the call’s language from the first words and may skip short lines in the other language.")
 
         + h2("call", "2. Запишите звонок и позовите чат", "2. Record the call and call the chat")
         + steps([
@@ -281,7 +281,7 @@ PAGES["foreign-language-call"] = {
         + prompt(
             "Помоги ответить на последний вопрос собеседника. Напиши короткую фразу на английском, которую я скажу или напишу в чат звонка, и русский перевод под ней. Контакт: Олег, техлид, подтвержу после звонка.",
             "Help me answer the other person’s last question. Write a short sentence in German that I can say or type into the call chat, with an English translation below it. The contact is Oleg, tech lead; I will confirm after the call.")
-        + p("Результат вы проверяете сами: чат переводит с нужной вам точностью, но не слышал интонацию, а в расшифровке могут быть ошибки на редких именах и терминах.",
+        + p("Результат вы проверяете сами: чата хватит, чтобы следить за разговором, но интонацию он не слышал, а в расшифровке бывают ошибки на редких именах и терминах.",
             "You check the result yourself: the chat translates well enough to follow along, but it did not hear the tone, and the transcript can have errors on rare names and terms.")
 
         + h2("result", "4. Что получится", "4. What you get")
@@ -320,8 +320,8 @@ PAGES["foreign-language-call"] = {
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
             ("tip-honest", "Что делает Heardly, а что чат", "What Heardly does and what the chat does",
-             "Heardly записывает речь на языке оригинала. Перевод, объяснения и черновики делает чат, поэтому качество перевода зависит от него, а не от Heardly. Ответственные формулировки (цены, сроки, договорённости) сверяйте с оригиналом: у реплик есть время, найти фразу легко.",
-             "Heardly writes the speech down in the original language. Translation, explanations and drafts come from the chat, so translation quality depends on it, not on Heardly. Check anything that carries weight (prices, dates, agreements) against the original: lines have times, so the phrase is easy to find."),
+             "Heardly записывает речь на языке оригинала. Перевод, объяснения и черновики делает чат, поэтому качество перевода определяет он. Ответственные формулировки (цены, сроки, договорённости) сверяйте с оригиналом: у реплик есть время, найти фразу легко.",
+             "Heardly writes the speech down in the original language. Translation, explanations and drafts come from the chat, so the chat decides how good the translation is. Check anything that carries weight (prices, dates, agreements) against the original: lines have times, so the phrase is easy to find."),
             ("tip-accent", "Акцент и шум", "Accents and noise",
              "Сильный акцент, плохая связь и перебивания снижают качество распознавания. Если чат переводит странную фразу, посмотрите оригинал в окне живой расшифровки.",
              "Strong accents, a bad connection and people talking over each other lower recognition quality. If the chat translates a strange sentence, look at the original in the live window."),
@@ -336,8 +336,8 @@ PAGES["foreign-language-call"] = {
 PAGES["meeting-memory"] = {
     "title_ru": "Память по всем встречам: что мы решили месяц назад",
     "title_en": "Meeting memory: what did we decide a month ago",
-    "lede_ru": "Найдите решение по старой встрече в Истории Heardly за секунды, а если нужен вывод по десяткам встреч, попросите агента прочитать папку с расшифровками: он ответит с датами и цитатами.",
-    "lede_en": "Find a decision from an old meeting in Heardly History in seconds, and when you need an answer across dozens of meetings, let an agent read the transcripts folder: it replies with dates and quotes.",
+    "lede_ru": "Найдите решение по старой встрече поиском в Истории Heardly, а если нужен вывод по десяткам встреч, попросите агента прочитать папку с расшифровками: он ответит с датами и цитатами.",
+    "lede_en": "Find a decision from an old meeting with Heardly History search, and when you need an answer across dozens of meetings, let an agent read the transcripts folder: it replies with dates and quotes.",
     "cat": "meetings", "tools": ["claude-code", "offline"], "minutes": 10, "plan": "mixed",
     "cover": "meeting-memory-cover", "thumb": "meeting-memory-thumb",
     "related": ["meeting-summary", "research-synthesis", "private-conversations"],
@@ -353,8 +353,8 @@ PAGES["meeting-memory"] = {
         ])
 
         + h2("search", "1. Быстрый путь: поиск по Истории", "1. The quick path: History search")
-        + p("Если помните слово или фразу, хватит поиска в самом Heardly. Он ищет по тексту расшифровок, а не только по названиям, и всё остаётся на вашем Mac.",
-            "If you remember a word or phrase, search inside Heardly is enough. It looks inside the transcripts, not just at titles, and everything stays on your Mac.")
+        + p("Если помните слово или фразу, хватит поиска в самом Heardly. Он ищет по названиям и по тексту расшифровок, и всё остаётся на вашем Mac. Все слова из запроса должны встретиться в записи; окончания можно отрезать: «скидк» найдёт и «скидка», и «скидку».",
+            "If you remember a word or phrase, search inside Heardly is enough. It looks at titles and inside the transcripts, and everything stays on your Mac. Every word of the query has to appear in the entry; a word stem works too, so “negotiat” finds “negotiation” and “negotiating”.")
         + steps([
             ("Откройте «Историю» → «Звонки и встречи»", "Open History → “Calls and meetings”",
              p("Записи сгруппированы по дням: «Сегодня», «Вчера», дальше по датам. Слева список, справа расшифровка выбранной записи.",
@@ -368,16 +368,16 @@ PAGES["meeting-memory"] = {
              p("Кнопка «Копировать» забирает текст записи, и вы можете вставить его в любой чат. Так работает и бесплатный тариф.",
                "The “Copy” button takes the entry’s text so you can paste it into any chat. This works on the free plan too.")),
         ])
-        + p("Поиск отвечает на вопрос «где мы это обсуждали». Если нужно собрать картину по нескольким встречам («как менялось решение»), удобнее второй путь.",
-            "Search answers “where did we discuss this”. If you need a picture across several meetings (“how did the decision change”), the second path is better.")
+        + p("Поиск отвечает на вопрос «где мы это обсуждали». Если нужно собрать картину по нескольким встречам («как менялось решение»), лучше подходит второй путь.",
+            "Search answers “where did we discuss this”. If you need a picture across several meetings (“how did the decision change”), the second path fits better.")
 
         + h2("agent", "2. Агент над папкой: ответ с датами и цитатами", "2. An agent over the folder: an answer with dates and quotes")
         + p("Каждая запись Heardly — обычный <code>.txt</code> в папке <code>~/Documents/Heardly</code> (путь виден в «Настройках» → «Записи»). Любой агент, который умеет читать файлы, может искать по ним сам. Строки выглядят так: <code>[00:04] [Я] Коллеги, собрались…</code>, <code>[00:12] [Компьютер] …</code>.",
             "Every Heardly entry is a plain <code>.txt</code> in <code>~/Documents/Heardly</code> (the path is shown in Settings → Recordings). Any agent that can read files can search them on its own. Lines look like this: <code>[00:04] [Me] Right, we’re here about…</code>, <code>[00:12] [Computer] …</code>.")
         + steps([
             ("Убедитесь, что файлы на месте", "Make sure the files are there",
-             p("Откройте «Настройки» → «Записи» → «Открыть в Finder». Имя файла — название записи, дата изменения обычно показывает, когда запись сделана. Если хотите, чтобы дата была в названии, переименуйте файлы в Finder, например «2026-11-12 Планёрка по продажам»: История подхватит изменение.",
-               "Open Settings → Recordings → “Open in Finder”. The file name is the entry’s title, and the modified date usually shows when it was recorded. If you want the date in the name, rename the files in Finder, for example “2026-11-12 Sales weekly”: History picks the change up.")
+             p("Откройте «Настройки» → «Записи» → «Открыть в Finder». Имя файла — название записи, дата изменения обычно показывает, когда запись сделана. Если хотите, чтобы дата была в названии, переименуйте файлы в Finder, например «2026-11-12 Планёрка по продажам». Heardly следит за папкой, и новое имя должно появиться в Истории.",
+               "Open Settings → Recordings → “Open in Finder”. The file name is the entry’s title, and the modified date usually shows when it was recorded. If you want the date in the name, rename the files in Finder, for example “2026-11-12 Sales weekly”. Heardly watches the folder, so the new name should show up in History.")
              + fig("meeting-memory-files", "Папка расшифровок в Finder: файлы .txt с названиями встреч и датой изменения",
                    "The transcripts folder in Finder: .txt files named after the meetings, with a modified date")),
             ("Запустите агента в этой папке", "Start the agent in that folder",
@@ -438,8 +438,8 @@ PAGES["meeting-memory"] = {
              "Дата изменения файла может сдвинуться, если папку копировали или переносили. Если дата важна, поставьте её в название файла. Цитату всегда можно проверить по имени файла и таймкоду.",
              "A file’s modified date can shift if the folder was copied or moved. If the date matters, put it in the file name. A quote can always be checked by file name and timecode."),
             ("tip-names", "Без имён по голосу", "No names by voice",
-             "Heardly подписывает реплики «Я» и «Компьютер» по источнику звука, а не по голосу. Агент поймёт, что Олег предлагал 15%, только если это слышно из разговора. Когда ведёте встречу, называйте имена вслух.",
-             "Heardly labels lines “Me” and “Computer” by sound source, not by voice. The agent knows that Oleg proposed 15% only if that is clear from the conversation. When you run a meeting, say names out loud."),
+             "Подпись «Я» или «Компьютер» зависит от источника звука, голоса Heardly не различает. Агент поймёт, что Олег предлагал 15%, только если это слышно из разговора. Когда ведёте встречу, называйте имена вслух.",
+             "Heardly labels a line “Me” or “Computer” by sound source; it does not tell voices apart. The agent knows that Oleg proposed 15% only if that is clear from the conversation. When you run a meeting, say names out loud."),
         ])
     ),
 }

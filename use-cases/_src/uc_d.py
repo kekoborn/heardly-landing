@@ -31,6 +31,8 @@ PAGES["dictate-prompts"] = {
              "Heardly on your Mac. Dictation works on the free plan with no time limit.", "req"),
             ("Любое поле ввода: терминал с Claude Code, чат в Cursor, ChatGPT, Claude.",
              "Any text field: a terminal running Claude Code, the chat in Cursor, ChatGPT, Claude.", "req"),
+            ("Доступ для Heardly в «Системные настройки → Конфиденциальность и безопасность → Универсальный доступ». Без него текст не вставится сам и останется в буфере обмена.",
+             "Heardly allowed in System Settings → Privacy & Security → Accessibility. Without it the text is not inserted for you and stays on the clipboard.", "req"),
             ("Десять слов, которые вы говорите чаще всего и которые модель путает: названия систем, технологий, коллег.",
              "Ten words you say most often and the model gets wrong: names of systems, technologies, colleagues.", "opt"),
         ])
@@ -61,8 +63,8 @@ PAGES["dictate-prompts"] = {
              + real("replacements", "Окно «Словарь замен»: правила в формате «как слышится → как писать»",
                     "The “Replacement list” window: rules written as “how it sounds → how to write it”", size="mid")),
             ("Впишите правила по одному в строку", "Write one rule per line",
-             p("Слева то, как слово слышится, справа то, как оно должно выглядеть. Разделитель — стрелка. Правило работает на целые слова, регистр при поиске не важен.",
-               "Sound on the left, the spelling you want on the right, with an arrow between. A rule matches whole words only and the search ignores case.")
+             p("Слева то, как слово слышится, справа то, как оно должно выглядеть. Разделитель — стрелка (подойдут и ->, => и =). Правило работает на целые слова, регистр при поиске не важен. Строки без разделителя Heardly пропускает.",
+               "Sound on the left, the spelling you want on the right, with an arrow between (->, => and = work too). A rule matches whole words only and the search ignores case. Lines without a separator are skipped.")
              + fig("dictate-prompts-rules", "Слева правила замен для технических терминов, справа один и тот же текст без правил и с ними",
                    "On the left, replacement rules for tech terms; on the right, the same text without the rules and with them",
                    "Пример правил для разработчика и то, как меняется текст.", "Example rules for a developer and how the text changes.")),
@@ -70,21 +72,21 @@ PAGES["dictate-prompts"] = {
              p("Не описывайте весь рабочий словарь сразу. Продиктуйте пару абзацев, посмотрите в Истории, что модель написала не так, и добавьте именно это.",
                "Do not try to describe your whole working vocabulary at once. Dictate a couple of paragraphs, look in History for what the model got wrong, and add exactly that.")),
         ])
-        + p('Подробнее о формате — в разделе <a href="../docs/replacements.html">«Словарь замен»</a>.',
-            'More on the format in <a href="../docs/replacements.html">the replacement list page</a>.')
+        + p('Правила работают при диктовке, в живой расшифровке и в файлах. Подробнее о формате — в разделе <a href="../docs/replacements.html">«Словарь замен»</a>.',
+            'The rules apply to dictation, the live transcript and files. More on the format in <a href="../docs/replacements.html">the replacement list page</a>.')
 
         + h2("keys", "3. Выберите клавишу, режим и язык", "3. Pick the key, the mode and the language")
         + real("settings-general", "Настройки → Основные: горячая клавиша, активация диктовки при нажатии или удержании, язык распознавания",
                "Settings → General: the hotkey, activation by toggle or hold, and the recognition language", size="mid")
         + ul([
-            ("<b>Горячая клавиша.</b> По умолчанию правый ⌘. Если вы часто пользуетесь им в сочетаниях, поменяйте на правый ⌥ или ⌥ + Space.",
-             "<b>Hotkey.</b> Right ⌘ by default. If you use it in shortcuts a lot, switch to right ⌥ or ⌥ + Space."),
-            ("<b>«Нажатие»</b> — первое нажатие включает запись, второе выключает. Берите для длинных промптов: руки свободны.",
-             "<b>“Toggle”</b> — the first press starts recording, the second stops it. Use it for long prompts: your hands are free."),
+            ("<b>Горячая клавиша.</b> По умолчанию правый ⌘. Если вы часто пользуетесь им в сочетаниях, поменяйте, например, на правый ⌥ или ⌥ + Space.",
+             "<b>Hotkey.</b> Right ⌘ by default. If you use it in shortcuts a lot, switch to something else, for example right ⌥ or ⌥ + Space."),
+            ("<b>«Нажатие»</b> (стоит по умолчанию) — первое нажатие включает запись, второе выключает. Берите для длинных промптов: руки свободны.",
+             "<b>“Toggle”</b> (the default) — the first press starts recording, the second stops it. Use it for long prompts: your hands are free."),
             ("<b>«Удержание»</b> — запись идёт, пока клавиша зажата. Подходит для коротких реплик вроде «да, делай» в ответ агенту.",
              "<b>“Hold”</b> — recording lasts as long as the key is down. Good for short replies like “yes, go ahead” to an agent."),
-            ("<b>Язык распознавания.</b> Если говорите по-русски с английскими терминами, выберите язык, на котором произносите большую часть фраз, а термины отдайте словарю замен. Для смешанной речи выбранный язык надёжнее автоопределения.",
-             "<b>Recognition language.</b> If you speak English with terms from another language, pick the language of most of your sentences and leave the odd terms to the replacement list. For mixed speech an explicit choice is more reliable than auto-detect."),
+            ("<b>Язык распознавания.</b> Модель сама определяет язык по речи, а выбранный язык решает, какие слова-паразиты вычищать («ну», «типа» для русского). Если говорите по-русски с английскими терминами, оставьте русский, а термины отдайте словарю замен.",
+             "<b>Recognition language.</b> The model detects the language from your speech; the language you pick decides which filler words are stripped (“you know”, “I mean” for English). If you speak English with terms from another language, keep English and leave the odd terms to the replacement list."),
         ])
 
         + h2("do", "4. Надиктуйте промпт", "4. Dictate the prompt")
@@ -95,13 +97,13 @@ PAGES["dictate-prompts"] = {
              + fig("dictate-prompts-rec", "Терминал с Claude Code, курсор в пустой строке ввода, под окном панель диктовки с волной и таймером",
                    "A terminal running Claude Code with the cursor in an empty input line and the dictation bar with a waveform and timer below it", size="mid")),
             ("Нажмите клавишу и говорите", "Press the key and talk",
-             p("Появится панель диктовки: волна показывает, что микрофон вас слышит, справа идёт таймер. Если волна стоит, пока вы говорите, Heardly вас не слышит. Говорите обычным темпом и знаки препинания не проговаривайте: модель расставит их сама.",
-               "The dictation bar appears: the waveform shows the microphone hears you, the timer runs on the right. If the wave stays flat while you talk, Heardly does not hear you. Speak at a normal pace and do not say the punctuation: the model adds it.")
+             p("Появится панель диктовки: волна показывает, что микрофон вас слышит, идёт таймер. Если волна стоит, пока вы говорите, Heardly вас не слышит. Говорите обычным темпом и знаки препинания не проговаривайте: модель расставит их сама.",
+               "The dictation bar appears: the waveform shows the microphone hears you, a timer runs. If the wave stays flat while you talk, Heardly does not hear you. Speak at a normal pace and do not say the punctuation: the model adds it.")
              + real("dictation-bar-large", "Большая панель диктовки: волна, таймер, подсказки «Стоп» и «Отмена esc»",
                     "The large dictation bar: waveform, timer, the Stop and Cancel esc hints", size="narrow")),
             ("Остановите запись", "Stop recording",
-             p("Нажмите ту же клавишу. Heardly вставит текст в поле и вернёт в буфер обмена то, что там лежало раньше. Передумали — нажмите esc: в поле ничего не попадёт, а расшифровка останется в Истории.",
-               "Press the same key. Heardly inserts the text into the field and puts back whatever was on your clipboard. Changed your mind? Press esc: nothing is inserted, and the transcript stays in History.")),
+             p("Нажмите ту же клавишу. Heardly вставит текст в поле и вернёт в буфер обмена то, что там лежало раньше. Передумали — нажмите esc: в поле ничего не попадёт, и запись нигде не сохранится.",
+               "Press the same key. Heardly inserts the text into the field and puts back whatever was on your clipboard. Changed your mind? Press esc: nothing is inserted and nothing is saved.")),
             ("Прочитайте и отправьте", "Read it and send",
              p("Текст стоит в поле как обычный, его можно поправить руками. Проверьте имена, файлы и числа, затем отправляйте.",
                "The text sits in the field like any typed text, so you can edit it by hand. Check names, files and numbers, then send.")
@@ -112,8 +114,8 @@ PAGES["dictate-prompts"] = {
         + prompt(DP_RU, DP_EN, "Что сказать", "What to say")
 
         + h2("result", "5. Что получится", "5. What you get")
-        + p("Heardly вставит текст так, как будто вы напечатали его сами, а правила словаря заменят «реакт» на React, «постгрес» на Postgres и «джира» на Jira:",
-            "Heardly inserts the text as if you had typed it, and the dictionary rules turn what the model heard into React, Postgres and Jira:")
+        + p("Heardly вставит текст так, как будто вы напечатали его сами, а правила из словаря замен превратят «реакт» в React, «постгрес» в Postgres и «джира» в Jira:",
+            "Heardly inserts the text as if you had typed it, and the replacement rules turn what the model heard into React, Postgres and Jira:")
         + result("<p>" + DP_RU + "</p>", "<p>" + DP_EN + "</p>", "Что окажется в поле ввода", "What lands in the input field")
 
         + h2("next", "6. Что сказать дальше", "6. What to say next")
@@ -144,8 +146,8 @@ PAGES["dictate-prompts"] = {
              "Что-то вроде src/billing/invoices.ts вслух не продиктовать: модель услышит слова. Назовите файл словами («модуль выставления счетов») и пусть агент найдёт его сам, либо допечатайте путь руками после диктовки.",
              "Something like src/billing/invoices.ts cannot be dictated: the model hears words. Describe the file in words (“the invoicing module”) and let the agent find it, or type the path by hand after dictating."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac: распознавание идёт локально, и диктовка работает без интернета. Текст промпта уходит в тот сервис, куда вы его отправили, так же, как если бы вы напечатали его. Настройки клавиши и режима описаны на странице <a href="../docs/dictation.html">«Диктовка»</a>.',
-             'Audio never leaves your Mac: recognition is local, and dictation works offline. The prompt text goes to the service you send it to, exactly as if you had typed it. Key and mode settings are described on the <a href="../docs/dictation.html">Dictation page</a>.'),
+             'Звук не покидает Mac: распознавание идёт локально, и после загрузки модели диктовка работает без интернета. Текст промпта уходит в тот сервис, куда вы его отправили, так же, как если бы вы напечатали его. Настройки клавиши и режима описаны на странице <a href="../docs/dictation.html">«Диктовка»</a>.',
+             'Audio never leaves your Mac: recognition is local, and once the model is downloaded dictation works offline. The prompt text goes to the service you send it to, exactly as if you had typed it. Key and mode settings are described on the <a href="../docs/dictation.html">Dictation page</a>.'),
         ])
     ),
 }
@@ -186,9 +188,9 @@ PAGES["brain-dump-to-plan"] = {
         + p("Мысли о переезде, запуске или отпуске лежат в голове комом: печатать их неудобно, потому что приходится сразу выстраивать порядок. Голосом порядок не нужен. Говорите, как думаете: возвращайтесь назад, поправляйте себя, оставляйте хвосты.",
             "Thoughts about a move, a launch or a trip sit in your head as one lump, and typing them is awkward because you have to put them in order as you go. By voice you do not. Talk the way you think: go back, correct yourself, leave loose ends.")
         + steps([
-            ("Включите режим «Нажатие»", "Switch to “Toggle” mode",
-             p("Настройки → Основные, строка «Активация диктовки при» → «Нажатие». Одно нажатие включает запись, второе выключает, и руки свободны.",
-               "Settings → General, the “Activation” row → “Toggle”. One press starts recording, the next one stops it, and your hands are free.")
+            ("Проверьте режим «Нажатие»", "Check that “Toggle” mode is on",
+             p("Он стоит по умолчанию. Если переключали на «Удержание», верните: Настройки → Основные, строка «Активация диктовки при» → «Нажатие». Одно нажатие включает запись, второе выключает, и руки свободны.",
+               "It is the default. If you switched to Hold, switch back: Settings → General, the “Activation” row → “Toggle”. One press starts recording, the next one stops it, and your hands are free.")
              + real("settings-general", "Настройки → Основные: переключатель «Активация диктовки при» с режимами «Нажатие» и «Удержание»",
                     "Settings → General: the Activation switch with the Toggle and Hold modes", size="mid")),
             ("Поставьте курсор в поле чата и нажмите клавишу", "Click into the chat input and press the key",
@@ -199,8 +201,8 @@ PAGES["brain-dump-to-plan"] = {
              p("Не исправляйте оговорки и не бойтесь пауз. Знаки препинания проговаривать не нужно.",
                "Do not fix slips and do not worry about pauses. You do not need to say the punctuation.")),
             ("Нажмите клавишу ещё раз", "Press the key again",
-             p("Весь текст окажется в поле чата. Heardly ничего не сокращает и не пересказывает: «так, значит» и повторы останутся. Для чата это не мешает.",
-               "All of the text lands in the chat input. Heardly does not shorten or retell anything: the “okay, so” and the repeats stay. A chat does not mind.")
+             p("Весь текст окажется в поле чата. Heardly ничего не пересказывает и не сокращает: убирает только слова-паразиты вроде «ну» и «типа», а «так, значит», возвраты и оговорки остаются. Для чата это не мешает.",
+               "All of the text lands in the chat input. Heardly does not shorten or retell anything. It only strips filler words like “um” and “you know”; the “okay, so”, the backtracking and the slips stay. A chat does not mind.")
              + fig("brain-dump-to-plan-dictated", "В поле ввода чата стоит длинный сбивчивый текст про переезд, продиктованный голосом",
                    "A long rambling text about a move, dictated by voice, sits in the chat input", size="mid")),
         ])
@@ -212,8 +214,8 @@ PAGES["brain-dump-to-plan"] = {
             "You can dictate into Notes or any other field. Everything you say is saved to History under “Dictations”: as short text, without timecodes. You can take it from there and paste it into the chat.")
         + real("history-dictations", "История, раздел «Диктовки»: список записей за сегодня, у каждой время и текст",
                "History, the “Dictations” section: today's entries, each with a time and its text")
-        + p('Каждая запись лежит ещё и обычным текстовым файлом в папке расшифровок, а поиск в Истории ищет по тексту. Если вы нажали esc и в поле ничего не вставилось, текст тоже будет здесь. Подробнее в разделе <a href="../docs/history.html">«История»</a>.',
-            'Each entry is also a plain text file in your transcripts folder, and History search looks through the text. If you pressed esc and nothing was inserted, the text is here too. More on the <a href="../docs/history.html">History page</a>.')
+        + p('Каждая запись лежит ещё и обычным текстовым файлом в папке расшифровок, а поиск в Истории ищет по тексту. Подробнее в разделе <a href="../docs/history.html">«История»</a>.',
+            'Each entry is also a plain text file in your transcripts folder, and History search looks through the text. More on the <a href="../docs/history.html">History page</a>.')
 
         + h2("ask", "3. Попросите план", "3. Ask for the plan")
         + p("Допишите запрос над надиктованным текстом или под ним и отправьте. Просите конкретную форму: задачи по срокам и отдельный список неясного.",
@@ -303,12 +305,12 @@ PAGES["bug-from-call"] = {
         ])
 
         + h2("connect", "1. Подключите Heardly к Claude Code", "1. Connect Heardly to Claude Code")
-        + p("Это делается один раз на приложение, а не на каждый звонок. Проверено на живом сервере именно для Claude Code.",
-            "You do this once per app, not for every call. It has been verified on the live server for Claude Code specifically.")
+        + p("Подключение делается один раз, для следующих звонков повторять его не нужно. Мы проверяли его на живом сервере только с Claude Code.",
+            "You connect once; later calls need no setup. We have verified it on the live server with Claude Code only.")
         + steps([
             ("Включите переключатель в Heardly", "Turn the switch on in Heardly",
-             p("Настройки → Система → «Живой звонок в чатах». Пока он выключен, чаты звонок не видят.",
-               "Settings → System → “Live call in chats”. While it is off, chats cannot see the call.")
+             p("Настройки → Система → «Живой звонок в чатах». По умолчанию он выключен, а пока он выключен, чаты звонок не видят.",
+               "Settings → System → “Live call in chats”. It is off by default, and while it is off chats cannot see the call.")
              + real("mcp-settings", "Настройки → Система: переключатель «Живой звонок в чатах» включён",
                     "Settings → System: the “Live call in chats” switch is on", size="mid")),
             ("Добавьте сервер в Claude Code", "Add the server to Claude Code",
@@ -324,8 +326,8 @@ PAGES["bug-from-call"] = {
         + h2("call", "2. Запишите звонок", "2. Record the call")
         + p("Включите в попапе Heardly «Микрофон» и «Звук приложений», нажмите «Режим реального времени» и предупредите собеседника, что ведёте запись: Heardly в звонок не подключается, и никто не получит уведомления.",
             "In the Heardly panel keep “Microphone” and “App Audio” on, press “Real-time mode” and tell the other person you are recording: Heardly does not join the call, and nobody is notified.")
-        + p("Чтобы из расшифровки получилась годная задача, задайте клиенту несколько вопросов вслух. Тогда ответы окажутся в тексте, а не в вашей голове:",
-            "To get a usable issue out of the transcript, ask the client a few questions out loud. That puts the answers in the text, not in your head:")
+        + p("Чтобы из расшифровки получилась годная задача, задайте клиенту несколько вопросов вслух. Тогда ответы попадут в расшифровку:",
+            "To get a usable issue out of the transcript, ask the client a few questions out loud. That puts the answers into the transcript:")
         + prompt(
             "Под какой учётной записью или ролью это происходит?\n"
             "Что именно вы нажимаете, по шагам?\n"
@@ -376,8 +378,8 @@ PAGES["bug-from-call"] = {
              p("Откройте запись в Истории и найдите реплику по времени. Цитата должна совпасть дословно.",
                "Open the recording in History and find the line by its time. The quote has to match word for word.")),
             ("Сравните шаги с тем, что вы сами видели", "Compare the steps with what you saw yourself",
-             p("Если можете, воспроизведите баг по этим шагам. Задача от этого станет надёжнее, а «Нужно уточнить» подскажет, что спросить у клиента дальше.",
-               "If you can, reproduce the bug from these steps. The issue becomes more reliable, and the “To clarify” block tells you what to ask the client next.")),
+             p("Если можете, воспроизведите баг по этим шагам. Так сразу видно, где задача неточна, а «Нужно уточнить» подскажет, что спросить у клиента дальше.",
+               "If you can, reproduce the bug from these steps. That shows right away where the issue is off, and the “To clarify” block tells you what to ask the client next.")),
             ("Подтвердите создание", "Confirm filing",
              p("Ответьте «да»: Claude Code заведёт задачу через ваш коннектор и вернёт номер.",
                "Answer “yes” and Claude Code files the issue through your connector and returns its number.")
@@ -393,7 +395,7 @@ PAGES["bug-from-call"] = {
             "<p><b>Шаги:</b> войти как менеджер → открыть отчёт, период «Этот месяц» → «Выгрузить CSV».</p>"
             "<p><b>Ожидалось:</b> файл с 340 строками, как на экране. <b>Получилось:</b> одна строка заголовков.</p>"
             "<p><b>Окружение:</b> под администратором не воспроизводится, началось после обновления во вторник.</p>"
-            "<p><b>Со слов клиента:</b> <q>Файл скачивается, а в нём одна строка — заголовки</q> <span class=\"tc\">14:12</span></p>"
+            "<p><b>Со слов клиента:</b> <q>Файл скачивается, а в нём одна строка — заголовки</q> <span class=\"tc\">04:12</span></p>"
             "<p><b>Нужно уточнить:</b> браузер и версию, точную дату начала, пусто ли при других периодах.</p>"
             "<h4>Где искать в коде (гипотеза)</h4>"
             "<ul><li><code>src/reports/export.ts</code>, функция <code>buildCsvRows()</code>: фильтр по роли применяется после пагинации, поэтому у менеджера на странице с остатком строк остаётся пусто. Не проверено, начните с этого места.</li></ul>",
@@ -401,7 +403,7 @@ PAGES["bug-from-call"] = {
             "<p><b>Steps:</b> sign in as a manager → open the report, period “This month” → “Export CSV”.</p>"
             "<p><b>Expected:</b> a file with 340 rows, as on screen. <b>Actual:</b> one header line.</p>"
             "<p><b>Environment:</b> does not reproduce as an admin, started after Tuesday's update.</p>"
-            "<p><b>Client's words:</b> <q>The file downloads and there is only one line in it, the headers</q> <span class=\"tc\">14:12</span></p>"
+            "<p><b>Client's words:</b> <q>The file downloads and there is only one line in it, the headers</q> <span class=\"tc\">04:12</span></p>"
             "<p><b>To clarify:</b> browser and version, the exact start date, whether other periods are empty too.</p>"
             "<h4>Where to look in the code (a hypothesis)</h4>"
             "<ul><li><code>src/reports/export.ts</code>, function <code>buildCsvRows()</code>: the role filter runs after pagination, so for a manager a page with leftover rows ends up empty. Not verified, start there.</li></ul>",
@@ -436,8 +438,8 @@ PAGES["bug-from-call"] = {
              "У Heardly нет интеграции с GitHub, Linear или Jira. Задачу заводит Claude Code через ваше собственное подключение. Если его нет, попросите: «выведи текст задачи, я создам её сам».",
              "Heardly has no GitHub, Linear or Jira integration. Claude Code files the issue through your own connection. If you have none, ask: “print the issue text, I will create it myself”."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac. Пока включён «Живой звонок в чатах» и идёт запись, текст звонка (не звук) каждые одну-две секунды уходит на сервер-посредник Heardly и в подключённый Claude Code. Для чувствительных звонков выключайте переключатель. Файлы проекта, которые читает Claude Code, он отправляет своему провайдеру: учитывайте это для закрытого кода. Подробнее в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
-             'Audio never leaves your Mac. While “Live call in chats” is on and a recording is running, the call text (not audio) goes every second or two to the Heardly relay and to the connected Claude Code. Turn the switch off for sensitive calls. The project files Claude Code reads are sent to its provider: keep that in mind for closed-source code. Details in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
+             'Звук не покидает Mac. Пока включён «Живой звонок в чатах» и идёт запись, текст звонка (не звук) каждые несколько секунд уходит на сервер-посредник Heardly и в подключённый Claude Code. Для чувствительных звонков выключайте переключатель. Файлы проекта, которые читает Claude Code, он отправляет своему провайдеру: учитывайте это для закрытого кода. Подробнее в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
+             'Audio never leaves your Mac. While “Live call in chats” is on and a recording is running, the call text (not audio) goes every few seconds to the Heardly relay and to the connected Claude Code. Turn the switch off for sensitive calls. The project files Claude Code reads are sent to its provider: keep that in mind for closed-source code. Details in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
         ])
     ),
 }
@@ -488,8 +490,8 @@ PAGES["voice-messages"] = {
                  "Yes, we are. One fix left in checkout, I'll finish by this evening.", "Что сказать", "What to say")
 
         + h2("mail", "3. Письмо абзацами", "3. An email paragraph by paragraph")
-        + p("В длинном письме переключитесь на «Нажатие», нажмите клавишу, скажите абзац и нажмите ещё раз. Следующий абзац диктуйте так же: Heardly смотрит на последние символы перед курсором. Если там конец предложения, новая фраза начнётся с заглавной, а если вы остановились посреди фразы, текст продолжится со строчной.",
-            "For a longer email switch to “Toggle”, press the key, say a paragraph and press again. Dictate the next paragraph the same way: Heardly looks at the last characters before the cursor. If a sentence just ended, the new one starts with a capital letter; if you stopped mid-sentence, the text continues in lower case.")
+        + p("В длинном письме переключитесь на «Нажатие», нажмите клавишу, скажите абзац и нажмите ещё раз. Следующий абзац диктуйте так же: Heardly смотрит на текст перед курсором, если поле его отдаёт. Если там конец предложения, новая фраза начнётся с заглавной, а если вы остановились посреди фразы, текст продолжится со строчной. Если поле текст не отдаёт (так бывает в терминалах и части веб-форм), фраза начнётся с заглавной.",
+            "For a longer email switch to “Toggle”, press the key, say a paragraph and press again. Dictate the next paragraph the same way: Heardly looks at the text before the cursor, if the field exposes it. If a sentence just ended, the new one starts with a capital letter; if you stopped mid-sentence, the text continues in lower case. If the field does not expose its text (terminals and some web forms), the phrase starts with a capital.")
         + prompt("Спасибо за письмо. Первые макеты пришлю в четверг до обеда, остальные в пятницу.",
                  "Thanks for your email. I'll send the first mock-ups on Thursday before lunch and the rest on Friday.",
                  "Что сказать", "What to say")
@@ -511,10 +513,10 @@ PAGES["voice-messages"] = {
                  "Что сказать вместо выделенного", "What to say in place of the selection")
 
         + h2("quiet", "5. Тишина вокруг и имена", "5. A quiet setting and names")
-        + p("Если играет музыка или идёт видео, звук попадает в микрофон вместе с вашей речью и портит распознавание. Включите «Выключать звук других приложений»: на время диктовки остальные приложения замолкают, а после вставки звук возвращается.",
-            "If music or a video is playing, the sound reaches the microphone together with your voice and hurts recognition. Turn on “Silence other apps”: while you dictate the other apps go silent, and the sound returns after the text is inserted.")
-        + real("settings-dictation", "Настройки → Диктовка: вид панели, словарь замен и переключатель «Выключать звук других приложений»",
-               "Settings → Dictation: the bar style, the replacement list and the “Silence other apps” switch", size="mid")
+        + p("Если играет музыка или идёт видео, звук попадает в микрофон вместе с вашей речью и портит распознавание. В Настройки → Диктовка есть строка «Звук других приложений»: «Не трогать», «Ставить на паузу», «Делать тише» или «Выключать звук». Если вы её не меняли, стоит «Выключать звук»: на время записи остальные приложения замолкают, а когда запись закончится, звук возвращается. «Ставить на паузу» останавливает музыку или видео и продолжает с того же места. Если микрофон у вас Bluetooth-гарнитура, которая ещё и играет звук, Heardly вместо тишины снижает громкость.",
+            "If music or a video is playing, the sound reaches the microphone together with your voice and hurts recognition. Settings → Dictation has an “Other apps' sound” row: “Leave alone”, “Pause”, “Turn down” or “Silence”. If you have not touched it, “Silence” is on: the other apps go quiet while you record, and the sound comes back when the recording ends. “Pause” stops music or video and resumes from the same spot. If your mic is a Bluetooth headset that also plays the sound, Heardly turns the volume down instead of silencing.")
+        + real("settings-dictation", "Настройки → Диктовка: вид диктовки, словарь замен и строка «Звук других приложений»",
+               "Settings → Dictation: the dictation view, the replacement list and the “Other apps' sound” row", size="mid")
         + p("Имена коллег и клиентов, которые модель пишет по-разному, занесите в словарь замен: одно правило на строку, «как слышится → как писать».",
             "Names of colleagues and clients that the model keeps spelling differently go into the replacement list: one rule per line, “how it sounds → how to write it”.")
         + real("replacements", "Окно «Словарь замен»: правила в формате «как слышится → как писать»",
@@ -560,12 +562,15 @@ PAGES["voice-messages"] = {
             ("tip-offline", "Без интернета тоже работает", "It works offline too",
              'Модель распознавания хранится на Mac: после загрузки диктовке не нужен интернет, например в самолёте. Каждая диктовка сохраняется в Истории, в разделе «Диктовки». Подробнее — на странице <a href="../docs/history.html">«История»</a>.',
              'The recognition model lives on your Mac: once it is downloaded, dictation needs no internet, for example on a plane. Every dictation is saved in History under “Dictations”. More on the <a href="../docs/history.html">History page</a>.'),
-            ("tip-read", "Heardly пишет, а не редактирует", "Heardly types, it does not edit",
-             "Heardly вставляет то, что вы сказали, и не переписывает стиль и не исправляет мысли. Если фраза вышла резкой, скажите её заново мягче: выделите и перепишите голосом, как в шаге 4. Перед отправкой всегда читайте письмо глазами, особенно имена, числа и даты.",
-             "Heardly inserts what you said and does not restyle or fix your thinking. If a phrase came out blunt, say it again more gently: select it and rewrite it by voice, as in step 4. Always read the email before sending, especially names, numbers and dates."),
+            ("tip-read", "Heardly вставляет сказанное как есть", "Heardly inserts what you said as is",
+             "Heardly убирает слова-паразиты вроде «ну» и «эээ» и расставляет знаки препинания, но стиль не переписывает и мысли не правит. Если фраза вышла резкой, скажите её заново мягче: выделите и перепишите голосом, как в шаге 4. Перед отправкой всегда читайте письмо глазами, особенно имена, числа и даты.",
+             "Heardly strips filler words like “um” and adds punctuation, but it does not restyle your text or fix your thinking. If a phrase came out blunt, say it again more gently: select it and rewrite it by voice, as in step 4. Always read the email before sending, especially names, numbers and dates."),
             ("tip-mic", "Если волна стоит на месте", "If the wave stays flat",
-             'Если волна на панели не двигается, пока вы говорите, Heardly вас не слышит: проверьте микрофон в Настройки → Основные. Буфер обмена Heardly возвращает сразу после вставки, поэтому скопированная ссылка или пароль не пропадут. О приглушении других приложений — на странице <a href="../docs/muffle.html">«Звук других приложений»</a>.',
-             'If the wave on the bar does not move while you talk, Heardly does not hear you: check the microphone in Settings → General. Heardly puts the clipboard back right after inserting, so a copied link or password is not lost. More on silencing other apps on <a href="../docs/muffle.html">this page</a>.'),
+             'Если волна на панели не двигается, пока вы говорите, Heardly вас не слышит: проверьте микрофон в Настройки → Основные. Буфер обмена Heardly возвращает через полсекунды после вставки, поэтому скопированная ссылка или пароль не пропадут. О приглушении других приложений — на странице <a href="../docs/muffle.html">«Звук других приложений»</a>.',
+             'If the wave on the bar does not move while you talk, Heardly does not hear you: check the microphone in Settings → General. Heardly puts the clipboard back half a second after inserting, so a copied link or password is not lost. More on silencing other apps on <a href="../docs/muffle.html">this page</a>.'),
+            ("tip-paste", "Текст не вставился, но лежит в буфере", "The text did not go in but sits on the clipboard",
+             "Для вставки Heardly нужен доступ в «Универсальном доступе». Без него текст остаётся в буфере обмена: вставьте его через ⌘V и выдайте доступ в Системных настройках. В Истории он сохранится в любом случае.",
+             "Heardly needs Accessibility access to insert text. Without it the text stays on the clipboard: paste it with ⌘V and grant the access in System Settings. It is saved to History either way."),
         ])
     ),
 }

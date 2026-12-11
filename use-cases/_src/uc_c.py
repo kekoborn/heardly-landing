@@ -13,8 +13,8 @@ PRIV_EN = ('Audio never leaves your Mac: recognition is local. While “Live cal
 PAGES["custdev-interview"] = {
     "title_ru": "Подсказки на кастдев-интервью и разбор сразу после",
     "title_en": "Hints during a customer interview and a debrief right after",
-    "lede_ru": "Пока вы разговариваете с респондентом, помощник custdev подсказывает следующий вопрос и следит, что вы не пропустили. После звонка чат собирает боли, цитаты и ответы на ваши гипотезы.",
-    "lede_en": "While you talk to a respondent, the custdev assistant suggests the next question and tracks what you have not asked yet. After the call a chat collects pains, quotes and what the interview says about your hypotheses.",
+    "lede_ru": "Пока вы разговариваете с респондентом, помощник custdev подсказывает следующий вопрос и следит, что вы не пропустили. После звонка чат собирает боли с цитатами и отмечает, что с вашими гипотезами.",
+    "lede_en": "While you talk to a respondent, the custdev assistant suggests the next question and tracks what you have not asked yet. After the call a chat collects the pains with quotes and marks where each of your hypotheses stands.",
     "cat": "product", "tools": ["live", "chat"], "minutes": 12, "plan": "pro",
     "cover": "custdev-interview-cover", "thumb": "custdev-interview-thumb",
     "related": ["research-synthesis", "own-call-script", "sales-copilot"],
@@ -49,8 +49,8 @@ PAGES["custdev-interview"] = {
         ])
 
         + h2("assistant", "2. Запустите помощника custdev", "2. Start the custdev assistant")
-        + p("Помощник custdev встроен в Heardly. Он читает расшифровку по ходу звонка и подсказывает, что спросить дальше. Говорить за вас он не будет: подсказки появляются в карточке Heardly в чате, вы выбираете, задавать их или нет.",
-            "The custdev assistant is built into Heardly. It reads the transcript as the call goes and suggests what to ask next. It does not talk for you: hints appear in the Heardly card in the chat, and you decide whether to ask them.")
+        + p("Помощник custdev встроен в Heardly. Он читает расшифровку по ходу звонка и подсказывает, что спросить дальше. Говорить за вас он не будет: подсказки появляются в карточке Heardly в чате, а задавать их или нет, решаете вы. Если карточки нет (например, в терминале), помощник пишет подсказку в чат теми же двумя строками.",
+            "The custdev assistant is built into Heardly. It reads the transcript as the call goes and suggests what to ask next. It does not talk for you: hints appear in the Heardly card in the chat, and you decide whether to ask them. Where there is no card (a terminal, for example), the assistant writes the hint into the chat as the same two lines.")
         + steps([
             ("Запустите его в своём клиенте", "Start it in your client",
              p("В Claude Code введите команду и, если хотите, допишите после неё, о чём интервью и чего вы добиваетесь. В claude.ai и Claude Desktop — меню «+» → Heardly → custdev. В ChatGPT напишите фразу из запроса ниже.",
@@ -73,10 +73,10 @@ PAGES["custdev-interview"] = {
             "A hint is two lines. The first has the timecode of the respondent’s line and a question you can say out loud right away. The second has the script stage and why it matters. This is what it looks like after an answer about the report:")
         + fig("custdev-interview-card", "Карточка Heardly Live в чате: реплики звонка и подсказка «Что вы сделали, когда цифры не сошлись?»",
               "The Heardly Live card in a chat: call lines and the hint “What did you do when the numbers didn’t match?”")
-        + p("Что делает встроенный сценарий. Идёт по шести темам: контекст, последний случай, текущее решение, боль и цена, критерии выбора, закрытие. Задаёт только открытые вопросы о прошлом поведении («расскажите про последний раз»), а не о будущем («стали бы вы пользоваться»). На общие слова просит пример и цифры, своё решение не предлагает. Если ответ уже получен или вопрос уже задавали, молчит.",
-            "What the built-in script does. It goes through six topics: context, last time, current solution, pain and cost, choice criteria, closing. It asks only open questions about past behaviour (“tell me about the last time”), not about the future (“would you use it”). On vague words it asks for an example and numbers, and it never offers your own solution. If the answer is already there or the question was already asked, it stays silent.")
-        + p("Подсказки приходят с задержкой в несколько секунд: Heardly ждёт, пока респондент закончит фразу. Бросайте взгляд на карточку в паузах, а не вместо живого слушания.",
-            "Hints arrive a few seconds late: Heardly waits until the respondent finishes the phrase. Glance at the card in pauses, not instead of listening.")
+        + p("Что делает встроенный сценарий. Идёт по шести темам: контекст, последний случай, текущее решение, боль и цена, критерии выбора, закрытие. Задаёт открытые вопросы о прошлом поведении («расскажите про последний раз»); вопросов о будущем («стали бы вы пользоваться») не предлагает. На общие слова просит пример и цифры, своё решение не предлагает. Если ответ уже получен или вопрос уже задавали, молчит.",
+            "What the built-in script does. It goes through six topics: context, last time, current solution, pain and cost, choice criteria, closing. It suggests open questions about past behaviour (“tell me about the last time”) and none about the future (“would you use it”). On vague words it asks for an example and numbers, and it never offers your own solution. If the answer is already there or the question was already asked, it stays silent.")
+        + p("Подсказки приходят с задержкой в несколько секунд: текст доходит до чата раз в 1–2 секунды, а помощник молчит, пока респондент не закончил мысль. Смотрите на карточку в паузах. Слушать респондента вам всё равно самим.",
+            "Hints arrive a few seconds late: the text reaches the chat every 1–2 seconds, and the assistant stays quiet until the respondent has finished the thought. Look at the card in the pauses. Listening is still your job.")
 
         + h2("stop", "4. Остановите запись и посмотрите, что не закрыто", "4. Stop the recording and see what is left open")
         + p("Нажмите «Стоп» в Heardly. Когда запись закончилась, помощник выводит короткий итог: что из сценария не закрыто. Это ваш список для второй встречи.",
@@ -85,14 +85,14 @@ PAGES["custdev-interview"] = {
               "The chat after the recording stops: a three-item list “Not closed from the script”")
 
         + h2("debrief", "5. Разберите интервью", "5. Debrief the interview")
-        + p("Пока разговор свежий, попросите чат собрать разбор по тексту звонка. Подставьте свои гипотезы: чат отметит, что подтвердилось, что нет, а по чему данных не было.",
-            "While the conversation is fresh, ask the chat for a debrief from the call text. Put in your own hypotheses: the chat marks what held up, what did not, and what had no data.")
+        + p("Пока разговор свежий, попросите чат собрать разбор по тексту звонка. Подставьте свои гипотезы: чат отметит, что подтвердилось, что нет, а по чему данных не было. В ChatGPT и Claude запрос начинают с @Heardly; в Claude Code @ не нужен, просто напишите «разбери последний звонок Heardly как кастдев-интервью».",
+            "While the conversation is fresh, ask the chat for a debrief from the call text. Put in your own hypotheses: the chat marks what held up, what did not, and what had no data. In ChatGPT and Claude start the prompt with @Heardly; in Claude Code you do not need the @, just write “debrief the last Heardly call as a customer-development interview”.")
         + prompt(
             "@Heardly разбери последний звонок как кастдев-интервью.\n"
             "1. Боли респондента: по каждой одна строка, цитата дословно и таймкод.\n"
             "2. Что человек делал в прошлом, а что только говорит, что сделал бы. Разделяй.\n"
             "3. Мои гипотезы: подтверждена, опровергнута или нет данных. К каждой цитата и таймкод.\n"
-            "   — Время уходит на сбор данных, а не на выводы.\n"
+            "   — Время уходит на сбор данных.\n"
             "   — Готовы платить за готовый шаблон отчёта.\n"
             "   — Решение принимает владелец.\n"
             "4. О чём я не спросил.\n"
@@ -101,7 +101,7 @@ PAGES["custdev-interview"] = {
             "1. The respondent’s pains: one line each, the quote verbatim and a timecode.\n"
             "2. What the person did in the past versus what they only say they would do. Keep them apart.\n"
             "3. My hypotheses: confirmed, refuted or no data. A quote and a timecode for each.\n"
-            "   — Time goes into collecting data, not into conclusions.\n"
+            "   — Time goes into collecting data.\n"
             "   — They would pay for a ready-made report template.\n"
             "   — The owner makes the decision.\n"
             "4. What I did not ask about.\n"
@@ -151,8 +151,8 @@ PAGES["custdev-interview"] = {
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
             ("tip-notell", "Не читайте подсказки вслух", "Do not read hints out loud",
-             "Подсказка — напоминание, а не сценарий. Переформулируйте вопрос своими словами и слушайте ответ. Если подсказка не подходит, пропустите её.",
-             "A hint is a reminder, not a script. Rephrase the question in your own words and listen to the answer. If a hint does not fit, skip it."),
+             "Подсказка напоминает, о чём спросить. Переформулируйте вопрос своими словами и слушайте ответ. Если подсказка не подходит, пропустите её.",
+             "A hint is only a reminder of what to ask. Rephrase the question in your own words and listen to the answer. If a hint does not fit, skip it."),
             ("tip-names", "Heardly не знает, кто есть кто", "Heardly does not know who is who",
              "Реплики подписаны по источнику звука: вы — «Я», собеседник по звонку — «Компьютер». Голоса Heardly не различает. Если вы встречаетесь лично и говорите в один микрофон, все реплики будут «Я», и чат поймёт, кто спрашивает, только по смыслу.",
              "Lines are labelled by audio source: you are “Me”, the other person on the call is “Computer”. Heardly does not tell voices apart. If you meet in person and speak into one microphone, every line is “Me” and the chat can only tell who asks from the meaning."),
@@ -195,8 +195,8 @@ PAGES["research-synthesis"] = {
               "The interviews folder with ten recordings: 01-anna.m4a … 10-kirill.m4a")
 
         + h2("loop", "2. Расшифруйте папку циклом", "2. Transcribe the folder in a loop")
-        + p('Откройте терминал в папке с проектом и запустите цикл. Флаг <code>-s</code> размечает говорящих по голосу, <code>-t</code> добавляет таймкоды, <code>-o</code> пишет результат в файл рядом с записью. Подробности — в <a href="../docs/cli.html">справке по команде</a>.',
-            'Open a terminal in the project folder and run the loop. The <code>-s</code> flag labels speakers by voice, <code>-t</code> adds timecodes, <code>-o</code> writes the result to a file next to the recording. See <a href="../docs/cli.html">the command reference</a> for details.')
+        + p('Откройте терминал в папке с проектом и запустите цикл. Флаг <code>-s</code> размечает говорящих по голосу, <code>-t</code> добавляет таймкоды, <code>-o</code> пишет результат в указанный файл (в цикле это .txt рядом с записью). Подробности — в <a href="../docs/cli.html">справке по команде</a>.',
+            'Open a terminal in the project folder and run the loop. The <code>-s</code> flag labels speakers by voice, <code>-t</code> adds timecodes, <code>-o</code> writes the result to the file you name (in the loop, a .txt next to the recording). See <a href="../docs/cli.html">the command reference</a> for details.')
         + prompt('for f in interviews/*.m4a; do heardly "$f" -s -t -o "${f%.m4a}.txt"; done',
                  'for f in interviews/*.m4a; do heardly "$f" -s -t -o "${f%.m4a}.txt"; done',
                  "Команда", "Command")
@@ -204,8 +204,8 @@ PAGES["research-synthesis"] = {
               "A terminal: the heardly loop over a folder and the first lines of a finished transcript with timecodes",
               "На снимке три коротких демо-записи, настоящий вывод команды. У вас файлов будет десять.",
               "The screenshot shows three short demo clips and the real output of the command. You will have ten files.")
-        + p("Каждая строка в файле выглядит так: <code>[00:00:04] Спикер 1: текст</code>. Откройте один файл и убедитесь, что текст читается, прежде чем отдавать все десять.",
-            "Each line in a file looks like this: <code>[00:00:04] Speaker 1: text</code>. Open one file and make sure the text reads well before handing over all ten.")
+        + p("Каждая строка в файле выглядит так: <code>[00:00:04] Спикер 1: текст</code>. Ход выполнения команда пишет в терминал, в файл он не попадает. Откройте один файл и убедитесь, что текст читается, прежде чем отдавать все десять.",
+            "Each line in a file looks like this: <code>[00:00:04] Спикер 1: text</code>; the label is always in Russian, whatever your interface language. The command prints its progress to the terminal, not to the file. Open one file and make sure the text reads well before handing over all ten.")
         + note("tip", "Если голоса разделить не удалось", "If the voices could not be separated",
                "Команда честно скажет об этом и отдаст текст без подписей. Для интервью это не страшно: интервьюера чат узнает по вопросам.",
                "The command says so plainly and returns the text without labels. For interviews that is fine: the chat recognises the interviewer by the questions.")
@@ -222,7 +222,7 @@ PAGES["research-synthesis"] = {
             "2. По одной лучшей цитате на боль: дословно, с файлом и таймкодом.\n"
             "3. Неожиданное: что противоречит ожиданиям или прозвучало у одного-двух, но звучит важно.\n"
             "Считай только то, что человек говорит о своём опыте, а не о будущем. Цитаты не пересказывай. Если не уверен в подсчёте, пометь это.",
-            "The folder has 10 interview transcripts, one file per respondent (01-anna.txt and so on). Lines look like this: [hh:mm:ss] Speaker N: text. The interviewer is the one asking questions.\n"
+            "The folder has 10 interview transcripts, one file per respondent (01-anna.txt and so on). Lines look like this: [hh:mm:ss] Спикер N: text (“Спикер” is the Russian word for speaker). The interviewer is the one asking questions.\n"
             "Make a synthesis:\n"
             "1. The respondents’ pains. For each: how many of the ten named it and who (file names).\n"
             "2. One best quote per pain: verbatim, with the file and a timecode.\n"
@@ -230,8 +230,8 @@ PAGES["research-synthesis"] = {
             "Count only what a person says about their own experience, not about the future. Do not paraphrase quotes. If you are unsure of a count, mark it.")
 
         + h3("noterminal", "Без терминала", "Without a terminal")
-        + p("Если терминал не ваше, тот же результат даёт приложение. Перетащите записи в попап Heardly или нажмите «или выберите файл»: файлы встанут в очередь, результат появится в Истории, в разделе «Файлы», с таймкодами, но без разметки говорящих.",
-            "If a terminal is not your thing, the app gives the same result. Drop the recordings into the Heardly panel or press “or choose a file”: the files queue up and the results appear in History under “Files”, with timecodes but without speaker labels.")
+        + p("Если терминал не ваше, почти то же даёт приложение. Перетащите записи в попап Heardly или нажмите «или выберите файл»: файлы встанут в очередь, результат появится в Истории, в разделе «Файлы», с таймкодами, но без разметки говорящих.",
+            "If a terminal is not your thing, the app gives nearly the same result. Drop the recordings into the Heardly panel or press “or choose file”: the files queue up and the results appear in History under “Files”, with timecodes but without speaker labels.")
         + real("history-files", "История, раздел «Файлы»: зона для перетаскивания, список готовых расшифровок и текст с таймкодами",
                "History, Files: the drop zone, the list of finished transcripts and the text with timecodes")
         + p("Откройте запись, нажмите «Экспорт» и сохраните TXT с включённым переключателем «С таймкодами». Положите файлы в папку и отдайте их Claude Code или загрузите в чат вместе с запросом выше. Бесплатно в месяц доступно 40 минут файлов, десять интервью с этим не поместятся, нужен Pro.",
@@ -283,9 +283,9 @@ PAGES["research-synthesis"] = {
              "Флаг <code>-s</code> различает голоса по звучанию, и только в команде <code>heardly</code>. В приложении файлы расшифровываются без подписей, а живые звонки делятся на «Я» и «Компьютер» по источнику звука. Метки «Спикер 1» и «Спикер 2» не называют людей: кто интервьюер, чат определит по вопросам.",
              "The <code>-s</code> flag tells voices apart by sound, and only in the <code>heardly</code> command. In the app, files are transcribed without labels and live calls are split into “Me” and “Computer” by audio source. “Speaker 1” and “Speaker 2” do not name people: the chat works out who the interviewer is from the questions."),
             ("tip-count", "Счёт «8 из 10» проверяйте", "Check counts like “8 of 10”",
-             "Агент считает по тексту, а не по смыслу каждого ответа, и может ошибиться. Откройте две-три цитаты и пару файлов из самых важных строк таблицы. Здесь помогает запрос «проверить цитаты» выше.",
-             "The agent counts from text, not from the meaning of each answer, and can be wrong. Open two or three quotes and a couple of files behind the most important rows. The “verify the quotes” prompt above helps."),
-            ("tip-size", "Десять часов текста — это много", "Ten hours of text is a lot",
+             "Агент считает по тексту и может неверно понять смысл ответа, поэтому счёт бывает неточным. Откройте две-три цитаты и пару файлов из самых важных строк таблицы. Здесь помогает запрос «проверить цитаты» выше.",
+             "The agent counts from the text and can misread what an answer meant, so a count can be off. Open two or three quotes and a couple of files behind the most important rows. The “verify the quotes” prompt above helps."),
+            ("tip-size", "Десять интервью — это много текста", "Ten interviews are a lot of text",
              "Если файлы не помещаются в один заход, используйте карточки: сводка по ним короче и устойчивее. Расшифровка в цикле тоже занимает время, запускайте её, когда Mac свободен.",
              "If the files do not fit in one go, use cards: a synthesis over them is shorter and steadier. Transcribing in a loop also takes time, so run it when your Mac is free."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
@@ -345,16 +345,16 @@ PAGES["hiring-interview"] = {
             "The built-in script goes through the blocks: intro, projects, decisions, teamwork, motivation, the candidate’s questions. On any “we” it suggests asking “What did you personally do?”, on vague claims it asks for an example and numbers. It does not hint at answers and does not judge out loud. If a block is not closed, it reminds you.")
 
         + h2("gaps", "3. Спросите, чего ещё не было", "3. Ask what has not come up yet")
-        + p("За десять минут до конца спросите чат, какие блоки вы ещё не прошли, и используйте остаток времени на них.",
-            "Ten minutes before the end ask the chat which blocks you have not covered yet and use the remaining time on them.")
+        + p("За десять минут до конца спросите чат, какие блоки вы ещё не прошли, и потратьте остаток времени на них. В Claude Code вместо @Heardly напишите «по последнему звонку Heardly: …».",
+            "Ten minutes before the end ask the chat which blocks you have not covered yet and spend the remaining time on them. In Claude Code, instead of @Heardly write “from the last Heardly call: …”.")
         + prompt("@Heardly какие блоки интервью мы ещё не прошли? Только по тексту звонка.",
                  "@Heardly which interview blocks have we not covered yet? Only from the call text.")
         + fig("hiring-interview-gaps", "Чат: блоки «Знакомство» и «Проекты» пройдены; «Решения», «Работа в команде», «Мотивация» и «Вопросы кандидата» ещё нет",
               "The chat: Intro and Projects are covered; Decisions, Teamwork, Motivation and the candidate’s questions are not")
 
         + h2("scorecard", "4. Соберите скоркарту", "4. Build the scorecard")
-        + p("Когда звонок закончился, дайте чату свои критерии и шкалу. Просите факты и цитаты, а не вердикт: решение остаётся за вами.",
-            "When the call is over, give the chat your criteria and scale. Ask for facts and quotes, not a verdict: the decision stays with you.")
+        + p("Когда звонок закончился, дайте чату свои критерии и шкалу. Просите факты и цитаты. Вердикт остаётся за вами.",
+            "When the call is over, give the chat your criteria and scale. Ask for facts and quotes. The verdict stays with you.")
         + prompt(
             "@Heardly сделай скоркарту кандидата по последнему звонку.\n"
             "Критерии: личный вклад; результат в цифрах; принятие решений; работа в команде; мотивация.\n"
@@ -403,9 +403,9 @@ PAGES["hiring-interview"] = {
         + h2("tips", "Советы и ограничения", "Tips and limits")
         + tips([
             ("tip-notice", "Предупреждайте и храните аккуратно", "Tell people and store carefully",
-             "Heardly не уведомляет участников о записи. Сверьтесь с правилами вашей компании и местными нормами о записи и персональных данных. Расшифровка лежит файлом в папке «~/Documents/Heardly» (место меняется в «Настройки → Записи»), удаляйте её по вашим правилам.",
-             "Heardly does not notify participants of a recording. Check your company’s rules and local norms on recording and personal data. The transcript is a plain file in “~/Documents/Heardly” (the location is changeable in Settings → Recordings); delete it according to your policy."),
-            ("tip-decision", "Скоркарта — черновик, а не решение", "The scorecard is a draft, not a decision",
+             "Heardly не уведомляет участников о записи. Сверьтесь с правилами вашей компании и местными нормами о записи и персональных данных. Расшифровка лежит файлом в папке «~/Documents/Heardly» (место меняется в «Настройки → Записи», строка «Папка для расшифровок»), удаляйте её по вашим правилам.",
+             "Heardly does not notify participants of a recording. Check your company’s rules and local norms on recording and personal data. The transcript is a plain file in “~/Documents/Heardly” (you can change the location in Settings → Recordings, “Transcripts folder”); delete it according to your policy."),
+            ("tip-decision", "Скоркарта — это черновик", "The scorecard is a draft",
              "Чат видит только текст. Тон, паузы и мимика в нём не отражены, а оценка на шкале — предложение модели. Просите цитаты, сверяйте их с записью и оценивайте только по рабочим критериям вакансии. Решение о найме принимаете вы.",
              "The chat sees only text. Tone, pauses and facial expression are not in it, and a score on a scale is the model’s suggestion. Ask for quotes, check them against the recording and judge only against the job’s criteria. You make the hiring decision."),
             ("tip-voices", "Если интервьюеров несколько", "If there are several interviewers",
@@ -476,8 +476,8 @@ PAGES["client-revisions"] = {
             "Put revisions with no slide number in a separate list and raise a question for each. Flag contradictions between revisions. Add nothing beyond the call.")
 
         + h2("write", "4. Напишите клиенту", "4. Write to the client")
-        + p("Из того же списка получается письмо: что вы делаете и что нужно от клиента. Так правки не теряются между сторонами.",
-            "The same list yields a note: what you are doing and what you need from the client. That way revisions do not get lost between the two sides.")
+        + p("Из того же списка получается письмо: что вы делаете и что нужно от клиента.",
+            "The same list yields a note: what you are doing and what you need from the client.")
         + prompt(
             "Напиши клиенту письмо по этому списку. Две части: что мы вносим (по номерам слайдов) и что нужно от вас — пронумерованный список, с названием слайда и сроком, если клиент его называл. Без вступлений, вежливо, на «вы». Не обещай сроков, которых не называли.",
             "Write the client a note from this list. Two parts: what we are changing (by slide number) and what we need from you — a numbered list with the slide and the date if the client gave one. No preamble, polite. Do not promise dates that were not given.")
