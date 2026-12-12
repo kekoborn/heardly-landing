@@ -211,6 +211,20 @@ def seo_links(head, ru_url, lang):
     return head
 
 
+def jsonld_dates(s, date):
+    """Article/TechArticle: dateModified из git (как lastmod в sitemap) и общее превью."""
+    def sub(m):
+        try:
+            d = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        if isinstance(d, dict) and d.get("@type") in ("Article", "TechArticle"):
+            d.setdefault("dateModified", date)
+            d.setdefault("image", BASE + "/assets/og.png")
+        return m.group(1) + json.dumps(d, ensure_ascii=False, indent=1) + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">\n)(.*?)(\n</script>)', sub, s, flags=re.S)
+
+
 def jsonld_lang(s, lang):
     def sub(m):
         try:
@@ -260,6 +274,9 @@ def build_page(src, rel, lang, pages_urls):
         head = re.sub(r'\sdata-en="[^"]*"', "", head)
     head = seo_links(head, ru_url, lang)
     head = jsonld_lang(head, lang)
+    head = jsonld_dates(head, lastmod(rel))
+    s = head + sep + body
+    body = re.sub(r"<!--\s*THESIS:.*?-->\s*", "", body, count=1, flags=re.S)
     s = head + sep + body
     target = BASE + (en_of(ru_url) if lang == "ru" else ru_url)
     sw = SWITCH[lang].format(u=en_of(ru_url) if lang == "ru" else ru_url)
@@ -302,7 +319,7 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{en_u}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{ru_u}"/>')
         for u in (ru_u, en_u):
-            x.append(f"  <url><loc>{BASE}{u}</loc>{alts}<lastmod>{lm}</lastmod><priority>{pr}</priority></url>")
+            x.append(f"  <url><loc>{BASE}{u}</loc>{alts}<lastmod>{lm}</lastmod></url>")
     for u, lm, rel in entries:
         pr = "1.0" if u == "/" else "0.8" if u in ("/docs/", "/use-cases/", "/vs/") else "0.7" if rel.startswith(("use-cases", "vs")) else "0.6"
         pair(u, en_of(u), lm, pr)

@@ -172,8 +172,8 @@ def card(slug, p):
     data_tools = " ".join(p["tools"])
     return (
         f'<a class="uc-card" href="{slug}.html" data-cat="{p["cat"]}" data-tools="{data_tools}">'
-        f'<span class="uc-thumb"><img lang="ru" src="img/{p["thumb"]}.png" alt="" loading="lazy">'
-        f'<img lang="en" src="img/{p["thumb"]}-en.png" alt="" loading="lazy"></span>'
+        f'<span class="uc-thumb"><img lang="ru" src="img/{p["thumb"]}.png" alt="Превью сценария: {html.escape(p["title_ru"], quote=True)}" loading="lazy">'
+        f'<img lang="en" src="img/{p["thumb"]}-en.png" alt="Use case preview: {html.escape(p["title_en"], quote=True)}" loading="lazy"></span>'
         f'<span class="uc-card-b"><b>{bi(p["title_ru"], p["title_en"])}</b>'
         f'<span class="uc-meta">{bi(*c)} · {bi(str(p["minutes"]) + " мин", str(p["minutes"]) + " min")}</span>'
         f'<span class="uc-card-chips">{chips(p)}</span></span></a>'

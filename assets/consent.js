@@ -57,7 +57,8 @@
   var CSS = ".hc-banner{position:fixed;z-index:2147483000;left:16px;bottom:16px;width:min(340px,calc(100vw - 32px));padding:14px 16px;border-radius:16px;background:#FBF9F4;color:#232633;box-shadow:0 0 0 1px rgba(35,38,51,.1) inset,0 16px 40px -18px rgba(35,38,51,.4);font:400 13.5px/1.45 Onest,-apple-system,BlinkMacSystemFont,sans-serif}" +
     ".hc-banner p{margin:0 0 10px;color:#4A4E5C}.hc-banner a{color:inherit;text-decoration:underline;text-underline-offset:2px}" +
     ".hc-row{display:flex;gap:8px}.hc-row button{flex:1;height:36px;border:0;border-radius:999px;font:500 14px Onest,-apple-system,sans-serif;cursor:pointer;background:#EFEBE2;color:#232633}" +
-    ".hc-row button:hover{background:#E6E1D5}.hc-row button:focus-visible{outline:2px solid #5E6AD2;outline-offset:2px}";
+    ".hc-row button:hover{background:#E6E1D5}.hc-row button:focus-visible{outline:2px solid #5E6AD2;outline-offset:2px}" +
+    "@media(max-width:560px){.hc-banner{left:8px;right:8px;bottom:8px;width:auto;padding:10px 12px;border-radius:14px;font-size:12.5px;line-height:1.4}.hc-banner p{margin:0 0 8px}.hc-row button{height:32px;font-size:13px}}";
 
   var el = null;
   function lang() { return /^en/i.test(document.documentElement.lang) ? "en" : "ru"; }
