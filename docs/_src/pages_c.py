@@ -55,6 +55,97 @@ PAGES["files"] = {
       <p>The result can be <a href="export.html">exported</a> to eight formats, subtitles in SRT and VTT among them.</p>
     </div>
 
+    <!-- pillar-start -->
+    <h2 id="export"><span lang="ru">В какие форматы выгрузить</span><span lang="en">Which formats to export to</span></h2>
+    <div lang="ru">
+      <p>Любую расшифровку можно выгрузить в восемь форматов: откройте запись в Истории, нажмите «Экспорт», выберите формат и при необходимости включите «С таймкодами».</p>
+      <table class="ref">
+        <tr><td>TXT</td><td>Просто текст: заметка, письмо, задача.</td><td>Бесплатно</td></tr>
+        <tr><td>SRT</td><td>Субтитры для видео, самый распространённый формат.</td><td>Бесплатно</td></tr>
+        <tr><td>VTT</td><td>Субтитры для веба, формат HTML5-плееров.</td><td>Pro</td></tr>
+        <tr><td>CSV</td><td>Таблица: реплики строками, для Excel или Google Таблиц.</td><td>Pro</td></tr>
+        <tr><td>Markdown</td><td>Для Obsidian, Notion и всего, что понимает разметку.</td><td>Pro</td></tr>
+        <tr><td>HTML</td><td>Готовая страница: отправить ссылкой или открыть в браузере.</td><td>Pro</td></tr>
+        <tr><td>PDF</td><td>Отдать «как есть», без правок.</td><td>Pro</td></tr>
+        <tr><td>DOCX</td><td>Word: протокол, который будут дорабатывать руками.</td><td>Pro</td></tr>
+      </table>
+      <p>Подробнее — <a href="export.html">Экспорт</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Any transcript can be exported to eight formats: open the record in History, press “Export”, pick a format and, if needed, switch on “With timecodes”.</p>
+      <table class="ref">
+        <tr><td>TXT</td><td>Plain text: a note, an email, a task.</td><td>Free</td></tr>
+        <tr><td>SRT</td><td>Subtitles for video, the most common format.</td><td>Free</td></tr>
+        <tr><td>VTT</td><td>Subtitles for the web, the HTML5 player format.</td><td>Pro</td></tr>
+        <tr><td>CSV</td><td>A table: lines as rows, for Excel or Google Sheets.</td><td>Pro</td></tr>
+        <tr><td>Markdown</td><td>For Obsidian, Notion and anything that reads markup.</td><td>Pro</td></tr>
+        <tr><td>HTML</td><td>A ready page: send it as a link or open it in a browser.</td><td>Pro</td></tr>
+        <tr><td>PDF</td><td>Hand it over as is, without edits.</td><td>Pro</td></tr>
+        <tr><td>DOCX</td><td>Word: minutes that people will edit by hand.</td><td>Pro</td></tr>
+      </table>
+      <p>More in <a href="export.html">Export</a>.</p>
+    </div>
+
+    <h2 id="subtitles"><span lang="ru">Субтитры SRT из видео</span><span lang="en">SRT subtitles from a video</span></h2>
+    <div lang="ru">
+      <ol>
+        <li>Откройте попап Heardly и бросьте видеофайл в зону внизу.</li>
+        <li>Дождитесь расшифровки в разделе «Файлы» Истории.</li>
+        <li>Откройте запись, нажмите «Экспорт», выберите SRT и включите «С таймкодами».</li>
+      </ol>
+      <p>SRT доступен бесплатно, а вот VTT для веб-плееров нужен в Pro. Для видео Heardly берёт только звуковую дорожку, картинка не нужна.</p>
+    </div>
+    <div lang="en">
+      <ol>
+        <li>Open the Heardly panel and drop the video file into the zone at the bottom.</li>
+        <li>Wait for the transcript in the “Files” section of History.</li>
+        <li>Open the record, press “Export”, choose SRT and switch on “With timecodes”.</li>
+      </ol>
+      <p>SRT is free, while VTT for web players needs Pro. For video Heardly takes only the audio track, the picture is not needed.</p>
+    </div>
+
+    <h2 id="speakers"><span lang="ru">Разделение по говорящим</span><span lang="en">Separating speakers</span></h2>
+    <div lang="ru">
+      <p>В окне приложения у расшифровки файла подписей говорящих нет: файл не делится на микрофон и звук приложений. Разметка «кто сказал» есть в терминальной команде <code>heardly</code> с флагом <code>-s</code> (это функция Pro, голоса разделяются по звучанию). Если разделить их не удалось, команда честно скажет об этом и отдаст текст без подписей. См. <a href="cli.html">Команда heardly</a>.</p>
+    </div>
+    <div lang="en">
+      <p>In the app window a file transcript has no speaker labels: a file is not split into microphone and app audio. “Who said it” marking exists in the <code>heardly</code> terminal command with the <code>-s</code> flag (a Pro feature that separates voices by sound). If the voices cannot be separated, the command says so and returns the text without labels. See <a href="cli.html">The heardly command</a>.</p>
+    </div>
+
+    <h2 id="limits"><span lang="ru">Лимит и цена</span><span lang="en">Limit and price</span></h2>
+    <div lang="ru">
+      <p>В бесплатной версии можно расшифровать 40 минут файлов в месяц. Это отдельный счётчик от звонков. С файлами запаса нет: если файл длиннее, чем осталось минут, бесплатно его не расшифровать. В Pro и в первые 14 дней лимита нет. См. <a href="pricing.html">Бесплатно, пробный период и Pro</a>.</p>
+    </div>
+    <div lang="en">
+      <p>The free version transcribes 40 minutes of files a month. It is a separate counter from calls. There is no slack with files: if a file is longer than the minutes left, it cannot be transcribed for free. In Pro and during the first 14 days there is no limit. See <a href="pricing.html">Free, trial and Pro</a>.</p>
+    </div>
+
+    <h2 id="privacy"><span lang="ru">Куда уходит файл</span><span lang="en">Where the file goes</span></h2>
+    <div lang="ru">
+      <p>Никуда. Распознавание выполняет локальная модель на вашем Mac, а загруженные файлы не передаются и не хранятся на серверах. После загрузки модели интернет для расшифровки не нужен. Подробнее — <a href="privacy.html">Что уходит в интернет</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Nowhere. Recognition is done by a local model on your Mac, and uploaded files are not transferred or stored on any server. Once the model is downloaded, transcription needs no internet. More in <a href="privacy.html">What leaves your Mac</a>.</p>
+    </div>
+
+    <h2 id="faq"><span lang="ru">Частые вопросы</span><span lang="en">FAQ</span></h2>
+    <h3 id="faq1"><span lang="ru">Какие аудио- и видеоформаты подходят?</span><span lang="en">Which audio and video formats work?</span></h3>
+    <div lang="ru"><p>Любые, которые умеет открывать macOS: m4a, mp3, wav, aac, mp4, mov и другие. Из видео Heardly берёт звуковую дорожку.</p></div>
+    <div lang="en"><p>Any that macOS can open: m4a, mp3, wav, aac, mp4, mov and others. From a video Heardly takes the audio track.</p></div>
+    <h3 id="faq2"><span lang="ru">Где лежит результат?</span><span lang="en">Where does the result go?</span></h3>
+    <div lang="ru"><p>В Истории, в разделе «Файлы», и в папке расшифровок как обычный .txt (по умолчанию <code>~/Documents/Heardly</code>).</p></div>
+    <div lang="en"><p>In History, in the “Files” section, and in the transcripts folder as a plain .txt (<code>~/Documents/Heardly</code> by default).</p></div>
+    <h3 id="faq3"><span lang="ru">Можно ли расшифровать несколько файлов сразу?</span><span lang="en">Can I transcribe several files at once?</span></h3>
+    <div lang="ru"><p>Да, отметьте несколько файлов, и они встанут в очередь. Для десятков записей удобнее команда <a href="cli.html"><code>heardly</code></a> в цикле (Pro).</p></div>
+    <div lang="en"><p>Yes, select several files and they line up in a queue. For dozens of recordings the <a href="cli.html"><code>heardly</code></a> command in a loop is more convenient (Pro).</p></div>
+    <h3 id="faq4"><span lang="ru">Можно ли расшифровать видео с YouTube?</span><span lang="en">Can I transcribe a YouTube video?</span></h3>
+    <div lang="ru"><p>Heardly работает с файлами и со звуком, который играет на Mac. Видео с YouTube можно расшифровать, запустив запись звонка и включив ролик: <a href="live.html">Запись звонка без бота</a>.</p></div>
+    <div lang="en"><p>Heardly works with files and with the sound that plays on the Mac. You can transcribe a YouTube video by starting a call recording and playing the clip: <a href="live.html">Recording a call, no bot</a>.</p></div>
+    <h3 id="faq5"><span lang="ru">Нужен ли интернет?</span><span lang="en">Do I need internet?</span></h3>
+    <div lang="ru"><p>Только чтобы один раз скачать модель (около 600 МБ). Потом файлы расшифровываются без сети.</p></div>
+    <div lang="en"><p>Only to download the model once (about 600 MB). After that files are transcribed offline.</p></div>
+    <!-- pillar-end -->
+
     <div class="note tip">
       <b><span lang="ru">Много файлов — через терминал</span><span lang="en">Many files — use the terminal</span></b>
       <p><span lang="ru">Если расшифровать нужно десятки записей, удобнее <a href="cli.html">команда <code>heardly</code></a>: её можно запустить в цикле и сразу сложить результат в нужные файлы.</span><span lang="en">If you have dozens of recordings, the <a href="cli.html"><code>heardly</code> command</a> is easier: run it in a loop and write the results straight to the files you want.</span></p>

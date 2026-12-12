@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="Recording a call, no bot — Heardly">Запись звонка без бота — Heardly</title>
-<meta name="description" content="Heardly слышит и вас, и собеседников: ваш голос берёт с микрофона, их — из звука приложения, в котором идёт разговор. В саму встречу никто не подключается." data-en="Heardly hears both sides: your voice from the microphone, theirs from the audio of whichever app the conversation runs in. Nothing joins the meeting itself.">
+<title data-en="Transcribe a call on Mac with no bot — Heardly">Расшифровка звонка на Mac без бота — Heardly</title>
+<meta name="description" content="Heardly слушает микрофон и звук приложения: расшифровка звонка в Zoom, Meet, Телемосте, Telegram и Teams без бота, на вашем Mac, без отправки звука в сеть." data-en="Heardly listens to your mic and app audio: transcribe a call in Zoom, Meet, Telemost, Telegram or Teams with no bot, on your Mac, with no audio sent anywhere.">
 <link rel="canonical" href="https://heardly.pro/docs/live.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="Запись звонка без бота — Heardly" data-en="Recording a call, no bot — Heardly">
-<meta property="og:description" content="Heardly слышит и вас, и собеседников: ваш голос берёт с микрофона, их — из звука приложения, в котором идёт разговор. В саму встречу никто не подключается." data-en="Heardly hears both sides: your voice from the microphone, theirs from the audio of whichever app the conversation runs in. Nothing joins the meeting itself.">
+<meta property="og:title" content="Расшифровка звонка на Mac без бота — Heardly" data-en="Transcribe a call on Mac with no bot — Heardly">
+<meta property="og:description" content="Heardly слушает микрофон и звук приложения: расшифровка звонка в Zoom, Meet, Телемосте, Telegram и Teams без бота, на вашем Mac, без отправки звука в сеть." data-en="Heardly listens to your mic and app audio: transcribe a call in Zoom, Meet, Telemost, Telegram or Teams with no bot, on your Mac, with no audio sent anywhere.">
 <meta property="og:url" content="https://heardly.pro/docs/live.html">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -146,6 +146,85 @@
     </div>
     <p><span lang="ru">Пошагово по приложениям: <a href="live-zoom.html">Zoom</a>, <a href="live-meet.html">Google Meet</a>, <a href="live-telemost.html">Телемост</a>, <a href="live-telegram.html">Telegram</a>, <a href="live-teams.html">Teams</a>.</span><span lang="en">Step by step per app: <a href="live-zoom.html">Zoom</a>, <a href="live-meet.html">Google Meet</a>, <a href="live-telemost.html">Telemost</a>, <a href="live-telegram.html">Telegram</a>, <a href="live-teams.html">Teams</a>.</span></p>
 
+    <!-- pillar-start -->
+    <h2 id="vs-bot"><span lang="ru">Чем это отличается от бота в звонке</span><span lang="en">How this differs from a meeting bot</span></h2>
+    <div lang="ru">
+      <p>Сервис с ботом заходит во встречу отдельным участником: его видно в списке, и он «сидит» в звонке. Heardly устроен иначе: он слушает звук самого Mac, то есть ваш микрофон и всё, что играют приложения. Поэтому нечего приглашать и подключать: ни в Zoom, ни в Meet, ни в Teams ничего настраивать не нужно, а в списке участников Heardly не появляется.</p>
+      <p>Заодно он не привязан к одному сервису. Звонок может идти в приложении или во вкладке браузера, Heardly слышит одно и то же: звук, который воспроизводит система.</p>
+    </div>
+    <div lang="en">
+      <p>A meeting bot joins the call as a participant of its own: it shows in the list and sits in the call. Heardly works differently: it listens to the sound of the Mac itself, that is your microphone and whatever the apps play. So there is nothing to invite or connect: you configure nothing in Zoom, Meet or Teams, and Heardly never appears in the participant list.</p>
+      <p>It is also not tied to one service. The call can run in an app or in a browser tab, and Heardly hears the same thing: the sound the system plays.</p>
+    </div>
+
+    <h2 id="how-it-works"><span lang="ru">Как это устроено</span><span lang="en">How it works</span></h2>
+    <div lang="ru">
+      <p>Heardly берёт два потока звука. Первый — микрофон: ваш голос. Второй — звук приложений: всё, что играет из программ на Mac, то есть голоса собеседников. Для второго macOS просит разрешение «Запись экрана и системного звука». Это формулировка системы: Heardly записывает только звук, изображение экрана не читается и никуда не передаётся. Подробности — на странице <a href="permissions.html">Разрешения macOS</a>.</p>
+      <p>Распознаванием занимается модель Parakeet. Она целиком лежит на вашем компьютере и считается на Neural Engine, поэтому звук никуда не уходит. Модель скачивается один раз (около 600 МБ), после этого интернет для распознавания не нужен. Она понимает русский и ещё 24 европейских языка и сама определяет язык каждой фразы, см. <a href="model.html">Модель и языки</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Heardly takes two audio streams. The first is the microphone: your voice. The second is app audio: everything the programs on the Mac play, which means the other people’s voices. For the second one macOS asks for the “Screen &amp; System Audio Recording” permission. That is the system’s wording: Heardly records only the sound, the picture of the screen is not read or sent anywhere. Details on the <a href="permissions.html">macOS permissions</a> page.</p>
+      <p>Recognition is done by the Parakeet model. It sits entirely on your computer and runs on the Neural Engine, so the audio goes nowhere. The model is downloaded once (about 600 MB), after which recognition needs no internet. It understands Russian and 24 other European languages and detects the language of each phrase itself; see <a href="model.html">Model and languages</a>.</p>
+    </div>
+
+    <h2 id="result"><span lang="ru">Что вы получите</span><span lang="en">What you get</span></h2>
+    <div lang="ru">
+      <p>Текст идёт в отдельном окне по ходу разговора. У каждой реплики есть время и подпись источника, «Я» или «Компьютер». Heardly ждёт, пока человек договорит фразу, поэтому строка появляется через несколько секунд после слов. Все кнопки окна разобраны на странице <a href="live-window.html">Окно живой расшифровки</a>.</p>
+      <p>После «Стоп» запись лежит в <a href="history.html">Истории</a> и в <a href="folder.html">папке расшифровок</a> как обычный текстовый файл (по умолчанию <code>~/Documents/Heardly</code>). Выгрузить её можно в восемь форматов: TXT и SRT бесплатно, VTT, CSV, Markdown, HTML, PDF и DOCX в Pro, см. <a href="export.html">Экспорт</a>.</p>
+    </div>
+    <div lang="en">
+      <p>The text arrives in a window of its own as the conversation goes. Each line has a time and a source label, “Me” or “Computer”. Heardly waits for a person to finish the sentence, so a line shows up a few seconds after the words. Every button of the window is covered on the <a href="live-window.html">live window</a> page.</p>
+      <p>After “Stop” the recording sits in <a href="history.html">History</a> and in the <a href="folder.html">transcripts folder</a> as a plain text file (<code>~/Documents/Heardly</code> by default). You can export it to eight formats: TXT and SRT are free, VTT, CSV, Markdown, HTML, PDF and DOCX need Pro; see <a href="export.html">Export</a>.</p>
+    </div>
+
+    <h2 id="limits"><span lang="ru">Сколько это стоит</span><span lang="en">What it costs</span></h2>
+    <div lang="ru">
+      <p>Первые 14 дней открыты все функции, карта не нужна. Дальше остаётся бесплатная версия: 40 минут живой расшифровки звонков в месяц (отдельно от 40 минут файлов). Если минуты кончились посреди звонка, запись не оборвётся: Heardly допишет ещё до 20 минут, а лишнее вычтет из следующего месяца. Новый звонок до обновления лимита не начнётся.</p>
+      <p>Pro снимает лимит на звонки и файлы: 499 ₽ в месяц или 3 990 ₽ в год в России, $9.99 или $79.99 в других странах. Подробности — <a href="pricing.html">Бесплатно, пробный период и Pro</a>.</p>
+    </div>
+    <div lang="en">
+      <p>The first 14 days have every feature open, no card needed. After that you keep the free version: 40 minutes of live call transcription a month (separate from 40 minutes of files). If the minutes run out mid-call, the recording does not stop: Heardly keeps going for up to 20 more minutes and takes the overrun from next month. A new call will not start until the limit renews.</p>
+      <p>Pro removes the limit on calls and files: 499 ₽ a month or 3,990 ₽ a year in Russia, $9.99 or $79.99 elsewhere. More in <a href="pricing.html">Free, trial and Pro</a>.</p>
+    </div>
+
+    <h2 id="not"><span lang="ru">Чего Heardly в звонке не делает</span><span lang="en">What Heardly does not do on a call</span></h2>
+    <div lang="ru">
+      <ul>
+        <li>Не различает людей по голосу: все собеседники подписаны «Компьютер».</li>
+        <li>Не подключается к встрече и не оставляет в ней следов.</li>
+        <li>Не записывает видео и не читает экран.</li>
+        <li>Не отправляет звук в сеть. Текст звонка уходит только если вы сами подключили Heardly к ChatGPT или Claude (Pro, по умолчанию выключено), см. <a href="privacy.html">Что уходит в интернет</a>.</li>
+        <li>Работает только на Mac с Apple Silicon (M1 и новее) и macOS 14 или новее.</li>
+      </ul>
+    </div>
+    <div lang="en">
+      <ul>
+        <li>It does not tell people apart by voice: everyone on the other side is labeled “Computer”.</li>
+        <li>It does not join the meeting and leaves no trace in it.</li>
+        <li>It does not record video or read the screen.</li>
+        <li>It does not send audio to the network. Call text leaves the Mac only if you connected Heardly to ChatGPT or Claude yourself (Pro, off by default); see <a href="privacy.html">What leaves your Mac</a>.</li>
+        <li>It runs only on a Mac with Apple Silicon (M1 or later) and macOS 14 or newer.</li>
+      </ul>
+    </div>
+
+    <h2 id="faq"><span lang="ru">Частые вопросы</span><span lang="en">FAQ</span></h2>
+    <h3 id="faq1"><span lang="ru">Нужен ли интернет во время звонка?</span><span lang="en">Do I need internet during a call?</span></h3>
+    <div lang="ru"><p>Для самого звонка нужен, а для Heardly нет: после загрузки модели распознавание работает без сети.</p></div>
+    <div lang="en"><p>The call itself needs it, Heardly does not: once the model is downloaded, recognition works with no network.</p></div>
+    <h3 id="faq2"><span lang="ru">Работает ли с Bluetooth-наушниками?</span><span lang="en">Does it work with Bluetooth headphones?</span></h3>
+    <div lang="ru"><p>Да. Одно правило: не переключайте вывод звука на Bluetooth-наушники посреди разговора. Захват может сорваться, тогда остановите запись и начните заново, см. <a href="fix-audio.html">Нет звука приложений</a>.</p></div>
+    <div lang="en"><p>Yes. One rule: do not switch the output to Bluetooth headphones mid-call. The capture can drop, and then you stop the recording and start again; see <a href="fix-audio.html">No app audio</a>.</p></div>
+    <h3 id="faq3"><span lang="ru">Можно ли расшифровать звонок, который уже записан?</span><span lang="en">Can I transcribe a call that is already recorded?</span></h3>
+    <div lang="ru"><p>Да, отдайте запись Heardly файлом: <a href="files.html">Расшифровка аудио и видео</a>.</p></div>
+    <div lang="en"><p>Yes, hand the recording to Heardly as a file: <a href="files.html">Transcribing audio and video</a>.</p></div>
+    <h3 id="faq4"><span lang="ru">Увидят ли участники, что идёт расшифровка?</span><span lang="en">Will participants see that it is running?</span></h3>
+    <div lang="ru"><p>Heardly не подключается к встрече и не виден в списке участников: он слышит звук так же, как ваши колонки или наушники. Поэтому предупредите собеседников сами, см. <a href="../guides/can-you-record-a-call.html">Можно ли записывать и расшифровывать звонок</a>.</p></div>
+    <div lang="en"><p>Heardly does not join the meeting and is not in the participant list: it hears the sound the same way your speakers or headphones do. So tell the other people yourself; see <a href="../guides/can-you-record-a-call.html">Can you record and transcribe a call</a>.</p></div>
+    <h3 id="faq5"><span lang="ru">Что будет, когда бесплатные 40 минут закончатся?</span><span lang="en">What happens when the free 40 minutes run out?</span></h3>
+    <div lang="ru"><p>Идущий звонок не оборвётся: Heardly допишет ещё до 20 минут. Новый звонок начнётся после обновления лимита в следующем месяце или после перехода на Pro. Всё, что уже расшифровано, остаётся в Истории.</p></div>
+    <div lang="en"><p>A call in progress is not cut off: Heardly keeps going for up to 20 more minutes. A new call starts after the limit renews next month, or after switching to Pro. Everything already transcribed stays in History.</p></div>
+    <!-- pillar-end -->
+
     <div class="note warn">
       <b><span lang="ru">Предупредите собеседников</span><span lang="en">Tell the other side</span></b>
       <p><span lang="ru">Бота в звонке не видно, а значит, никто не узнает о записи сам. Во многих странах и компаниях запись разговора без предупреждения недопустима — скажите об этом вслух в начале встречи.</span><span lang="en">There is no bot to see, so nobody learns about the recording on their own. In many countries and companies recording a conversation without telling people is not acceptable — say it out loud at the start of the meeting.</span></p>
@@ -165,6 +244,7 @@
     <a href="./"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
     <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
     <a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
+    <a href="../guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
   </div>
 </footer>
 

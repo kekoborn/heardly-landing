@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <script src="../assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="How to dictate on Mac into any app — Heardly">Как диктовать на Mac в любое приложение — Heardly</title>
-<meta name="description" content="Диктовка работает в любом приложении, где есть текстовое поле. Heardly вставляет готовый текст туда, где стоит курсор, и не трогает то, что уже написано." data-en="Dictation works in any app with a text field. Heardly inserts the finished text where your cursor is and leaves what you already wrote alone.">
+<title data-en="Dictation on Mac into any app — Heardly">Диктовка на Mac в любое приложение — Heardly</title>
+<meta name="description" content="Горячая клавиша, голос, текст в любом приложении на Mac. Распознавание на вашем компьютере, русский и ещё 24 языка, без интернета. Бесплатно без лимита." data-en="Hotkey, voice, text in any app on your Mac. Recognition on your computer, Russian plus 24 languages, works offline. Free with no limit.">
 <link rel="canonical" href="https://heardly.pro/docs/dictation.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="Как диктовать на Mac в любое приложение — Heardly" data-en="How to dictate on Mac into any app — Heardly">
-<meta property="og:description" content="Диктовка работает в любом приложении, где есть текстовое поле. Heardly вставляет готовый текст туда, где стоит курсор, и не трогает то, что уже написано." data-en="Dictation works in any app with a text field. Heardly inserts the finished text where your cursor is and leaves what you already wrote alone.">
+<meta property="og:title" content="Диктовка на Mac в любое приложение — Heardly" data-en="Dictation on Mac into any app — Heardly">
+<meta property="og:description" content="Горячая клавиша, голос, текст в любом приложении на Mac. Распознавание на вашем компьютере, русский и ещё 24 языка, без интернета. Бесплатно без лимита." data-en="Hotkey, voice, text in any app on your Mac. Recognition on your computer, Russian plus 24 languages, works offline. Free with no limit.">
 <meta property="og:url" content="https://heardly.pro/docs/dictation.html">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -174,6 +174,60 @@
         <li>If the room is noisy or music is playing, choose what happens to <a href="muffle.html">other apps’ sound</a> while you dictate.</li>
       </ul>
     </div>
+    <!-- pillar-start -->
+    <h2 id="languages"><span lang="ru">Языки и работа без интернета</span><span lang="en">Languages and working offline</span></h2>
+    <div lang="ru">
+      <p>Heardly понимает русский и ещё 24 европейских языка. По умолчанию язык определяется сам, а в <a href="settings.html">Настройках → Основные</a> его можно выбрать из списка: русский, английский, украинский, немецкий, французский, испанский, итальянский, португальский, китайский, японский, корейский, арабский, турецкий, польский, нидерландский, шведский, хинди. Выбор языка на точность не влияет, потому что модель сама определяет язык каждой фразы: он только подсказывает, какие слова-паразиты убирать.</p>
+      <p>Распознавание целиком идёт на вашем Mac. После того как модель скачана (один раз, около 600 МБ), интернет для диктовки не нужен: она работает в самолёте и в поезде. Подробнее — <a href="model.html">Модель и языки</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Heardly understands Russian and 24 other European languages. The language is detected automatically by default, and in <a href="settings.html">Settings → General</a> you can pick one from the list: Russian, English, Ukrainian, German, French, Spanish, Italian, Portuguese, Chinese, Japanese, Korean, Arabic, Turkish, Polish, Dutch, Swedish, Hindi. The choice does not affect accuracy, because the model detects the language of each phrase itself: it only tells Heardly which filler words to remove.</p>
+      <p>Recognition runs entirely on your Mac. Once the model is downloaded (once, about 600 MB), dictation needs no internet: it works on a plane and on a train. More in <a href="model.html">Model and languages</a>.</p>
+    </div>
+
+    <h2 id="after"><span lang="ru">Что остаётся после диктовки</span><span lang="en">What is left after you dictate</span></h2>
+    <div lang="ru">
+      <p>Каждая диктовка сохраняется в <a href="history.html">Истории</a>, в разделе «Диктовки», даже если вставка в поле не сработала. Так текст не теряется. Записи хранятся только на вашем Mac, как обычные текстовые файлы в <a href="folder.html">папке расшифровок</a> (по умолчанию <code>~/Documents/Heardly</code>). Облака и синхронизации у Heardly нет.</p>
+      <p>Пока вы говорите, Heardly показывает <a href="dictation-bar.html">панель диктовки</a>: по волне видно, что микрофон слышит голос, а справа идёт таймер.</p>
+    </div>
+    <div lang="en">
+      <p>Every dictation is saved to <a href="history.html">History</a>, in the “Dictations” section, even if inserting into the field did not work. So the text is never lost. Records are stored only on your Mac, as plain text files in the <a href="folder.html">transcripts folder</a> (<code>~/Documents/Heardly</code> by default). Heardly has no cloud and no sync.</p>
+      <p>While you speak, Heardly shows the <a href="dictation-bar.html">dictation bar</a>: the wave shows that the microphone hears you, and a timer runs on the right.</p>
+    </div>
+
+    <h2 id="price"><span lang="ru">Сколько это стоит</span><span lang="en">What it costs</span></h2>
+    <div lang="ru">
+      <p>Диктовка в бесплатной версии без лимита: лимит в 40 минут относится только к звонкам и файлам. Первые 14 дней открыты все функции Pro без карты. Цены Pro и условия — <a href="pricing.html">Бесплатно, пробный период и Pro</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Dictation in the free version has no limit: the 40-minute limit applies only to calls and files. All Pro features are open for the first 14 days with no card. Pro prices and terms: <a href="pricing.html">Free, trial and Pro</a>.</p>
+    </div>
+
+    <h2 id="troubleshooting"><span lang="ru">Если текст не вставляется</span><span lang="en">If the text does not go in</span></h2>
+    <div lang="ru">
+      <p>Почти всегда дело в разрешении «Универсальный доступ»: откройте «Системные настройки» → «Конфиденциальность и безопасность» → «Универсальный доступ» и проверьте, что Heardly там включён. После обновления macOS иногда сбрасывает его, тогда переключите тумблер заново. Если панель не появляется совсем, горячую клавишу перехватила другая программа: назначьте другое сочетание. Полный разбор — на странице <a href="fix-dictation.html">Текст не вставляется</a>.</p>
+    </div>
+    <div lang="en">
+      <p>Almost always it is the Accessibility permission: open System Settings → Privacy &amp; Security → Accessibility and check that Heardly is switched on. After an update macOS sometimes resets it, and then you flip the switch again. If the bar does not appear at all, another program has taken the hotkey: assign a different combination. The full walkthrough is on the <a href="fix-dictation.html">Text is not inserted</a> page.</p>
+    </div>
+
+    <h2 id="faq"><span lang="ru">Частые вопросы</span><span lang="en">FAQ</span></h2>
+    <h3 id="faq1"><span lang="ru">Работает ли диктовка в терминале и в Claude Code?</span><span lang="en">Does dictation work in the terminal and in Claude Code?</span></h3>
+    <div lang="ru"><p>Heardly вставляет текст в любое поле, где стоит курсор, в том числе в терминал. Сценарий разобран на странице <a href="../use-cases/dictate-prompts.html">Длинные промпты для Claude Code, Cursor и ChatGPT голосом</a>.</p></div>
+    <div lang="en"><p>Heardly inserts text into any field where the cursor is, a terminal included. The scenario is covered on <a href="../use-cases/dictate-prompts.html">Dictate long prompts into Claude Code, Cursor and ChatGPT</a>.</p></div>
+    <h3 id="faq2"><span lang="ru">Что с тем, что у меня в буфере обмена?</span><span lang="en">What happens to what is on my clipboard?</span></h3>
+    <div lang="ru"><p>Для вставки используется буфер обмена, но прежнее содержимое Heardly возвращает сразу после вставки: скопированная ссылка или пароль никуда не денутся.</p></div>
+    <div lang="en"><p>The insert goes through the clipboard, but Heardly puts the previous contents straight back: a link or a password you had copied is not lost.</p></div>
+    <h3 id="faq3"><span lang="ru">Нужно ли проговаривать знаки препинания?</span><span lang="en">Do I have to say the punctuation out loud?</span></h3>
+    <div lang="ru"><p>Нет, модель расставляет знаки препинания сама. Говорите обычным темпом: диктовка по слогам распознаётся хуже.</p></div>
+    <div lang="en"><p>No, the model places the punctuation itself. Speak at your normal pace: over-articulating is recognised worse.</p></div>
+    <h3 id="faq4"><span lang="ru">Как сменить горячую клавишу?</span><span lang="en">How do I change the hotkey?</span></h3>
+    <div lang="ru"><p>В Настройках → Основные: нажмите на поле с сочетанием и наберите своё. Подойдёт одиночный модификатор (правый ⌥, правый ⌃) или сочетание вроде ⌥ + Space.</p></div>
+    <div lang="en"><p>In Settings → General: click the shortcut field and press the keys you want. A lone modifier (right ⌥, right ⌃) or a combination such as ⌥ + Space works.</p></div>
+    <h3 id="faq5"><span lang="ru">Чем Heardly отличается от встроенной диктовки macOS?</span><span lang="en">How is Heardly different from the built-in macOS dictation?</span></h3>
+    <div lang="ru"><p>Подробное сравнение — в гайде <a href="../guides/dictation-on-mac.html">Диктовка на Mac: встроенная и приложения</a>.</p></div>
+    <div lang="en"><p>A detailed comparison is in the guide <a href="../guides/dictation-on-mac.html">Dictation on Mac: built-in vs apps</a>.</p></div>
+    <!-- pillar-end -->
 
 
     <nav class="d-updown" aria-label="Соседние страницы"></nav>
@@ -189,6 +243,7 @@
     <a href="./"><span lang="ru">Все разделы</span><span lang="en">All sections</span></a>
     <a href="support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
     <a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
+    <a href="../guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
   </div>
 </footer>
 

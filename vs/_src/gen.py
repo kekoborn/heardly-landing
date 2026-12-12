@@ -40,7 +40,7 @@ H = {
                 "Yes: microphone and app audio, no bot joins the call, text appears in a window as people talk. Free: 40 min a month, Pro: unlimited."),
     "files": bi("Да: MP3, M4A, WAV, AIFF, MP4, MOV, текст с таймкодами. Free: 40 мин в месяц, Pro: без лимита.",
                 "Yes: MP3, M4A, WAV, AIFF, MP4, MOV, text with timestamps. Free: 40 min a month, Pro: unlimited."),
-    "speakers": bi("В файлах — в Pro. В живом звонке реплики подписаны «Я» и «Компьютер».", "In files: Pro. In a live call lines are labelled “Me” and “Computer”."),
+    "speakers": bi("Для файлов — в Pro, командой <code>heardly -s</code> в терминале. В окне приложения и в живом звонке реплики подписаны «Я» (микрофон) и «Компьютер» (звук приложения).", "For files: Pro, with the <code>heardly -s</code> terminal command. In the app window and in a live call lines are labelled “Me” (microphone) and “Computer” (app audio)."),
     "export": bi("TXT и SRT бесплатно; DOCX, PDF, CSV, VTT, Markdown, HTML — в Pro.", "TXT and SRT are free; DOCX, PDF, CSV, VTT, Markdown, HTML are Pro."),
     "cli": bi("Команда <code>heardly</code> для терминала (только платный Pro) и подключение живого звонка к ChatGPT и Claude по MCP (включается вручную).",
               "A <code>heardly</code> terminal command (paid Pro only) and a live-call connection to ChatGPT and Claude over MCP (opt-in)."),
@@ -225,6 +225,124 @@ COMP = {
     ),
 }
 
+COMP["otter"] = dict(
+    name="Otter.ai", slug="otter", url="https://otter.ai/", checked=("12 декабря 2026", "12 December 2026"),
+    title_ru="Heardly и Otter.ai: сравнение для Mac", title_en="Heardly vs Otter.ai: a comparison for Mac",
+    desc_ru="Чем отличаются Heardly и Otter.ai: бот или запись без бота, где обрабатывается звук, русский язык, файлы, цены. По официальным сайтам, сверено 12.12.2026.",
+    desc_en="How Heardly and Otter.ai differ: bot or no bot, where audio is processed, Russian, files, prices. From the official sites, checked 12 December 2026.",
+    lede_ru="Otter.ai — облачный сервис для расшифровки встреч, рассчитанный на команды: бот заходит в звонок по календарю, есть приложения для Mac, Windows и телефонов. Heardly работает иначе: всё на вашем Mac, бота нет. Ниже таблица, а после неё: кому что подходит.",
+    lede_en="Otter.ai is a cloud meeting-transcription service built for teams: a bot joins calls from your calendar, and there are apps for Mac, Windows and phones. Heardly works differently: everything stays on your Mac and there is no bot. A table first, then who each one suits.",
+    cells={
+        "platforms": bi("Mac (macOS 13+), Windows 10+, iOS, Android, веб и расширение для Chrome.",
+                        "Mac (macOS 13+), Windows 10+, iOS, Android, web and a Chrome extension."),
+        "processing": bi("В облаке: серверы AWS в США, шифрование AES-256. Заявления об обработке на устройстве на проверенных страницах нет. Политика конфиденциальности сообщает, что Otter обучает свой ИИ на деидентифицированных аудио и транскриптах; отдельного отказа для обычных пользователей на этих страницах не нашли.",
+                         "In the cloud: AWS servers in the US, AES-256 encryption. The pages we checked make no statement about on-device processing. The privacy policy says Otter trains its AI on de-identified audio and transcripts; we found no separate opt-out for regular users on those pages."),
+        "russian": bi("Да: русский входит в 17 языков расшифровки, часть языков может быть в бете.",
+                      "Yes: Russian is one of 17 transcription languages, and some languages may be in beta."),
+        "dictation": bi("Диктовки в любое приложение среди проверенных страниц не нашли.",
+                        "We found no dictation into any app on the pages we checked."),
+        "calls": bi("Два способа: бот Otter Notetaker заходит в Zoom, Meet и Teams по ссылке из календаря и виден участникам; либо запись без бота из приложения для Mac и Windows (Zoom, Teams, Meet, Slack huddles). Без бота приложение никого не уведомляет, ответственность на пользователе.",
+                    "Two ways: the Otter Notetaker bot joins Zoom, Meet and Teams from your calendar link and is visible to participants; or recording without a bot from the Mac and Windows app (Zoom, Teams, Meet, Slack huddles). Without the bot the app notifies nobody, and that is the user’s responsibility."),
+        "files": bi("Да, файл до 5 GB: аудио AAC, MP3, M4A, WAV, WMA, OGG, видео MP4, MOV, MKV и другие. Basic — 3 импорта за всё время, Pro — 10 в месяц, Business — без лимита по числу файлов.",
+                    "Yes, a file up to 5 GB: audio AAC, MP3, M4A, WAV, WMA, OGG, video MP4, MOV, MKV and others. Basic allows 3 imports ever, Pro 10 a month, Business no limit on the number of files."),
+        "speakers": bi("Да, автоматически; новые голоса получают метки «Speaker 1, 2…».", "Yes, automatic; new voices get labels like “Speaker 1, 2…”."),
+        "export": bi("Basic: mp3 и txt. Платные тарифы: mp3, txt, pdf, docx, srt. Массовый экспорт — в Business и Enterprise.",
+                     "Basic: mp3 and txt. Paid plans: mp3, txt, pdf, docx, srt. Bulk export is Business and Enterprise."),
+        "cli": bi("MCP-сервер (<code>mcp.otter.ai/mcp</code>), Zapier с тарифа Pro. Публичный API — только Enterprise.",
+                  "An MCP server (<code>mcp.otter.ai/mcp</code>), Zapier from Pro. The public API is Enterprise only."),
+        "price": bi("Basic — бесплатно: 300 минут в месяц, до 30 минут на разговор. Pro — $16.99 в месяц или $8.33 в месяц при оплате за год (1 200 минут). Business — $30 в месяц или $19.99 при оплате за год. Цены за пользователя, в долларах.",
+                    "Basic is free: 300 minutes a month, up to 30 minutes per conversation. Pro is $16.99 a month or $8.33 a month billed yearly (1,200 minutes). Business is $30 a month or $19.99 billed yearly. Prices are per user, in US dollars."),
+        "pay": bi("Карты на сайте и покупки в App Store и Google Play, PayPal не принимается. Про карты банков России на официальных страницах не указано.",
+                  "Cards on the site and purchases in the App Store and Google Play; PayPal is not accepted. Cards from Russian banks are not mentioned on the official pages."),
+        "refund": bi("Для подписок, купленных на сайте, возвратов нет; отмена возможна в любой момент, подписка действует до конца оплаченного периода.",
+                     "No refunds for subscriptions bought on the website; you can cancel any time and the plan runs to the end of the paid period."),
+    },
+    better_ru=["Вы работаете в команде: общие записи, Salesforce и HubSpot, Zapier, корпоративные тарифы.",
+               "Нужны Windows, iPhone или Android, а не только Mac.",
+               "Нужен бот, который заходит во встречу сам по календарю, даже если вы не за компьютером.",
+               "Нужны сертификаты безопасности для компании: заявлен SOC 2 Type 2."],
+    better_en=["You work in a team: shared recordings, Salesforce and HubSpot, Zapier, business plans.",
+               "You need Windows, iPhone or Android, not only Mac.",
+               "You want a bot that joins a meeting from your calendar even when you are away from the computer.",
+               "Your company needs security certifications: SOC 2 Type 2 is listed."],
+    heardly_ru=["Звук не должен уходить на чужие серверы: у Heardly распознавание целиком на вашем Mac, а у Otter — облако.",
+                "Нужна диктовка в любое приложение, звонок без бота и файлы в одной программе.",
+                "Нужны русский язык, оплата в рублях и поддержка на русском.",
+                "Нужна бесплатная версия без потолка в 30 минут на разговор: в Heardly диктовка без лимита, а лимит 40 минут звонков и 40 минут файлов считается в месяц."],
+    heardly_en=["Audio must not leave for someone else’s servers: Heardly recognises entirely on your Mac, while Otter is cloud-based.",
+                "You want dictation into any app, calls without a bot and files in one program.",
+                "You need Russian, rouble billing and support in Russian.",
+                "You want a free version without a 30-minute cap per conversation: Heardly dictation is unlimited, and the 40 minutes of calls and 40 minutes of files are counted per month."],
+    sources=[("https://otter.ai/pricing", "Pricing"), ("https://otter.ai/privacy-security", "Privacy &amp; security"),
+             ("https://otter.ai/privacy-policy", "Privacy policy"),
+             ("https://help.otter.ai/hc/en-us/articles/35973988280215-Otter-Desktop-App-Mac-Windows", "Desktop app"),
+             ("https://help.otter.ai/hc/en-us/articles/4425393298327-Otter-Notetaker-Overview", "Notetaker"),
+             ("https://help.otter.ai/hc/en-us/articles/360047733574-Import-an-audio-or-video-file", "Import files"),
+             ("https://help.otter.ai/hc/en-us/articles/26660468516631-Transcribe-conversations-in-different-languages-with-Otter", "Languages"),
+             ("https://help.otter.ai/hc/en-us/articles/23346776714903-Cancel-an-Otter-subscription", "Cancel"),
+             ("https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server", "MCP")],
+)
+
+COMP["fireflies"] = dict(
+    name="Fireflies.ai", slug="fireflies", url="https://fireflies.ai/", checked=("12 декабря 2026", "12 December 2026"),
+    title_ru="Heardly и Fireflies.ai: сравнение для Mac", title_en="Heardly vs Fireflies.ai: a comparison for Mac",
+    desc_ru="Чем отличаются Heardly и Fireflies.ai: бот или запись без бота, где хранятся данные, русский язык, файлы, цены. По официальным сайтам, сверено 12.12.2026.",
+    desc_en="How Heardly and Fireflies.ai differ: bot or no bot, where data is stored, Russian, files, prices. From the official sites, checked 12 December 2026.",
+    lede_ru="Fireflies.ai — облачный сервис для записи и разбора встреч: бот Fireflies Notetaker заходит в звонок, а записи, сводки и интеграции лежат в аккаунте. Heardly держит всё на вашем Mac и в звонок не заходит. Ниже таблица, а после неё: кому что подходит.",
+    lede_en="Fireflies.ai is a cloud service for recording and reviewing meetings: the Fireflies Notetaker bot joins the call, and recordings, summaries and integrations live in your account. Heardly keeps everything on your Mac and does not join the call. A table first, then who each one suits.",
+    cells={
+        "platforms": bi("Веб, расширение для Chrome, приложения для Android и iOS, десктоп-приложение для Mac и Windows.",
+                        "Web, a Chrome extension, Android and iOS apps, a desktop app for Mac and Windows."),
+        "processing": bi("Облако: по умолчанию данные хранятся и обрабатываются в США (AWS и GCP); приватное хранилище на своём S3 — в Enterprise. Заявляют, что на данных клиентов модели не обучаются, а ИИ-поставщикам это запрещено договором.",
+                         "Cloud: by default data is stored and processed in the US (AWS and GCP); private storage on your own S3 is Enterprise. They state that models are not trained on customer data and AI vendors are barred from it by contract."),
+        "russian": bi("Да: официальный список из 100+ языков включает русский; есть автоопределение языка.",
+                      "Yes: the official list of 100+ languages includes Russian, and there is language auto-detection."),
+        "dictation": bi("Диктовки в любое приложение среди проверенных страниц не нашли.",
+                        "We found no dictation into any app on the pages we checked."),
+        "calls": bi("Два способа: бот Fireflies Notetaker заходит в Zoom, Meet и Teams по приглашению или по календарю и виден в списке участников; либо десктоп-приложение для Mac и Windows записывает без бота (кнопка «Take Notes»). Расширение для Chrome без бота работает только в Google Meet и пишет только звук.",
+                    "Two ways: the Fireflies Notetaker bot joins Zoom, Meet and Teams by invitation or from your calendar and shows in the participant list; or the Mac and Windows desktop app records without a bot (a “Take Notes” button). The Chrome extension without a bot works only in Google Meet and records audio only."),
+        "files": bi("Да: аудио MP3, M4A, WAV, видео MP4, WEBM. По справке видео до 100 MB в Free и до 2 GB в платных, аудио до 500 MB, до 150 минут на файл.",
+                    "Yes: audio MP3, M4A, WAV, video MP4, WEBM. Per the help center, video up to 100 MB on Free and 2 GB on paid plans, audio up to 500 MB, up to 150 minutes per file."),
+        "speakers": bi("Для загруженных файлов — общие метки «Speaker 1, 2…» с ручным переименованием; имена определяются, когда в звонке бот или расширение.",
+                       "For uploaded files, generic “Speaker 1, 2…” labels you can rename by hand; names are detected when a bot or the extension is in the call."),
+        "export": bi("Транскрипт: PDF, DOCX, SRT, CSV, JSON, MD; сводки: DOCX, PDF, JSON, MD; аудио MP3, видео MP4. Скачивание — с тарифа Pro. Больше 240 интеграций.",
+                     "Transcript: PDF, DOCX, SRT, CSV, JSON, MD; summaries: DOCX, PDF, JSON, MD; audio MP3, video MP4. Downloads start from Pro. More than 240 integrations."),
+        "cli": bi("GraphQL API на всех тарифах и официальный MCP-сервер с коннекторами для ChatGPT и Claude.",
+                  "A GraphQL API on every plan and an official MCP server with connectors for ChatGPT and Claude."),
+        "price": bi("Free — бесплатно (хранилище 400 минут на команду). Pro — $10 за место в месяц при оплате за год, Business — $19, Enterprise — $39 (только годовая оплата). Цены в долларах.",
+                    "Free costs nothing (400 minutes of storage per team). Pro is $10 per seat a month billed yearly, Business $19, Enterprise $39 (annual billing only). Prices are in US dollars."),
+        "pay": bi("Оплата через Stripe, карты Visa, Mastercard, American Express, Discover. Про доступность и оплату из России на официальных страницах не указано.",
+                  "Payment goes through Stripe with Visa, Mastercard, American Express and Discover. Availability and payment from Russia are not mentioned on the official pages."),
+        "refund": bi("Месячная подписка: полный возврат в первые 7 дней при не более чем 3 встречах, дальше пропорциональный. Годовая: полный возврат в первые 7 дней при не более чем 20 встречах, пропорционального нет. ИИ-кредиты не возвращаются.",
+                     "Monthly plan: a full refund within 7 days with at most 3 meetings, then pro-rated. Annual plan: a full refund within 7 days with at most 20 meetings, no pro-rating. AI credits are not refunded."),
+    },
+    better_ru=["Вы работаете в команде и хотите сводки, общий архив встреч и больше 240 интеграций.",
+               "Нужны Windows, iPhone или Android, а не только Mac.",
+               "Нужен бот, который сам заходит во встречу по календарю.",
+               "Нужны сертификаты для компании: заявлены SOC 2 Type II и ISO 42001, в Enterprise — HIPAA с BAA."],
+    better_en=["You work in a team and want summaries, a shared meeting archive and 240+ integrations.",
+               "You need Windows, iPhone or Android, not only Mac.",
+               "You want a bot that joins meetings from your calendar by itself.",
+               "Your company needs certifications: SOC 2 Type II and ISO 42001 are listed, and Enterprise offers HIPAA with a BAA."],
+    heardly_ru=["Звук и текст должны остаться на вашем Mac: у Heardly нет облака, а у Fireflies данные по умолчанию хранятся в США.",
+                "Нужны диктовка в любое приложение, звонок без бота и файлы в одной программе.",
+                "Хотите разовую оплату без автопродления и рублёвые платежи.",
+                "Нужны русский язык и поддержка на русском."],
+    heardly_en=["Audio and text must stay on your Mac: Heardly has no cloud, while Fireflies stores data in the US by default.",
+                "You want dictation into any app, calls without a bot and files in one program.",
+                "You want a one-time payment with no auto-renewal and rouble billing.",
+                "You need Russian and support in Russian."],
+    sources=[("https://fireflies.ai/pricing", "Pricing"), ("https://fireflies.ai/desktop", "Desktop app"), ("https://fireflies.ai/integrations", "Integrations"),
+             ("https://guide.fireflies.ai/articles/9554534786-how-fireflies-joins-and-records-your-meetings-faqs", "How Fireflies joins meetings"),
+             ("https://guide.fireflies.ai/articles/6666374717-how-to-record-meetings-without-a-bot-on-the-fireflies-desktop-app", "Recording without a bot"),
+             ("https://guide.fireflies.ai/articles/9596505232-learn-about-data-storage-and-transfer", "Data storage"),
+             ("https://guide.fireflies.ai/articles/2973706448-learn-about-fireflies-supported-languages", "Languages"),
+             ("https://guide.fireflies.ai/articles/3893959957-how-to-upload-and-transcribe-audio-or-video-files-in-fireflies", "Upload files"),
+             ("https://guide.fireflies.ai/articles/8731544498-fireflies-refund-policy", "Refund policy"),
+             ("https://guide.fireflies.ai/articles/9554534786-how-fireflies-joins-and-records-your-meetings-faqs", "Notification"),
+             ("https://trust.fireflies.ai/", "Trust center")],
+)
+
 HEAD = """<!doctype html>
 <html lang="ru" data-lang="ru">
 <head>
@@ -285,6 +403,7 @@ FOOT = """
     <span>© 2026 Heardly</span>
     <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
     <a href="./"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
+    <a href="../guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
     <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
     <a href="../legal/"><span lang="ru">Оферта</span><span lang="en">Terms</span></a>
   </div>
@@ -313,8 +432,8 @@ def page(c):
     <div class="d-eyebrow">{bi("Сравнения", "Compare")}</div>
     <h1>{bi(esc(c["title_ru"]), esc(c["title_en"]))}</h1>
     <p class="d-lede">{bi(esc(c["lede_ru"]), esc(c["lede_en"]))}</p>
-    <p class="d-small">{bi(f"Данные о {n} взяты с его официальных страниц и сверены {CHECKED_RU}. Цены и функции меняются: проверьте на сайте продукта перед покупкой.",
-                           f"The facts about {n} come from its official pages and were checked on {CHECKED_EN}. Prices and features change: confirm on the product’s site before buying.")}</p>
+    <p class="d-small">{bi(f"Данные о {n} взяты с его официальных страниц и сверены {c.get('checked', (CHECKED_RU, CHECKED_EN))[0]}. Цены и функции меняются: проверьте на сайте продукта перед покупкой.",
+                           f"The facts about {n} come from its official pages and were checked on {c.get('checked', (CHECKED_RU, CHECKED_EN))[1]}. Prices and features change: confirm on the product’s site before buying.")}</p>
 
     <h2 id="table">{bi("Сравнение по пунктам", "Side by side")}</h2>
     <table class="ref">
@@ -350,14 +469,16 @@ def page(c):
 
 def hub():
     t_ru, t_en = "Сравнения Heardly с другими приложениями", "Heardly compared with other apps"
-    d_ru = "Heardly в сравнении с MacWhisper, Superwhisper и Wispr Flow: платформы, где обрабатывается звук, русский язык, цены. Только данные с официальных сайтов."
-    d_en = "Heardly compared with MacWhisper, Superwhisper and Wispr Flow: platforms, where audio is processed, Russian, prices. Official-site data only."
+    d_ru = "Heardly в сравнении с MacWhisper, Superwhisper, Wispr Flow, Otter.ai и Fireflies.ai: платформы, где обрабатывается звук, русский язык, цены. Только данные с официальных сайтов."
+    d_en = "Heardly compared with MacWhisper, Superwhisper, Wispr Flow, Otter.ai and Fireflies.ai: platforms, where audio is processed, Russian, prices. Official-site data only."
     head = HEAD.format(title_ru=t_ru, title_en=t_en, desc_ru=esc(d_ru), desc_en=esc(d_en), canon="", base=BASE, dl=DL,
                        ld=seo_ld.block(seo_ld.breadcrumbs([("Главная", "Home", "/"), ("Сравнения", "Compare", "/vs/")])))
     cards = ""
     blurbs = {
         "macwhisper": ("Файлы, модели на выбор, разовая оплата.", "Files, a choice of models, a one-time price."),
         "superwhisper": ("Диктовка на всех платформах, режимы ИИ, локально и в облаке.", "Dictation on every platform, AI modes, local and cloud."),
+        "otter": ("Облачные встречи с ботом, команды, Windows и телефоны.", "Cloud meetings with a bot, teams, Windows and phones."),
+        "fireflies": ("Облачные записи и сводки встреч, 240+ интеграций.", "Cloud meeting recordings and summaries, 240+ integrations."),
         "wispr-flow": ("Облачная диктовка с автоправкой и записи встреч.", "Cloud dictation with auto clean-up and meeting notes."),
     }
     for k, c in COMP.items():
@@ -368,14 +489,14 @@ def hub():
   <main class="d-main vs-main">
     <div class="d-eyebrow">{bi("Сравнения", "Compare")}</div>
     <h1>{bi(t_ru, t_en)}</h1>
-    <p class="d-lede">{bi("Выбирать диктовку и расшифровку на Mac непросто: приложения похожи, а различаются местом обработки звука, языками, ценой и платформами. Здесь Heardly сравнивается с тремя самыми известными, по пунктам и без «победителя».",
-                           "Choosing dictation and transcription for Mac is hard: the apps look alike but differ in where audio is processed, languages, price and platforms. Here Heardly is compared with three well-known ones, point by point and without declaring a winner.")}</p>
+    <p class="d-lede">{bi("Выбирать диктовку и расшифровку на Mac непросто: приложения похожи, а различаются местом обработки звука, языками, ценой и платформами. Здесь Heardly сравнивается с пятью известными приложениями, по пунктам и без «победителя».",
+                           "Choosing dictation and transcription for Mac is hard: the apps look alike but differ in where audio is processed, languages, price and platforms. Here Heardly is compared with five well-known ones, point by point and without declaring a winner.")}</p>
     <div class="vs-cards">{cards}</div>
     <h2 id="method">{bi("Как мы сравниваем", "How we compare")}</h2>
     <ul>
       <li>{bi("Факты о других приложениях берём только с их официальных сайтов и документации; ссылки на источники лежат на каждой странице.", "Facts about other apps come only from their official sites and documentation; source links are on every page.")}</li>
       <li>{bi("Если что-то на их сайте не указано, так и пишем, и ничего не додумываем.", "If something is not stated on their site we say so and do not guess.")}</li>
-      <li>{bi(f"Дата сверки — {CHECKED_RU}. Цены и функции меняются, поэтому перед покупкой проверьте их на сайте продукта.", f"Checked on {CHECKED_EN}. Prices and features change, so confirm them on the product’s site before buying.")}</li>
+      <li>{bi(f"Дата сверки — {CHECKED_RU} (Otter.ai и Fireflies.ai — 12 декабря 2026). Цены и функции меняются, поэтому перед покупкой проверьте их на сайте продукта.", f"Checked on {CHECKED_EN} (Otter.ai and Fireflies.ai — 12 December 2026). Prices and features change, so confirm them on the product’s site before buying.")}</li>
       <li>{bi("Скорость и точность распознавания не сравниваем: общих проверяемых измерений на русском для этих приложений нет.", "We do not compare recognition speed or accuracy: there are no shared, verifiable measurements for Russian across these apps.")}</li>
     </ul>
     <p class="d-small">{bi('Нашли неточность? Напишите на <a href="mailto:support@kekoborn.ru">support@kekoborn.ru</a>, исправим.', 'Found an inaccuracy? Write to <a href="mailto:support@kekoborn.ru">support@kekoborn.ru</a> and we will fix it.')}</p>

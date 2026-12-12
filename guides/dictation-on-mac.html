@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Dictation on Mac: built-in vs apps — Heardly">Диктовка на Mac: встроенная и приложения — Heardly</title>
+<meta name="description" content="Как включить диктовку на Mac, что умеет встроенная, где у неё пределы (русский, пунктуация, офлайн) и когда нужно отдельное приложение. По страницам Apple, сверено 12.12.2026." data-en="How to turn on dictation on a Mac, what the built-in one does, where it stops (Russian, punctuation, offline) and when a separate app is worth it. From Apple’s pages, checked 12 December 2026.">
+<link rel="canonical" href="https://heardly.pro/guides/dictation-on-mac.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heardly">
+<meta property="og:title" content="Диктовка на Mac: встроенная и приложения — Heardly" data-en="Dictation on Mac: built-in vs apps — Heardly">
+<meta property="og:description" content="Как включить диктовку на Mac, что умеет встроенная, где у неё пределы (русский, пунктуация, офлайн) и когда нужно отдельное приложение. По страницам Apple, сверено 12.12.2026." data-en="How to turn on dictation on a Mac, what the built-in one does, where it stops (Russian, punctuation, offline) and when a separate app is worth it. From Apple’s pages, checked 12 December 2026.">
+<meta property="og:url" content="https://heardly.pro/guides/dictation-on-mac.html">
+<meta property="og:image" content="https://heardly.pro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home|||Главная",
+   "item": "loc:/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Guides|||Гайды",
+   "item": "loc:/guides/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Dictation on Mac: built-in vs apps|||Диктовка на Mac: встроенная и приложения",
+   "item": "loc:/guides/dictation-on-mac.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Dictation on Mac: built-in vs apps|||Диктовка на Mac: встроенная и приложения",
+ "description": "How to turn on dictation on a Mac, what the built-in one does, where it stops (Russian, punctuation, offline) and when a separate app is worth it. From Apple’s pages, checked 12 December 2026.|||Как включить диктовку на Mac, что умеет встроенная, где у неё пределы (русский, пунктуация, офлайн) и когда нужно отдельное приложение. По страницам Apple, сверено 12.12.2026.",
+ "mainEntityOfPage": "loc:/guides/dictation-on-mac.html",
+ "inLanguage": [
+  "ru",
+  "en"
+ ],
+ "author": {
+  "@type": "Organization",
+  "name": "Heardly",
+  "url": "https://heardly.pro/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Heardly",
+  "url": "https://heardly.pro/"
+ }
+}
+</script>
+<style>
+.vs-main { max-width: 980px; margin: 0 auto; }
+.vs-main .ref { max-width: 980px; }
+.vs-main .ref td:first-child { white-space: normal; width: 17%; }
+.vs-main .ref td:nth-child(2), .vs-main .ref td:nth-child(3) { width: 41.5%; }
+.vs-main .ref th:nth-child(2), .vs-main .ref td:nth-child(2) { background: rgba(94,106,210,.045); }
+.vs-main .ref td { font-size: 14.5px; }
+.vs-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 28px; max-width: 980px; }
+.vs-card { display: block; padding: 22px; border-radius: 16px; background: var(--bg-2); box-shadow: 0 0 0 1px var(--line) inset; text-decoration: none; transition: box-shadow .25s, transform .25s; }
+.vs-card:hover { box-shadow: 0 0 0 1px var(--line-2) inset; transform: translateY(-2px); }
+.vs-card b { display: block; font-size: 19px; letter-spacing: -.02em; } .vs-card p { margin-top: 8px; font-size: 14.5px; color: var(--t2); }
+.vs-src { font-size: 13.5px; color: var(--t3); } .vs-src a { margin-right: 10px; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Гайды</span><span lang="en">Guides</span></span></a>
+    <div class="d-nav-r">
+      <a class="d-navlink" href="../use-cases/"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a class="d-navlink" href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell" style="display:block">
+  <main class="d-main vs-main">
+    <div class="d-eyebrow"><span lang="ru">Гайды</span><span lang="en">Guides</span></div>
+    <h1><span lang="ru">Диктовка на Mac: встроенная и приложения</span><span lang="en">Dictation on Mac: built-in vs apps</span></h1>
+    <p class="d-lede"><span lang="ru">На Mac диктовка есть из коробки. Ниже: как её включить, что она умеет, чего не умеет и в каком случае стоит взять отдельное приложение. Данные о встроенной диктовке — со страниц Apple для macOS 27 и более ранних версий.</span><span lang="en">A Mac has dictation out of the box. Below: how to turn it on, what it does, what it does not, and when a separate app is worth it. The facts about built-in dictation come from Apple’s pages for macOS 27 and earlier versions.</span></p>
+    <p class="d-small"><span lang="ru">Сверено 12 декабря 2026. Версии и правила меняются: проверьте по ссылкам в конце.</span><span lang="en">Checked 12 December 2026. Versions and rules change: confirm via the links at the end.</span></p>
+    <h2 id="enable"><span lang="ru">Как включить встроенную диктовку</span><span lang="en">How to turn on built-in dictation</span></h2><ol><li><span lang="ru">Откройте «Системные настройки» → «Клавиатура» → «Диктовка» и включите её (кнопка Enable).</span><span lang="en">Open System Settings → Keyboard → Dictation and switch it on (the Enable button).</span></li><li><span lang="ru">Выберите способ запуска: клавиша с микрофоном (есть не на всех Mac), своё сочетание клавиш в меню Shortcut или пункт «Правка» → «Начать диктовку».</span><span lang="en">Choose how to start it: the Microphone key (not every Mac has one), your own shortcut in the Shortcut menu, or Edit → Start Dictation.</span></li><li><span lang="ru">Поставьте курсор в текстовое поле и говорите. Остановить можно той же клавишей. Если держать клавишу микрофона, вместо диктовки вызывается Siri.</span><span lang="en">Put the cursor in a text field and speak. The same key stops it. Holding the Microphone key calls Siri instead of dictation.</span></li></ol><p><span lang="ru">Сочетание клавиш по умолчанию на проверенных страницах Apple не названо: там описан только выбор в меню Shortcut, в примерах — двойное нажатие Fn и Option-Z.</span><span lang="en">Apple’s pages we checked do not name a default shortcut: they only describe choosing one in the Shortcut menu, with a double press of Fn and Option-Z as examples.</span></p><h2 id="what"><span lang="ru">Что умеет встроенная диктовка</span><span lang="en">What built-in dictation does</span></h2><ul><li><span lang="ru">Лимита по длине нет: Apple пишет, что диктовать можно любое время без тайм-аута. Остановка наступает после 30 секунд без речи.</span><span lang="en">No length limit: Apple says you can dictate for any length without a timeout. It stops after 30 seconds without speech.</span></li><li><span lang="ru">Знаки препинания и форматирование голосом: «comma», «period», «question mark», «new line», «new paragraph», «caps on», «all caps» и другие. Список команд на странице Apple английский, русских аналогов там нет.</span><span lang="en">Punctuation and formatting by voice: “comma”, “period”, “question mark”, “new line”, “new paragraph”, “caps on”, “all caps” and more. Apple’s command list is in English, with no Russian equivalents on the page.</span></li><li><span lang="ru">Русский язык есть в списке языков диктовки и в списке языков с обработкой на устройстве. Добавить язык можно в «Клавиатура» → «Диктовка».</span><span lang="en">Russian is on the dictation language list and on the list of on-device languages. You add a language under Keyboard → Dictation.</span></li><li><span lang="ru">Автоматической пунктуации для русского в списке Apple нет (есть для английского, немецкого, французского, испанского и ряда других).</span><span lang="en">Automatic punctuation for Russian is not on Apple’s list (it is there for English, German, French, Spanish and several others).</span></li></ul><h2 id="offline"><span lang="ru">Работает ли без интернета и куда уходит звук</span><span lang="en">Offline use and where the audio goes</span></h2><p><span lang="ru">В macOS 14 Apple писала прямо: на Mac с чипом Apple запросы диктовки обрабатываются на устройстве для поддерживаемых языков, интернет не нужен; на Mac с Intel или для языка без обработки на устройстве звук отправляется в Apple. В macOS 27 это правило убрано: теперь сказано, что интернет может понадобиться, а способ обработки показан в настройках клавиатуры под пунктом «Диктовка». Для обработки на устройстве нужно скачать речевые модели.</span><span lang="en">In macOS 14 Apple said it plainly: on a Mac with Apple silicon dictation requests are processed on the device for supported languages and no internet is needed; on an Intel Mac or for a language without on-device processing the audio goes to Apple. macOS 27 drops that rule: it now says you may need an internet connection, and the processing mode is shown in Keyboard settings under Dictation. On-device processing requires downloading speech models.</span></p><p><span lang="ru">Если обработка идёт на серверах, звук, по словам Apple, не хранится, пока вы не включили «Улучшать Siri и диктовку». Если включили, Apple хранит аудио и транскрипты, а образцы просматривают её сотрудники. Отключить сбор можно в «Конфиденциальность и безопасность» → «Аналитика и улучшения».</span><span lang="en">When processing happens on servers, Apple says the audio is not stored unless you turned on “Improve Siri &amp; Dictation”. If you did, Apple keeps audio and transcripts, and samples are reviewed by Apple employees. You can switch the collection off under Privacy &amp; Security → Analytics &amp; Improvements.</span></p><h2 id="ai"><span lang="ru">Диктовка с Apple Intelligence</span><span lang="en">Dictation with Apple Intelligence</span></h2><p><span lang="ru">В macOS 27 есть улучшенная диктовка: модель на устройстве исправляет орфографию, пунктуацию и регистр. Пока только на английском и только на Mac с чипом M3 или новее и памятью не меньше 12 ГБ.</span><span lang="en">macOS 27 has an enhanced dictation: an on-device model fixes spelling, punctuation and capitalisation. For now it is English only and only on a Mac with an M3 or later and at least 12 GB of memory.</span></p><h2 id="not"><span lang="ru">Чего встроенная диктовка не делает</span><span lang="en">What built-in dictation does not do</span></h2><ul><li><span lang="ru">Не расшифровывает готовые файлы и звонки. Для звука на Mac у Apple есть «Живые субтитры» (Live Captions): они работают на устройстве и могут расшифровывать звук Mac или микрофон, но русского в их списке нет, а о сохранении текста на странице Apple ничего не сказано.</span><span lang="en">It does not transcribe finished files or calls. For Mac audio Apple has Live Captions: they run on the device and can caption Mac audio or the microphone, but Russian is not on their list and Apple’s page says nothing about saving the text.</span></li><li><span lang="ru">Расшифровка записи в «Заметках» и «Диктофоне» есть, но в списке языков «Заметок» русского нет, а для «Диктофона» список языков на странице не указан.</span><span lang="en">Notes and Voice Memos can transcribe a recording, but Russian is not on the Notes language list, and the Voice Memos page gives no language list.</span></li><li><span lang="ru">Пока включено «Управление голосом» (Voice Control), обычная диктовка недоступна.</span><span lang="en">While Voice Control is on, regular dictation is unavailable.</span></li></ul><h2 id="compare"><span lang="ru">Встроенная и Heardly</span><span lang="en">Built-in vs Heardly</span></h2><table class="ref"><thead><tr><th><span lang="ru"></span><span lang="en"></span></th><th><span lang="ru">macOS (встроенная)</span><span lang="en">macOS (built-in)</span></th><th>Heardly</th></tr></thead><tbody><tr><td><span lang="ru">Русский</span><span lang="en">Russian</span></td><td><span lang="ru">Есть, без автопунктуации</span><span lang="en">Yes, no auto-punctuation</span></td><td><span lang="ru">Русский и ещё 24 языка, знаки препинания модель ставит сама</span><span lang="en">Russian plus 24 languages, the model adds punctuation itself</span></td></tr><tr><td><span lang="ru">Без интернета</span><span lang="en">Offline</span></td><td><span lang="ru">Зависит от версии macOS и языка; в macOS 27 способ обработки смотрите в настройках</span><span lang="en">Depends on the macOS version and language; in macOS 27 check the mode in settings</span></td><td><span lang="ru">После загрузки модели (~600 МБ) да, распознавание целиком на Mac</span><span lang="en">Yes once the model (~600 MB) is downloaded; recognition is entirely on the Mac</span></td></tr><tr><td><span lang="ru">Лимит диктовки</span><span lang="en">Dictation limit</span></td><td><span lang="ru">Нет</span><span lang="en">None</span></td><td><span lang="ru">Нет, в том числе в бесплатной версии</span><span lang="en">None, free version included</span></td></tr><tr><td><span lang="ru">Файлы</span><span lang="en">Files</span></td><td><span lang="ru">Не подтверждено на страницах Apple</span><span lang="en">Not confirmed on Apple’s pages</span></td><td><span lang="ru">Да: MP3, M4A, WAV, AIFF, MP4, MOV; 40 минут в месяц бесплатно</span><span lang="en">Yes: MP3, M4A, WAV, AIFF, MP4, MOV; 40 minutes a month free</span></td></tr><tr><td><span lang="ru">Звонки</span><span lang="en">Calls</span></td><td><span lang="ru">Нет сохранения текста (Live Captions)</span><span lang="en">No text saving (Live Captions)</span></td><td><span lang="ru">Микрофон и звук приложений, без бота; 40 минут в месяц бесплатно</span><span lang="en">Microphone and app audio, no bot; 40 minutes a month free</span></td></tr><tr><td><span lang="ru">Цена</span><span lang="en">Price</span></td><td><span lang="ru">Входит в macOS</span><span lang="en">Included with macOS</span></td><td><span lang="ru">Бесплатная версия; Pro 499 ₽ в месяц или 3 990 ₽ в год в России, $9.99 или $79.99 в других странах</span><span lang="en">Free version; Pro 499 ₽ a month or 3,990 ₽ a year in Russia, $9.99 or $79.99 elsewhere</span></td></tr></tbody></table><h2 id="choose"><span lang="ru">Что выбрать</span><span lang="en">Which to choose</span></h2><p><span lang="ru">Встроенной диктовки хватает, если вы пишете понемногу, в основном по-английски, и вас не смущает ручная расстановка знаков препинания. Отдельное приложение нужно, если вы диктуете по-русски и хотите готовый текст с пунктуацией, если нужны файлы и звонки в той же программе или если важно, чтобы звук не уходил в сеть.</span><span lang="en">Built-in dictation is enough if you write a little, mostly in English, and do not mind placing punctuation yourself. A separate app is worth it if you dictate in Russian and want finished text with punctuation, if you need files and calls in the same program, or if it matters that audio stays off the network.</span></p><p><span lang="ru">Как это устроено в Heardly: <a href="../docs/dictation.html">Диктовка в любое приложение</a>, <a href="../docs/model.html">Модель и языки</a>, <a href="../docs/privacy.html">Что уходит в интернет</a>.</span><span lang="en">How it works in Heardly: <a href="../docs/dictation.html">Dictation into any app</a>, <a href="../docs/model.html">Model and languages</a>, <a href="../docs/privacy.html">What leaves your Mac</a>.</span></p><h2 id="try"><span lang="ru">Попробовать Heardly</span><span lang="en">Try Heardly</span></h2><p><span lang="ru">Первые 14 дней открыты все функции Pro, карта не нужна. Дальше остаётся бесплатная версия: диктовка без лимита, 40 минут звонков и 40 минут файлов в месяц.</span><span lang="en">All Pro features are open for the first 14 days, no card needed. After that the free version stays: unlimited dictation, 40 minutes of calls and 40 minutes of files a month.</span></p><p><a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать для Mac</span><span lang="en">Download for Mac</span></a></p><h2 id="sources"><span lang="ru">Источники</span><span lang="en">Sources</span></h2><p class="vs-src"><a href="https://support.apple.com/en-gb/guide/mac-help/mh40584/27/mac/27" rel="noopener" target="_blank">Dictation (macOS 27)</a> <a href="https://support.apple.com/en-bw/guide/mac-help/mchlc480652b/14.0/mac/14.0" rel="noopener" target="_blank">Dictation (macOS 14)</a> <a href="https://support.apple.com/en-gb/guide/mac-help/mchlc480652b/27/mac/27" rel="noopener" target="_blank">Dictation commands</a> <a href="https://www.apple.com/macos/feature-availability/" rel="noopener" target="_blank">Feature availability</a> <a href="https://support.apple.com/en-gb/guide/mac-help/mchldd11f4fd/15.0/mac/15.0" rel="noopener" target="_blank">Live Captions</a> <a href="https://support.apple.com/en-gb/guide/notes/apdb5106e334/mac" rel="noopener" target="_blank">Notes</a> <a href="https://support.apple.com/en-gb/guide/voice-memos/vm4a03609f0d/mac" rel="noopener" target="_blank">Voice Memos</a> <a href="https://apple.com/legal/privacy/data/en/ask-siri-dictation/" rel="noopener" target="_blank">Ask Siri &amp; Dictation privacy</a></p>
+  </main>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="./"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
+    <a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
+    <a href="../guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../legal/"><span lang="ru">Оферта</span><span lang="en">Terms</span></a>
+  </div>
+</footer>
+</body>
+</html>

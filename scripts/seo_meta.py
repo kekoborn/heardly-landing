@@ -8,7 +8,9 @@ H1 и лид на странице остаются прежними (их чи�
 """
 
 DOCS = {
-    "dictation": ("Как диктовать на Mac в любое приложение", "How to dictate on Mac into any app", None, None),
+    "dictation": ("Диктовка на Mac в любое приложение", "Dictation on Mac into any app",
+                  "Горячая клавиша, голос, текст в любом приложении на Mac. Распознавание на вашем компьютере, русский и ещё 24 языка, без интернета. Бесплатно без лимита.",
+                  "Hotkey, voice, text in any app on your Mac. Recognition on your computer, Russian plus 24 languages, works offline. Free with no limit."),
     "export": ("Экспорт расшифровок: TXT, SRT, DOCX, PDF", "Export transcripts: TXT, SRT, DOCX, PDF", None, None),
     "history": ("История диктовок, звонков и файлов", "History of dictations, calls and files", None, None),
     "stats": ("Статистика диктовки: слова и сэкономленное время", "Dictation stats: words and time saved", None, None),
@@ -27,9 +29,12 @@ DOCS = {
     "live-telemost": (None, None,
                       "Heardly расшифровывает звонок в Телемосте на Mac: голос с микрофона, собеседников из звука приложения. В саму встречу никто не подключается.",
                       "Heardly transcribes a Telemost call on Mac: your voice from the mic, others from the app’s audio. Nothing joins the meeting."),
-    "files": (None, None,
-              "Готовую запись — звонок, интервью, вебинар, голосовое — можно отдать Heardly файлом. Расшифровка появится в Истории, в разделе «Файлы».",
-              "Hand Heardly an existing recording — a call, an interview, a webinar, a voice message. The transcript appears in History, under “Files”."),
+    "live": ("Расшифровка звонка на Mac без бота", "Transcribe a call on Mac with no bot",
+             "Heardly слушает микрофон и звук приложения: расшифровка звонка в Zoom, Meet, Телемосте, Telegram и Teams без бота, на вашем Mac, без отправки звука в сеть.",
+             "Heardly listens to your mic and app audio: transcribe a call in Zoom, Meet, Telemost, Telegram or Teams with no bot, on your Mac, with no audio sent anywhere."),
+    "files": ("Расшифровка аудио и видео в текст на Mac", "Transcribe audio and video to text on Mac",
+              "Перетащите аудио или видео в Heardly: текст с таймкодами на вашем Mac, без интернета. Субтитры SRT бесплатно, 40 минут файлов в месяц в бесплатной версии.",
+              "Drop audio or video into Heardly: text with timestamps on your Mac, offline. SRT subtitles are free, 40 minutes of files a month in the free version."),
     "folder": (None, None,
                "Каждая расшифровка Heardly — текстовый файл в обычной папке: её можно открыть, перенести в облако или поставить на резервное копирование.",
                "Every Heardly transcript is a text file in an ordinary folder: open it, move it to a cloud drive or put it under backup."),

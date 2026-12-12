@@ -28,7 +28,7 @@ BASE = "https://heardly.pro"
 TODAY = "2026-12-11"
 
 # Страницы, у которых есть пара RU/EN, собираемая из одного файла.
-I18N_DIRS = ["docs", "use-cases", "vs"]
+I18N_DIRS = ["docs", "use-cases", "vs", "guides"]
 I18N_FILES = ["index.html"]
 # Страницы с готовой отдельной EN-версией (/x/ и /x/en/): на них ведут ссылки с EN-страниц.
 LEGAL = {"/legal/": "/legal/en/", "/privacy/": "/privacy/en/", "/consent/": "/consent/en/", "/cookies/": "/cookies/en/"}
@@ -321,7 +321,7 @@ def main():
         for u in (ru_u, en_u):
             x.append(f"  <url><loc>{BASE}{u}</loc>{alts}<lastmod>{lm}</lastmod></url>")
     for u, lm, rel in entries:
-        pr = "1.0" if u == "/" else "0.8" if u in ("/docs/", "/use-cases/", "/vs/") else "0.7" if rel.startswith(("use-cases", "vs")) else "0.6"
+        pr = "1.0" if u == "/" else "0.8" if u in ("/docs/", "/use-cases/", "/vs/", "/guides/") else "0.7" if rel.startswith(("use-cases", "vs", "guides")) else "0.6"
         pair(u, en_of(u), lm, pr)
     for ru_u, en_u in LEGAL.items():
         if ru_u == "/consent/":

@@ -12,7 +12,7 @@ English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/
 - Работает без интернета после одноразовой загрузки модели (около 600 МБ). / Works offline after a one-time ~600 MB model download.
 - Звонки: любые приложения (Zoom, Google Meet, Телемост, Telegram, Teams, Slack) — Heardly слушает микрофон и звук компьютера, бот в звонок не заходит. / Any call app; no bot joins.
 - Тарифы: бесплатно навсегда (диктовка без лимита, 40 мин звонков и 40 мин файлов в месяц, экспорт TXT и SRT); первые 14 дней открыты все функции Pro без карты. Pro: 499 ₽/мес или 3 990 ₽/год для России; $9.99/мес или $79.99/год для остальных стран. Платёж за выбранный период (месяц или год) вносится один раз, автоматического продления нет. / Free forever tier; 14-day full Pro trial, no card; Pro $9.99/month or $79.99/year outside Russia.
-- Pro: звонки и файлы без лимита, разделение по спикерам в файлах, экспорт (TXT, SRT, VTT, DOCX, PDF, Markdown, CSV, HTML), команда `heardly` для терминала, подключение к Claude и ChatGPT по MCP. / Pro adds unlimited calls and files, speaker separation for files, more export formats, the `heardly` CLI and MCP for Claude/ChatGPT.
+- Pro: звонки и файлы без лимита, разделение по спикерам в файлах (команда `heardly -s`), экспорт (TXT, SRT, VTT, DOCX, PDF, Markdown, CSV, HTML), команда `heardly` для терминала, подключение к Claude и ChatGPT по MCP. / Pro adds unlimited calls and files, speaker separation for files, more export formats, the `heardly` CLI and MCP for Claude/ChatGPT.
 - Скачать: [Heardly.dmg для Mac](https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg) / Download: [Heardly.dmg for Mac](https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg)
 
 ## Основное / Main pages
@@ -50,6 +50,21 @@ English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/
 ## Правовое / Legal
 - [Оферта, оплата и возврат](https://heardly.pro/legal/)
 - [Политика обработки персональных данных](https://heardly.pro/privacy/)
+
+## Сравнения / Comparisons
+Только факты с официальных сайтов, дата сверки на каждой странице. / Official-site facts only, with the check date on each page.
+- [Сравнения / Compare](https://heardly.pro/vs/)
+- [Heardly и MacWhisper](https://heardly.pro/vs/macwhisper.html)
+- [Heardly и Superwhisper](https://heardly.pro/vs/superwhisper.html)
+- [Heardly и Wispr Flow](https://heardly.pro/vs/wispr-flow.html)
+- [Heardly и Otter.ai](https://heardly.pro/vs/otter.html)
+- [Heardly и Fireflies.ai](https://heardly.pro/vs/fireflies.html)
+
+## Гайды / Guides
+- [Гайды / Guides](https://heardly.pro/guides/)
+- [Диктовка на Mac: встроенная и приложения](https://heardly.pro/guides/dictation-on-mac.html)
+- [Как записать звонок на Mac со звуком собеседника](https://heardly.pro/guides/record-call-mac-system-audio.html)
+- [Можно ли записывать и расшифровывать звонок: справка (не юридическая консультация)](https://heardly.pro/guides/can-you-record-a-call.html)
 
 ## Контакты / Contact
 support@kekoborn.ru

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<script src="../assets/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="How to record a call on Mac with the other person’s audio — Heardly">Как записать звонок на Mac со звуком собеседника — Heardly</title>
+<meta name="description" content="Почему QuickTime пишет только микрофон, какие есть способы записать системный звук на Mac: встроенные средства, BlackHole и Loopback, запись из приложения. По официальным источникам, сверено 12.12.2026." data-en="Why QuickTime records only the microphone, and the ways to capture system audio on a Mac: built-in tools, BlackHole and Loopback, recording from an app. From official sources, checked 12 December 2026.">
+<link rel="canonical" href="https://heardly.pro/guides/record-call-mac-system-audio.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Heardly">
+<meta property="og:title" content="Как записать звонок на Mac со звуком собеседника — Heardly" data-en="How to record a call on Mac with the other person’s audio — Heardly">
+<meta property="og:description" content="Почему QuickTime пишет только микрофон, какие есть способы записать системный звук на Mac: встроенные средства, BlackHole и Loopback, запись из приложения. По официальным источникам, сверено 12.12.2026." data-en="Why QuickTime records only the microphone, and the ways to capture system audio on a Mac: built-in tools, BlackHole and Loopback, recording from an app. From official sources, checked 12 December 2026.">
+<meta property="og:url" content="https://heardly.pro/guides/record-call-mac-system-audio.html">
+<meta property="og:image" content="https://heardly.pro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../docs/docs.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home|||Главная",
+   "item": "loc:/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Guides|||Гайды",
+   "item": "loc:/guides/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "How to record a call on Mac with the other person’s audio|||Как записать звонок на Mac со звуком собеседника",
+   "item": "loc:/guides/record-call-mac-system-audio.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "How to record a call on Mac with the other person’s audio|||Как записать звонок на Mac со звуком собеседника",
+ "description": "Why QuickTime records only the microphone, and the ways to capture system audio on a Mac: built-in tools, BlackHole and Loopback, recording from an app. From official sources, checked 12 December 2026.|||Почему QuickTime пишет только микрофон, какие есть способы записать системный звук на Mac: встроенные средства, BlackHole и Loopback, запись из приложения. По официальным источникам, сверено 12.12.2026.",
+ "mainEntityOfPage": "loc:/guides/record-call-mac-system-audio.html",
+ "inLanguage": [
+  "ru",
+  "en"
+ ],
+ "author": {
+  "@type": "Organization",
+  "name": "Heardly",
+  "url": "https://heardly.pro/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Heardly",
+  "url": "https://heardly.pro/"
+ }
+}
+</script>
+<style>
+.vs-main { max-width: 980px; margin: 0 auto; }
+.vs-main .ref { max-width: 980px; }
+.vs-main .ref td:first-child { white-space: normal; width: 17%; }
+.vs-main .ref td:nth-child(2), .vs-main .ref td:nth-child(3) { width: 41.5%; }
+.vs-main .ref th:nth-child(2), .vs-main .ref td:nth-child(2) { background: rgba(94,106,210,.045); }
+.vs-main .ref td { font-size: 14.5px; }
+.vs-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 28px; max-width: 980px; }
+.vs-card { display: block; padding: 22px; border-radius: 16px; background: var(--bg-2); box-shadow: 0 0 0 1px var(--line) inset; text-decoration: none; transition: box-shadow .25s, transform .25s; }
+.vs-card:hover { box-shadow: 0 0 0 1px var(--line-2) inset; transform: translateY(-2px); }
+.vs-card b { display: block; font-size: 19px; letter-spacing: -.02em; } .vs-card p { margin-top: 8px; font-size: 14.5px; color: var(--t2); }
+.vs-src { font-size: 13.5px; color: var(--t3); } .vs-src a { margin-right: 10px; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header class="d-header">
+  <div class="d-nav">
+    <a class="d-brand" href="../"><img src="../docs/img/logo.png" alt="" width="26" height="26">Heardly<span class="tag"><span lang="ru">Гайды</span><span lang="en">Guides</span></span></a>
+    <div class="d-nav-r">
+      <a class="d-navlink" href="../use-cases/"><span lang="ru">Сценарии</span><span lang="en">Use cases</span></a>
+      <a class="d-navlink" href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+      <a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать</span><span lang="en">Download</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="d-shell" style="display:block">
+  <main class="d-main vs-main">
+    <div class="d-eyebrow"><span lang="ru">Гайды</span><span lang="en">Guides</span></div>
+    <h1><span lang="ru">Как записать звонок на Mac со звуком собеседника</span><span lang="en">How to record a call on Mac with the other person’s audio</span></h1>
+    <p class="d-lede"><span lang="ru">Вашу сторону разговора записать просто: это микрофон. Сложность в голосе собеседника: он играет из динамиков, и Mac по умолчанию его не отдаёт. Ниже способы, от встроенных до специальных приложений, с оговорками.</span><span lang="en">Recording your side of a conversation is easy: it is the microphone. The hard part is the other person’s voice: it plays out of the speakers, and a Mac does not hand it over by default. Below are the options, from built-in to dedicated apps, with caveats.</span></p>
+    <p class="d-small"><span lang="ru">Сверено 12 декабря 2026. Версии и правила меняются: проверьте по ссылкам в конце.</span><span lang="en">Checked 12 December 2026. Versions and rules change: confirm via the links at the end.</span></p>
+    <h2 id="problem"><span lang="ru">Почему обычная запись не берёт собеседника</span><span lang="en">Why a plain recording misses the other person</span></h2><p><span lang="ru">В QuickTime Player запись экрана пишет только микрофон: Apple предлагает выбрать микрофон «для голоса или другого звука», а опции системного звука там нет. Меню «Скриншот» (Cmd+Shift+5) получило пункт «Включить системный звук» только в macOS 27; в Tahoe 26 и старше остаётся один микрофон. Если вы запишете звонок с микрофона на колонках, собеседник попадёт в запись через воздух, с эхом и шумом.</span><span lang="en">In QuickTime Player a screen recording captures only the microphone: Apple offers a microphone “to record your voice or other audio”, with no system audio option. The Screenshot menu (Cmd+Shift+5) got an “Include System Audio” item only in macOS 27; on Tahoe 26 and earlier you have the microphone alone. If you record a call from the microphone with speakers on, the other person reaches the recording through the air, with echo and noise.</span></p><h2 id="options"><span lang="ru">Четыре способа</span><span lang="en">Four ways</span></h2><h2 id="o1"><span lang="ru">1. Встроенная запись в самом звонке</span><span lang="en">1. The call’s built-in recording</span></h2><ul><li><span lang="ru">Zoom: локальная запись видео и аудио на компьютер, есть на бесплатном и платных тарифах.</span><span lang="en">Zoom: local recording of video and audio to the computer, on free and paid plans.</span></li><li><span lang="ru">Google Meet: писать можно с компьютера или Android, нужно разрешение организатора и подходящая редакция Workspace.</span><span lang="en">Google Meet: you can record from a computer or Android, with the organiser’s permission and a suitable Workspace edition.</span></li><li><span lang="ru">Teams: при старте записи все участники получают уведомление, в некоторых регионах нужно согласие.</span><span lang="en">Teams: everyone gets a notification when recording starts, and in some regions consent is required.</span></li></ul><p><span lang="ru">Плюс — запись лежит в сервисе и ничего ставить не нужно. Минус — вы зависите от прав организатора, а участников предупреждают всегда.</span><span lang="en">The upside is that the recording sits in the service and nothing needs installing. The downside is that you depend on the organiser’s rights, and participants are always told.</span></p><h2 id="o2"><span lang="ru">2. Скриншот-панель в macOS 27</span><span lang="en">2. The Screenshot toolbar in macOS 27</span></h2><p><span lang="ru">Если у вас macOS 27, запись экрана через Cmd+Shift+5 может включать системный звук. Страницы Apple для этой версии на момент проверки так и описаны; на более старых версиях такого пункта нет, поэтому проверьте его у себя.</span><span lang="en">On macOS 27 a screen recording through Cmd+Shift+5 can include system audio. Apple’s pages for that version describe it so at the time of checking; older versions have no such item, so check it on yours.</span></p><h2 id="o3"><span lang="ru">3. Виртуальный аудиодрайвер: BlackHole или Loopback</span><span lang="en">3. A virtual audio driver: BlackHole or Loopback</span></h2><p><span lang="ru">Драйвер добавляет в систему виртуальное устройство, куда можно «слить» звук. С бесплатным BlackHole схема такая:</span><span lang="en">A driver adds a virtual device to the system that you can route sound into. With the free BlackHole the scheme is:</span></p><ol><li><span lang="ru">В «Настройке Audio MIDI» нажмите «+» и выберите «Создать устройство с несколькими выходами». Отметьте галочками колонки или наушники и BlackHole, основным устройством сделайте колонки.</span><span lang="en">In Audio MIDI Setup press “+” and choose Create Multi-Output Device. Tick your speakers or headphones and BlackHole, and make the speakers the primary device.</span></li><li><span lang="ru">Сделайте это устройство системным выводом звука.</span><span lang="en">Make that device the system sound output.</span></li><li><span lang="ru">В программе записи выберите BlackHole как источник звука.</span><span lang="en">In the recording program choose BlackHole as the input.</span></li></ol><p><span lang="ru">BlackHole распространяется с открытым кодом (GPL-3.0), официальные сборки — с правами Existential Audio: сайт предлагает скачать за пожертвование $10, есть кнопка «Не могу пожертвовать», а бесплатно ставится через Homebrew (<code>brew install blackhole-2ch</code>). Платный аналог Rogue Amoeba Loopback стоит $99, есть пробный режим с ограничениями; версия 2.5.1 работает на macOS 14.5–27.</span><span lang="en">BlackHole’s source is open (GPL-3.0) and the official builds are copyright Existential Audio: the site offers a $10 donation download, has an “I can’t afford to donate” button, and it installs free through Homebrew (<code>brew install blackhole-2ch</code>). The paid alternative, Rogue Amoeba Loopback, costs $99 and has a trial with limits; version 2.5.1 runs on macOS 14.5–27.</span></p><p><span lang="ru">Минус этого способа в том, что вы переключаете вывод звука вручную и сами следите, чтобы он не сбился. Что будет с такой схемой при Bluetooth-наушниках и смене устройства вывода посреди звонка, на официальных страницах не сказано.</span><span lang="en">The downside of this route is that you switch the output by hand and make sure it does not slip. What happens to such a setup with Bluetooth headphones or a change of output device mid-call is not stated on the official pages.</span></p><h2 id="o4"><span lang="ru">4. Приложение, которое слушает звук системы</span><span lang="en">4. An app that listens to system audio</span></h2><p><span lang="ru">Начиная с macOS 14.2 Apple даёт разработчикам Core Audio taps: захват исходящего звука процесса или группы процессов. При первом запуске система спрашивает разрешение на запись системного звука, а в разделе «Конфиденциальность и безопасность» → «Запись экрана и системного звука» приложению можно разрешить и экран, и звук, или только звук. Так работает Heardly: он берёт микрофон и звук приложений, ничего не нужно переключать и устанавливать, а текст появляется в окне по ходу разговора.</span><span lang="en">Since macOS 14.2 Apple gives developers Core Audio taps: capturing the outgoing audio of a process or a group of processes. On first launch the system asks for permission to record system audio, and under Privacy &amp; Security → Screen &amp; System Audio Recording you can let an app have the screen and the audio, or the audio only. That is how Heardly works: it takes the microphone and app audio, nothing needs switching or installing, and the text shows up in a window as the conversation goes.</span></p><p><span lang="ru">Heardly не читает изображение экрана; название разрешения — формулировка macOS. Подробнее: <a href="../docs/live.html">Запись звонка без бота</a>, <a href="../docs/permissions.html">Разрешения macOS</a>, <a href="../docs/fix-audio.html">Нет звука приложений</a>.</span><span lang="en">Heardly does not read the picture of the screen; the permission name is macOS’s own wording. More: <a href="../docs/live.html">Recording a call, no bot</a>, <a href="../docs/permissions.html">macOS permissions</a>, <a href="../docs/fix-audio.html">No app audio</a>.</span></p><h2 id="compare"><span lang="ru">Сравнение способов</span><span lang="en">The ways compared</span></h2><table class="ref"><thead><tr><th><span lang="ru">Способ</span><span lang="en">Way</span></th><th><span lang="ru">Что нужно</span><span lang="en">What you need</span></th><th><span lang="ru">Текст сразу</span><span lang="en">Text right away</span></th><th><span lang="ru">Участников предупреждают</span><span lang="en">Participants are notified</span></th></tr></thead><tbody><tr><td><span lang="ru">Запись в звонке</span><span lang="en">In-call recording</span></td><td><span lang="ru">Права организатора</span><span lang="en">Organiser’s rights</span></td><td><span lang="ru">Нет, запись</span><span lang="en">No, a recording</span></td><td><span lang="ru">Да, всегда</span><span lang="en">Yes, always</span></td></tr><tr><td><span lang="ru">Cmd+Shift+5, macOS 27</span><span lang="en">Cmd+Shift+5, macOS 27</span></td><td><span lang="ru">macOS 27 или новее</span><span lang="en">macOS 27 or later</span></td><td><span lang="ru">Нет, запись</span><span lang="en">No, a recording</span></td><td><span lang="ru">Нет</span><span lang="en">No</span></td></tr><tr><td><span lang="ru">BlackHole или Loopback</span><span lang="en">BlackHole or Loopback</span></td><td><span lang="ru">Настройка, устройство вывода вручную</span><span lang="en">Setup, output device by hand</span></td><td><span lang="ru">Нет, запись</span><span lang="en">No, a recording</span></td><td><span lang="ru">Нет</span><span lang="en">No</span></td></tr><tr><td><span lang="ru">Heardly</span><span lang="en">Heardly</span></td><td><span lang="ru">macOS 14+, чип Apple Silicon, разрешение на звук</span><span lang="en">macOS 14+, Apple Silicon, the audio permission</span></td><td><span lang="ru">Да, в окне по ходу разговора</span><span lang="en">Yes, in a window during the call</span></td><td><span lang="ru">Нет, предупредите сами</span><span lang="en">No, tell them yourself</span></td></tr></tbody></table><p><span lang="ru">Про то, нужно ли предупреждать собеседника, читайте в <a href="can-you-record-a-call.html">справке про запись звонков</a>.</span><span lang="en">On whether you must tell the other person, see <a href="can-you-record-a-call.html">the call-recording legal overview</a>.</span></p><h2 id="try"><span lang="ru">Попробовать Heardly</span><span lang="en">Try Heardly</span></h2><p><span lang="ru">Первые 14 дней открыты все функции Pro, карта не нужна. Дальше остаётся бесплатная версия: диктовка без лимита, 40 минут звонков и 40 минут файлов в месяц.</span><span lang="en">All Pro features are open for the first 14 days, no card needed. After that the free version stays: unlimited dictation, 40 minutes of calls and 40 minutes of files a month.</span></p><p><a class="btn btn-w" href="https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg"><span lang="ru">Скачать для Mac</span><span lang="en">Download for Mac</span></a></p><h2 id="sources"><span lang="ru">Источники</span><span lang="en">Sources</span></h2><p class="vs-src"><a href="https://support.apple.com/en-us/102618" rel="noopener" target="_blank">Record the screen (Apple)</a> <a href="https://support.apple.com/guide/mac-help/mh26782/mac" rel="noopener" target="_blank">Screenshots and recordings</a> <a href="https://developer.apple.com/documentation/CoreAudio/capturing-system-audio-with-core-audio-taps" rel="noopener" target="_blank">Core Audio taps</a> <a href="https://developer.apple.com/documentation/bundleresources/information-property-list/nsaudiocaptureusagedescription" rel="noopener" target="_blank">System audio permission</a> <a href="https://support.apple.com/guide/audio-midi-setup/play-audio-through-multiple-devices-ams7c093f372/mac" rel="noopener" target="_blank">Multi-Output Device</a> <a href="https://existential.audio/blackhole/support/" rel="noopener" target="_blank">BlackHole</a> <a href="https://github.com/ExistentialAudio/BlackHole/blob/master/LICENSE" rel="noopener" target="_blank">BlackHole license</a> <a href="https://rogueamoeba.com/loopback/" rel="noopener" target="_blank">Loopback</a> <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0076922" rel="noopener" target="_blank">Zoom</a> <a href="https://support.google.com/meet/answer/9308681?hl=en" rel="noopener" target="_blank">Google Meet</a> <a href="https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24" rel="noopener" target="_blank">Teams</a></p>
+  </main>
+</div>
+
+<footer class="d-foot">
+  <div class="in">
+    <span>© 2026 Heardly</span>
+    <a href="../"><span lang="ru">Про Heardly</span><span lang="en">About Heardly</span></a>
+    <a href="./"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
+    <a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
+    <a href="../guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
+    <a href="../docs/"><span lang="ru">Документация</span><span lang="en">Docs</span></a>
+    <a href="../legal/"><span lang="ru">Оферта</span><span lang="en">Terms</span></a>
+  </div>
+</footer>
+</body>
+</html>
