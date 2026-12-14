@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <script src="/assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heardly — personal data processing policy</title>
-<meta name="description" content="How Heardly processes personal data: what data, why, on what legal basis, who receives it, how long it is kept and your rights.">
+<title>Heardly — privacy policy and personal data processing</title>
+<meta name="description" content="How Heardly processes personal data, including the optional Zoom integration: what data, why, on what legal basis, who receives it, how long it is kept and your rights.">
 <link rel="canonical" href="https://heardly.pro/privacy/en/">
 <link rel="alternate" hreflang="ru" href="https://heardly.pro/privacy/">
 <link rel="alternate" hreflang="en" href="https://heardly.pro/privacy/en/">
 <link rel="alternate" hreflang="x-default" href="https://heardly.pro/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="Heardly — personal data processing policy">
-<meta property="og:description" content="How Heardly processes personal data: what data, why, on what legal basis, who receives it, how long it is kept and your rights.">
+<meta property="og:title" content="Heardly — privacy policy and personal data processing">
+<meta property="og:description" content="How Heardly processes personal data, including the optional Zoom integration: what data, why, on what legal basis, who receives it, how long it is kept and your rights.">
 <meta property="og:url" content="https://heardly.pro/privacy/en/">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
 <meta property="og:locale" content="en_US">
@@ -54,8 +54,8 @@ header{display:flex;align-items:center}
 <body>
 <header><a href="/">‹ Heardly</a></header>
 <main>
-<h1>Personal Data Processing Policy</h1>
-<p class="updated">Version of 26 October 2026</p>
+<h1>Privacy Policy and Personal Data Processing</h1>
+<p class="updated">Version of 14 December 2026</p>
 <p class="note" style="margin-bottom:2rem">This is a translation provided for convenience. If it differs from the <a href="/privacy/" hreflang="ru">Russian version</a>, the Russian version prevails.</p>
 
 <h2>1. Operator</h2>
@@ -71,11 +71,25 @@ header{display:flex;align-items:center}
 <li><strong>One-time confirmation codes</strong> that we send to your e-mail when a new computer is connected.</li>
 <li><strong>Support requests</strong>: the content of e-mail correspondence.</li>
 <li><strong>App crash reports</strong>: stack trace, app version and macOS version.</li>
+<li><strong>Zoom sign-in data</strong>, only if you choose “Sign in with Zoom”: processed as described in <a href="#zoom">section 3</a>.</li>
 <li><strong>Website visit data</strong> (cookies, IP address, browser information and actions on the page) — only if you allowed analytics in the cookie banner. See <a href="/cookies/en/">Cookies and analytics</a> for details.</li>
 </ul>
 <p class="note">Speech recordings, transcripts and files that you process in Heardly <strong>never leave your computer</strong> and are not sent to us. Crash reports do not include audio or transcript text.</p>
 
-<h2>3. Purposes of processing</h2>
+<h2 id="zoom">3. Zoom integration</h2>
+<p>The Zoom integration is optional. Heardly works without it. The facts below describe what the integration does.</p>
+<ul>
+<li><strong>Sign in with Zoom.</strong> Sign-in uses Zoom OAuth. Heardly requests only two scopes, <code>meeting:read:list_meetings</code> and <code>meeting:read:meeting</code>. They are used to find your currently running meeting and its ID and passcode.</li>
+<li><strong>Tokens.</strong> Our server (a Cloudflare Worker) exchanges the OAuth code for tokens using the app’s client secret. It keeps the tokens in temporary storage for at most 5 minutes, until the Heardly app collects them (single use), and then deletes them. After that the tokens are stored only in the macOS Keychain on your Mac. We do not keep or log Zoom tokens, meeting IDs, passcodes, participant names or meeting content.</li>
+<li><strong>Meeting SDK token.</strong> After checking your Zoom access token, the server signs a short-lived Meeting SDK token (valid for 1 hour) for the bot.</li>
+<li><strong>The bot in your meeting.</strong> When you connect, a visible participant named “Heardly AI Notetaker” joins the meeting. It asks the host for recording permission. It is muted and has no camera or audio of its own. It receives each participant’s audio stream. The audio is transcribed locally on your Mac and is never sent to Heardly servers or to any third party by Heardly. Transcripts stay on your Mac.</li>
+<li><strong>Participant names.</strong> Names shown in the transcript come from Zoom.</li>
+<li><strong>How to stop or revoke.</strong> Click Disconnect in Heardly. Sign out in Heardly settings, which deletes the tokens from the Keychain. Remove the app in Zoom Marketplace under Manage &gt; Installed Apps. The meeting host can also remove the “Heardly AI Notetaker” participant.</li>
+<li><strong>Your responsibility.</strong> You must inform meeting participants that the meeting is being transcribed and comply with the law and Zoom’s rules on recording. The bot is visible to all participants.</li>
+<li><strong>Zoom as a controller.</strong> Zoom Video Communications, Inc. is the controller of data within Zoom. See <a href="https://www.zoom.com/en/trust/privacy/" rel="noopener">Zoom’s privacy statement</a>.</li>
+</ul>
+
+<h2>4. Purposes of processing</h2>
 <ul>
 <li>entering into and performing the agreement: taking out, renewing and verifying a Heardly Pro subscription;</li>
 <li>participation in promotions and the “Invite a Friend” program: issuing a code, applying the discount, crediting bonus days and notifying you about them;</li>
@@ -84,16 +98,18 @@ header{display:flex;align-items:center}
 <li>accepting payments, issuing receipts and making refunds;</li>
 <li>replying to requests and technical support;</li>
 <li>fixing app errors;</li>
+<li>if you choose Zoom sign-in: finding your running meeting and letting the bot join it (section 3);</li>
 <li>website visit statistics and improving the website (only with consent).</li>
 </ul>
 
-<h2>4. Legal basis</h2>
-<p>Processing is carried out on the basis of Article 6 of Federal Law No. 152-FZ of 27 July 2006 “On Personal Data”: your <a href="/consent/en/">consent to the processing of personal data</a>, given when taking out a subscription, receiving a gift or participating in the “Invite a Friend” program; consent to analytics, given in the cookie banner; and entering into and performing an agreement to which you are a party (the <a href="/legal/en/">public offer</a>).</p>
+<h2>5. Legal basis</h2>
+<p>Processing is carried out on the basis of Article 6 of Federal Law No. 152-FZ of 27 July 2006 “On Personal Data”: your <a href="/consent/en/">consent to the processing of personal data</a>, given when taking out a subscription, receiving a gift or participating in the “Invite a Friend” program; consent to analytics, given in the cookie banner; and entering into and performing an agreement to which you are a party (the <a href="/legal/en/">public offer</a>). Zoom sign-in is used only after you choose to connect Zoom and authorise it in Zoom.</p>
+<p>For readers in the EU/EEA or UK: where such law applies to you, we rely on your consent (for analytics and for the optional Zoom connection) and on performance of the agreement (for the subscription). This page is not a statement of compliance with the GDPR or any other particular law.</p>
 
-<h2>5. Processing operations</h2>
+<h2>6. Processing operations</h2>
 <p>Collection, recording, systematisation, accumulation, storage, clarification, retrieval, use, transfer (provision, access), blocking, deletion and destruction. Processing is automated.</p>
 
-<h2>6. Who receives the data</h2>
+<h2>7. Who receives the data</h2>
 <p>We entrust processing to the following services; each receives only the data it needs for its task:</p>
 <div class="tw"><table>
 <tr><th>Who</th><th>Purpose</th><th>Where the data is stored</th></tr>
@@ -104,27 +120,29 @@ header{display:flex;align-items:center}
 <tr><td>Functional Software, Inc. (Sentry)</td><td>app crash reports</td><td>Germany</td></tr>
 <tr><td>Yandex LLC (ООО «Яндекс»)</td><td>website visit statistics (Yandex Metrica), only with your consent</td><td>Russia</td></tr>
 </table></div>
+<p>Zoom Video Communications, Inc. is not our processor: it is the controller of data within Zoom (see section 3). Zoom tokens are not passed on to any service in the table; the Cloudflare Worker only holds them temporarily as described in section 3.</p>
 <p>Some of these services are located outside Russia, so data is transferred across borders, to the United States and Germany. Data is not sold and is not shared with third parties for advertising purposes.</p>
 
-<h2>7. Retention periods</h2>
+<h2>8. Retention periods</h2>
 <ul>
 <li>subscription and payment data — for the subscription period and 3 years after it ends (for requests and refund obligations), then deleted;</li>
 <li>“Invite a Friend” program data — for the term of the program and 3 years after it ends;</li>
 <li>IP addresses used to limit requests — up to 1 hour;</li>
 <li>confirmation codes — 10 minutes;</li>
+<li>Zoom OAuth tokens on our server — at most 5 minutes, deleted once the app collects them; Zoom Meeting SDK tokens are valid for 1 hour; we do not keep Zoom tokens, meeting IDs, passcodes, names or content afterwards; tokens on your Mac stay in the macOS Keychain until you disconnect or sign out;</li>
 <li>support correspondence — up to 3 years from the last message;</li>
 <li>analytics cookies — for the periods stated on the <a href="/cookies/en/">Cookies and analytics</a> page.</li>
 </ul>
 <p>If consent is withdrawn, the data is deleted within 30 days unless retention is required by law (for example, payment records for tax accounting).</p>
 
-<h2>8. Data protection</h2>
-<p>Data is transmitted only over secure channels (HTTPS). Only the operator has access to the subscription database.</p>
+<h2>9. Data protection</h2>
+<p>Data is transmitted only over secure channels (HTTPS). Only the operator has access to the subscription database. Zoom tokens on your Mac are stored in the macOS Keychain. Meeting audio is transcribed locally and is not sent to us.</p>
 
-<h2>9. Your rights</h2>
+<h2>10. Your rights</h2>
 <p>You have the right to obtain information about the processing of your data, to demand its correction, blocking or deletion, to withdraw your consent, and to appeal against our actions to Roskomnadzor (the Russian data protection authority) or in court. Write to <a href="mailto:support@kekoborn.ru">support@kekoborn.ru</a> with the subject “Personal data”. We will reply within 10 business days. Withdrawing consent to the processing of your e-mail means that the subscription can no longer be verified or restored.</p>
 <p>You can withdraw your consent to analytics at any time: <button type="button" class="cs" data-cookie-settings>cookie settings</button>.</p>
 
-<h2>10. Changes to this Policy</h2>
+<h2>11. Changes to this Policy</h2>
 <p>The current version is always published on this page. When the Policy changes, the version date at the top of the document is updated.</p>
 </main>
 <footer>© 2026 Heardly · <a href="/">Home</a> · <a href="/legal/en/">Public offer</a> · <a href="/privacy/en/">Privacy policy</a> · <a href="/consent/en/">Consent</a> · <a href="/cookies/en/">Cookies</a></footer>
