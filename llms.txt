@@ -66,5 +66,7 @@ English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/
 - [Как записать звонок на Mac со звуком собеседника](https://heardly.pro/guides/record-call-mac-system-audio.html)
 - [Можно ли записывать и расшифровывать звонок: справка (не юридическая консультация)](https://heardly.pro/guides/can-you-record-a-call.html)
 
+- [О Heardly и об операторе / About](https://heardly.pro/about/)
+
 ## Контакты / Contact
 support@kekoborn.ru

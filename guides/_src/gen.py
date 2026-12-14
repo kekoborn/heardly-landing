@@ -23,7 +23,7 @@ CHECKED = ("12 декабря 2026", "12 December 2026")
 HEAD = (vs.HEAD.replace("{base}/vs/{canon}", "{base}/guides/{canon}")
         .replace('<span lang="ru">Сравнения</span><span lang="en">Compare</span></span></a>', '<span lang="ru">Гайды</span><span lang="en">Guides</span></span></a>', 1))
 FOOT = vs.FOOT.replace('<a href="./"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>',
-                       '<a href="./"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>\n    <a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>')
+                       '<a href="../vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>')
 
 
 def p(ru, en):
@@ -313,7 +313,45 @@ def hub():
     print("wrote guides/index.html")
 
 
+def about():
+    t_ru, t_en = "О Heardly и об операторе сервиса", "About Heardly and who runs it"
+    d_ru = "Heardly — приложение для Mac: диктовка, расшифровка звонков без бота и файлов, всё на вашем компьютере. Кто делает приложение, где скачать и как связаться."
+    d_en = "Heardly is a Mac app for dictation, call transcription with no bot and file transcription, all on your own computer. Who makes it, where to download it and how to get in touch."
+    ld = seo_ld.block(seo_ld.breadcrumbs([("Главная", "Home", "/"), ("О Heardly", "About", "/about/")]))
+    head = (HEAD.replace("{base}/guides/{canon}", "{base}/about/{canon}")
+            .replace('<span lang="ru">Гайды</span><span lang="en">Guides</span></span></a>', '<span lang="ru">О Heardly</span><span lang="en">About</span></span></a>', 1))
+    head = head.format(title_ru=t_ru, title_en=t_en, desc_ru=esc(d_ru), desc_en=esc(d_en), canon="", base=BASE, dl=DL, ld=ld)
+    main = f"""
+<div class="d-shell" style="display:block">
+  <main class="d-main vs-main">
+    <div class="d-eyebrow">{bi("О Heardly", "About")}</div>
+    <h1>{bi(t_ru, t_en)}</h1>
+    <p class="d-lede">{bi("Heardly — приложение для Mac в строке меню. Оно превращает речь в текст на самом компьютере: диктовка в любое приложение, расшифровка звонков без бота и расшифровка аудио- и видеофайлов. Это не heard.ly (книжные саммари) и не heardly.io (поиск клиентов в соцсетях): сайт приложения — heardly.pro.", "Heardly is a Mac menu bar app. It turns speech into text on the computer itself: dictation into any app, call transcription with no bot, and audio and video file transcription. It is not heard.ly (book summaries) or heardly.io (social lead search): the app’s site is heardly.pro.")}</p>
+    {h2("what", "Что это за продукт", "What the product is")}
+    {ul([("Работает на Mac с чипом Apple Silicon (M1 и новее), macOS 14 или новее.", "Runs on a Mac with Apple silicon (M1 or later), macOS 14 or newer."),
+         ("Распознавание идёт на вашем Mac, модель скачивается один раз (около 600 МБ), потом интернет не нужен. Русский и ещё 24 европейских языка.", "Recognition runs on your Mac; the model downloads once (about 600 MB) and then no internet is needed. Russian and 24 other European languages."),
+         ("Бесплатная версия остаётся навсегда: диктовка без лимита, 40 минут звонков и 40 минут файлов в месяц. Первые 14 дней открыты все функции Pro.", "The free version stays for good: unlimited dictation, 40 minutes of calls and 40 minutes of files a month. All Pro features are open for the first 14 days.")])}
+    {h2("who", "Кто делает Heardly", "Who runs Heardly")}
+    {p("Оператор сервиса — самозанятый гражданин РФ Алыев Руслан Мусаевич, ИНН 762706328316. Те же реквизиты указаны в <a href=\"../legal/\">оферте</a> и в <a href=\"../privacy/\">политике обработки персональных данных</a>.", "The service operator is a self-employed individual in Russia, Ruslan Alyev (Alyev Ruslan Musaevich), tax ID (INN) 762706328316. The same details are in the <a href=\"../legal/\">terms</a> and the <a href=\"../privacy/\">privacy policy</a>.")}
+    {h2("contact", "Связаться", "Contact")}
+    {p("Поддержка, покупка, возврат: <a href=\"mailto:support@kekoborn.ru\">support@kekoborn.ru</a>, ответ в течение 1–2 рабочих дней.", "Support, purchases, refunds: <a href=\"mailto:support@kekoborn.ru\">support@kekoborn.ru</a>, a reply within 1–2 working days.")}
+    {h2("links", "Где посмотреть", "Where to look")}
+    {ul([('<a href="../docs/">Документация</a>: установка, диктовка, звонки, файлы, цены.', '<a href="../docs/">Documentation</a>: install, dictation, calls, files, pricing.'),
+         ('<a href="https://github.com/kekoborn/heardly-releases/releases" rel="noopener">Релизы и история версий</a> на GitHub.', '<a href="https://github.com/kekoborn/heardly-releases/releases" rel="noopener">Releases and version history</a> on GitHub.'),
+         ('<a href="../docs/privacy.html">Что уходит в интернет</a>: что приложение отправляет и что нет.', '<a href="../docs/privacy.html">What leaves your Mac</a>: what the app sends and what it does not.'),
+         ('<a href="../vs/">Сравнения</a> с другими приложениями и <a href="../guides/">гайды</a>.', '<a href="../vs/">Comparisons</a> with other apps and <a href="../guides/">guides</a>.')])}
+    {TRY}
+  </main>
+</div>
+"""
+    out = ROOT / "about"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(head + main + FOOT.replace("<a href=\"./\"><span lang=\"ru\">Гайды</span>", "<a href=\"../guides/\"><span lang=\"ru\">Гайды</span>").replace('<a href="../vs/">', '<a href="../vs/">'), encoding="utf-8")
+    print("wrote about/index.html")
+
+
 if __name__ == "__main__":
     hub()
     for g in GUIDES:
         write(g)
+    about()
