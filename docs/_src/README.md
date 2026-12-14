@@ -24,7 +24,7 @@
 ## Пересборка
 
 ```bash
-python3 docs/_src/gen.py pages_a pages_b pages_c pages_d pages_e pages_f
+python3 docs/_src/gen.py pages_a pages_b pages_c pages_d pages_e pages_f pages_g pages_h
 ```
 
 Перезаписываются только 30 сгенерированных страниц, остальное в папке не трогается.

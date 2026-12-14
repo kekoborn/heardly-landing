@@ -21,6 +21,7 @@
       { f: "live.html",        ru: "Запись звонка без бота",  en: "Recording a call, no bot" },
       { f: "live-window.html", ru: "Окно живой расшифровки",  en: "The live window" },
       { f: "live-zoom.html",     ru: "Звонок в Zoom",          en: "A Zoom call" },
+      { f: "zoom.html",          ru: "Heardly for Zoom",       en: "Heardly for Zoom" },
       { f: "live-meet.html",     ru: "Звонок в Google Meet",   en: "A Google Meet call" },
       { f: "live-telemost.html", ru: "Звонок в Телемосте",     en: "A Telemost call" },
       { f: "live-telegram.html", ru: "Звонок в Telegram",      en: "A Telegram call" },

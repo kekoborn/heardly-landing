@@ -26,6 +26,7 @@ English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/
 - [Как диктовать](https://heardly.pro/docs/dictation.html)
 - [Запись звонка без бота](https://heardly.pro/docs/live.html)
 - [Расшифровка звонка в Zoom без бота](https://heardly.pro/docs/live-zoom.html)
+- [Heardly for Zoom (participant bot with real names)](https://heardly.pro/docs/zoom.html)
 - [… в Google Meet](https://heardly.pro/docs/live-meet.html)
 - [… в Телемосте](https://heardly.pro/docs/live-telemost.html)
 - [… в Telegram](https://heardly.pro/docs/live-telegram.html)
