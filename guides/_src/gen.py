@@ -326,7 +326,7 @@ def about():
   <main class="d-main vs-main">
     <div class="d-eyebrow">{bi("О Heardly", "About")}</div>
     <h1>{bi(t_ru, t_en)}</h1>
-    <p class="d-lede">{bi("Heardly — приложение для Mac в строке меню. Оно превращает речь в текст на самом компьютере: диктовка в любое приложение, расшифровка звонков без бота и расшифровка аудио- и видеофайлов. Это не heard.ly (книжные саммари) и не heardly.io (поиск клиентов в соцсетях): сайт приложения — heardly.pro.", "Heardly is a Mac menu bar app. It turns speech into text on the computer itself: dictation into any app, call transcription with no bot, and audio and video file transcription. It is not heard.ly (book summaries) or heardly.io (social lead search): the app’s site is heardly.pro.")}</p>
+    <p class="d-lede">{bi("Heardly — приложение для Mac в строке меню. Оно превращает речь в текст на самом компьютере: диктовка в любое приложение, расшифровка звонков без бота и расшифровка аудио- и видеофайлов.", "Heardly is a Mac menu bar app. It turns speech into text on the computer itself: dictation into any app, call transcription with no bot, and audio and video file transcription.")}</p>
     {h2("what", "Что это за продукт", "What the product is")}
     {ul([("Работает на Mac с чипом Apple Silicon (M1 и новее), macOS 14 или новее.", "Runs on a Mac with Apple silicon (M1 or later), macOS 14 or newer."),
          ("Распознавание идёт на вашем Mac, модель скачивается один раз (около 600 МБ), потом интернет не нужен. Русский и ещё 24 европейских языка.", "Recognition runs on your Mac; the model downloads once (about 600 MB) and then no internet is needed. Russian and 24 other European languages."),
