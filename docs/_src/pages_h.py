@@ -11,7 +11,7 @@ PAGES = {}
 
 _RAW = """
     <h2 id="what">What it does</h2>
-    <p>Heardly for Zoom brings a visible participant, <b>Heardly AI Notetaker</b>, into your Zoom meeting. It hears each participant separately, so every transcript line carries the participant’s real name instead of a generic “Computer” label.</p>
+    <p>Heardly for Zoom brings a visible participant, <b>Heardly AI Notetaker</b> (listed as “Heardly AI Notetaker · heardly.pro · live transcription”), into your Zoom meeting. It hears each participant separately, so every transcript line carries the participant’s real name instead of a generic “Computer” label.</p>
     <p>Speech is recognized locally on your Mac (Parakeet model). Audio and text are not sent to Heardly servers. See <a href="/privacy/en/">Privacy</a> below.</p>
 
     <h2 id="requirements">Requirements</h2>
