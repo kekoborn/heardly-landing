@@ -1637,7 +1637,10 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       const m = money(ref && d.ref_applied ? REF_PRICES[region][period()] : PRICES[region][lang][period()].label);
       goal("checkout_start", { period: period(), provider: region === "ru" ? "robokassa" : "lava", ref: !!(ref && d.ref_applied) });
       // После оплаты шлюз вернёт сюда же: по этому заказу покажем «Оплата прошла» с кнопкой активации.
-      try { localStorage.setItem(PAID_KEY, JSON.stringify({ id: d.order_id, t: d.activation_token, email, at: Date.now(), period: period(), price: m.price, currency: m.currency })); } catch (e) {}
+      // Вернулся к прежнему счёту со скидкой: код активации сервер второй раз не отдаёт, берём сохранённый.
+      let act = d.activation_token;
+      if (!act) { try { const prev = JSON.parse(localStorage.getItem(PAID_KEY) || "null"); if (prev && prev.id === d.order_id) act = prev.t; } catch (e) {} }
+      try { localStorage.setItem(PAID_KEY, JSON.stringify({ id: d.order_id, t: act, email, at: Date.now(), period: period(), price: m.price, currency: m.currency })); } catch (e) {}
       if (ref && d.ref_rejected) {
         refOk = false; renderPrices();
         refMsg.className = "pay-ref"; refMsg.textContent = T[lang].refNo[d.ref_rejected] || "";
