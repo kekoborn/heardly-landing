@@ -9,7 +9,7 @@ ORIGINS = "https://heardly.pro"
 [[d1_databases]]
 binding = "DB"
 database_name = "heardly-visits"
-database_id = "00000000-0000-0000-0000-000000000000" # впишет `wrangler d1 create heardly-visits`
+database_id = "e3e004b0-529a-4a87-a5c4-8c6d67b4bf22"
 
 # Журналы запросов не ведём: в них попал бы IP.
 [observability]
