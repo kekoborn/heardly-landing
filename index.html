@@ -612,6 +612,9 @@ details p { padding: 0 0 26px; color: var(--t2); max-width: 66ch; }
 footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14px; color: var(--t3); }
 .foot { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.foot-soc { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.foot-soc a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 500; }
+.foot-soc svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .foot a, .foot .linkish { text-decoration: none; color: inherit; } .foot a:hover, .foot .linkish:hover { color: var(--t1); }
 .linkish { border: 0; background: none; padding: 0; font: inherit; cursor: pointer; }
 .req { margin: 0; }
@@ -713,6 +716,10 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14p
     ]
    },
    "sameAs": [
+    "https://www.youtube.com/@Heardly-pro-ru",
+    "https://www.instagram.com/pro.heardly/",
+    "https://www.youtube.com/@heardly-pro",
+    "https://www.instagram.com/heardly.pro/",
     "https://github.com/kekoborn/heardly-releases"
    ]
   },
@@ -1316,6 +1323,13 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 <footer>
   <div class="wrap foot">
+    <!-- Соцсети: у каждого языка свои аккаунты. Новую площадку добавлять парой ru + en и в sameAs выше. -->
+    <nav class="foot-soc" aria-label="Соцсети / Social media">
+      <a lang="ru" href="https://www.youtube.com/@Heardly-pro-ru" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.3 9.3v5.4l4.6-2.7z"/></svg>YouTube</a>
+      <a lang="ru" href="https://www.instagram.com/pro.heardly/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.8 7.2h.01"/></svg>Instagram</a>
+      <a lang="en" href="https://www.youtube.com/@heardly-pro" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.3 9.3v5.4l4.6-2.7z"/></svg>YouTube</a>
+      <a lang="en" href="https://www.instagram.com/heardly.pro/" target="_blank" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.8 7.2h.01"/></svg>Instagram</a>
+    </nav>
     <nav class="foot-links" aria-label="Документы / Documents">
       <a href="/vs/"><span lang="ru">Сравнения</span><span lang="en">Compare</span></a>
       <a href="/guides/"><span lang="ru">Гайды</span><span lang="en">Guides</span></a>
