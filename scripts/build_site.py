@@ -32,7 +32,7 @@ I18N_DIRS = ["docs", "use-cases", "vs", "guides", "about"]
 I18N_FILES = ["index.html"]
 # Страницы с готовой отдельной EN-версией (/x/ и /x/en/): на них ведут ссылки с EN-страниц.
 LEGAL = {"/legal/": "/legal/en/", "/privacy/": "/privacy/en/", "/consent/": "/consent/en/", "/cookies/": "/cookies/en/"}
-EXCLUDE_NAMES = {".git", ".github", "scripts", "_site", "__pycache__", ".DS_Store", "README.md", "DESIGN.md", "PRODUCT.md", "sitemap.xml"}
+EXCLUDE_NAMES = {".git", ".github", "scripts", "counter", "_site", "__pycache__", ".DS_Store", "README.md", "DESIGN.md", "PRODUCT.md", "sitemap.xml"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
 
@@ -258,6 +258,10 @@ SWITCH = {
 }
 
 
+# Счётчик заходов и экран для телефонов: один файл на все страницы (assets/visits.js).
+VISITS = '<script src="/assets/visits.js" defer></script>\n'
+
+
 def build_page(src, rel, lang, pages_urls):
     ru_url = url_of(rel)
     s = strip_lang(src, "en" if lang == "ru" else "ru")
@@ -280,7 +284,7 @@ def build_page(src, rel, lang, pages_urls):
     s = head + sep + body
     target = BASE + (en_of(ru_url) if lang == "ru" else ru_url)
     sw = SWITCH[lang].format(u=en_of(ru_url) if lang == "ru" else ru_url)
-    s = s.replace("</body>", sw + "</body>", 1)
+    s = s.replace("</body>", sw + VISITS + "</body>", 1)
     s = jsonld_lang(s, lang)
     return s
 
