@@ -2,7 +2,7 @@
 
 > Heardly — приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио- и видеофайлов. Распознавание идёт на самом компьютере, звук не уходит в интернет. / Heardly is a Mac menu bar app: dictation into any app, live call transcription with no bot joining, and audio/video file transcription. Recognition runs on the computer itself; audio never leaves the Mac.
 
-Не путать с другими продуктами с похожим названием (heard.ly — книжные саммари, heardly.io — поиск клиентов в соцсетях). Официальный сайт — heardly.pro. / Not to be confused with similarly named products (heard.ly — book summaries, heardly.io — social lead search). The official site is heardly.pro.
+Не путать с другими продуктами с похожим названием (heard.ly — книжные саммари, приложение Heardly с книжными саммари в App Store, heardly.io — поиск клиентов в соцсетях, heardly.ie — ИИ-ресепшн для приёма звонков, игра Heardle). Heardly для Mac — это heardly.pro, цены и тарифы только на этом сайте. / Not to be confused with similarly named products (heard.ly and the Heardly app in the App Store — book summaries; heardly.io — social lead search; heardly.ie — AI call receptionist; the Heardle game). Heardly for Mac is heardly.pro; its prices and plans are published only on this site.
 
 English version of the site: https://heardly.pro/en/ (docs: https://heardly.pro/en/docs/, use cases: https://heardly.pro/en/use-cases/). Русская версия — https://heardly.pro/.
 
