@@ -30,12 +30,12 @@ def video(slug: str, alt_ru: str, alt_en: str) -> str:
 
 
 NOT_VERIFIED_RU = (
-    "Проверено на живом сервере только подключение Claude Code (вход, чтение звонка, завершение записи, отвязка). "
+    "Проверено на живом сервере подключение Claude Code и Codex (вход, чтение звонка, завершение записи, отвязка). "
     "Остальные команды и шаги собраны по справке самих клиентов и у нас не запускались: "
     "названия пунктов меню в вашей версии приложения могут отличаться."
 )
 NOT_VERIFIED_EN = (
-    "On the live server we have verified only the Claude Code connection (sign-in, reading a call, the end of a recording, unlinking). "
+    "On the live server we have verified the Claude Code and Codex connections (sign-in, reading a call, the end of a recording, unlinking). "
     "The other commands and steps follow the clients' own help and have not been run by us: "
     "menu names in your version of the app may differ."
 )
@@ -104,7 +104,7 @@ PAGES["mcp"] = {
 
     <div class="note warn">
       <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
-      <p><span lang="ru">{NOT_VERIFIED_RU} В Claude Desktop (чат) и Codex подключение не проверялось вовсе.</span><span lang="en">{NOT_VERIFIED_EN} In Claude Desktop (chat) and Codex the connection has not been tested at all.</span></p>
+      <p><span lang="ru">{NOT_VERIFIED_RU} В Claude Desktop (чат) подключение не проверялось вовсе.</span><span lang="en">{NOT_VERIFIED_EN} In Claude Desktop (chat) the connection has not been tested at all.</span></p>
     </div>
 
     <h2 id="next"><span lang="ru">Дальше</span><span lang="en">Next</span></h2>
@@ -356,7 +356,7 @@ PAGES["mcp-copilot"] = {
     </table>
     <div class="note warn">
       <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
-      <p><span lang="ru">Из таблицы на живом сервере проверен только Claude Code. Остальные способы собраны по описанию клиентов и могут выглядеть иначе в вашей версии; Claude Desktop и Codex у нас не проверялись.</span><span lang="en">From this table only Claude Code was verified on the live server. The other ways follow the clients’ descriptions and may look different in your version; Claude Desktop and Codex have not been tested by us.</span></p>
+      <p><span lang="ru">Из таблицы на живом сервере проверены Claude Code и Codex. Остальные способы собраны по описанию клиентов и могут выглядеть иначе в вашей версии; Claude Desktop у нас не проверялся.</span><span lang="en">From this table Claude Code and Codex were verified on the live server. The other ways follow the clients’ descriptions and may look different in your version; Claude Desktop has not been tested by us.</span></p>
     </div>
 
     <h2 id="loop"><span lang="ru">Как помощник слушает</span><span lang="en">How the assistant listens</span></h2>
