@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <script src="assets/lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="Heardly — dictation, calls and files to text on Mac">Heardly — диктовка, звонки и файлы в текст на Mac</title>
+<title data-en="Heardly: dictation, calls and files to text on Mac">Heardly: диктовка, звонки и файлы в текст на Mac</title>
 <meta name="description" content="Диктовка, звонки и файлы в текст прямо на Mac. Звук не уходит в интернет, бота в звонке нет." data-en="Dictation, calls and files to text right on your Mac. Your audio never leaves the computer, and no bot joins your calls.">
 <link rel="canonical" href="https://heardly.pro/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Heardly">
-<meta property="og:title" content="Heardly — диктовка, звонки и файлы в текст на Mac" data-en="Heardly — dictation, calls and files to text on Mac">
+<meta property="og:title" content="Heardly: диктовка, звонки и файлы в текст на Mac" data-en="Heardly: dictation, calls and files to text on Mac">
 <meta property="og:description" content="Диктовка, звонки и файлы в текст прямо на Mac. Звук не уходит в интернет, бота в звонке нет." data-en="Dictation, calls and files to text right on your Mac. Your audio never leaves the computer, and no bot joins your calls.">
 <meta property="og:url" content="https://heardly.pro/">
 <meta property="og:image" content="https://heardly.pro/assets/og.png">
@@ -193,8 +193,7 @@ header.on { background: var(--bg); box-shadow: 0 1px 0 var(--line); }
 .tour-steps { padding: 14vh 0 8vh; }
 .step { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; opacity: .28; transition: opacity .5s var(--ease); }
 .step.on { opacity: 1; }
-.sn { font: 600 14px var(--sans); color: var(--mic); font-variant-numeric: tabular-nums; }
-.step h3 { margin-top: 14px; font-size: clamp(28px, 2.8vw, 40px); letter-spacing: -0.03em; line-height: 1.1; }
+.step h3 { margin-top: 0; font-size: clamp(28px, 2.8vw, 40px); letter-spacing: -0.03em; line-height: 1.1; }
 .step p { margin-top: 18px; color: var(--t2); font-size: 18px; line-height: 1.6; }
 .step .apps-s { margin-top: 14px; font-size: 15px; color: var(--t3); }
 @media (max-width: 960px) {
@@ -401,7 +400,6 @@ header.on { background: var(--bg); box-shadow: 0 1px 0 var(--line); }
 .i-kb { fill: #F4F1EB; stroke: rgba(35,38,51,.25); stroke-width: .8; } .i-key { fill: #FFFFFF; stroke: rgba(35,38,51,.22); stroke-width: .6; } .i-pad { fill: #F7F5F0; stroke: rgba(35,38,51,.25); stroke-width: .8; }
 .i-scr { fill: #23252F; }
 .i-win { fill: #FBF9F4; } .i-dot { fill: #DCD7CC; }
-.i-badge { fill: rgba(94,106,210,.12); } .i-badge-ic { color: var(--mic); } .i-badge-t { font: 600 6.5px var(--sans); fill: var(--mic); }
 .i-node { fill: #EFEBE2; } .i-node.hl { fill: #5E6AD2; } .i-node-ic { color: #4F515C; } .i-node-ic.hl { color: #FFFFFF; }
 .i-flow { stroke: rgba(35,38,51,.35); stroke-width: 1.2; stroke-dasharray: 2 3; fill: none; }
 .i-loc circle { fill: #D9845A; } .i-loc use { color: #FFFFFF; }
@@ -423,7 +421,7 @@ header.on { background: var(--bg); box-shadow: 0 1px 0 var(--line); }
 .i-puck.in circle { stroke: var(--mic); } .i-puck.in use { color: var(--mic); }
 .i-puck.out circle { stroke: #4F515C; } .i-puck.out use { color: #4F515C; }
 .i-call path { stroke: rgba(35,38,51,.45); stroke-width: 1; fill: none; } .i-call circle { fill: #232633; }
-.i-call text { font: 500 11px var(--mono); letter-spacing: .06em; fill: #4F515C; }
+.i-call text { font: 500 11px var(--sans); font-variant-numeric: tabular-nums; letter-spacing: .06em; fill: #4F515C; }
 .i-call.blk path { stroke: rgba(213,83,75,.6); } .i-call.blk circle { fill: var(--danger); } .i-call.blk text { fill: var(--danger); }
 .net-svg .i-call.m-srv circle { fill: var(--mic); }
 .net-leg { display: none; }
@@ -469,7 +467,7 @@ header.on { background: var(--bg); box-shadow: 0 1px 0 var(--line); }
 .search mark { background: rgba(94,106,210,.18); color: var(--a-ink); border-radius: 3px; padding: 0 2px; }
 .agent { max-width: 640px; display: grid; gap: 10px; font: 14.5px/1.5 var(--sys); }
 .agent .q { justify-self: end; padding: 10px 14px; border-radius: 14px 14px 4px 14px; background: var(--t1); color: var(--bg-2); }
-.agent .tool { justify-self: start; font: 500 12px var(--mono); color: var(--mic); padding: 4px 10px; border-radius: 999px; background: rgba(94,106,210,.1); }
+.agent .tool { justify-self: start; font: 500 12px var(--sans); color: var(--mic); padding: 4px 10px; border-radius: 999px; background: rgba(94,106,210,.1); }
 .agent .a { padding: 10px 14px; border-radius: 14px 14px 14px 4px; background: var(--a-fill); color: var(--a-ink); }
 .fmts { display: flex; flex-wrap: wrap; gap: 8px; }
 .fmts span { font: 500 13px var(--sys); padding: 7px 12px; border-radius: 9px; background: rgba(35,38,51,.05); box-shadow: 0 0 0 1px var(--line) inset; color: var(--t1); }
@@ -698,7 +696,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14p
    "@id": "https://heardly.pro/#org",
    "name": "Heardly",
    "alternateName": ["Heardly для Mac", "Heardly for Mac", "heardly.pro"],
-   "disambiguatingDescription": "Heardly is a Mac app for local dictation and call transcription; it is not heard.ly or the Heardly app in the App Store (book summaries), heardly.io (social lead search), heardly.ie (AI call receptionist) or the Heardle music game. ||| Heardly — приложение для Mac: локальная диктовка и расшифровка звонков; не связано с heard.ly и приложением Heardly в App Store (книжные саммари), heardly.ie (ИИ-ресепшн), heardly.io (поиск клиентов в соцсетях) и игрой Heardle.",
+   "disambiguatingDescription": "Heardly is a Mac app for local dictation and call transcription; it is not heard.ly or the Heardly app in the App Store (book summaries), heardly.io (social lead search), heardly.ie (AI call receptionist) or the Heardle music game. ||| Heardly: приложение для Mac: локальная диктовка и расшифровка звонков; не связано с heard.ly и приложением Heardly в App Store (книжные саммари), heardly.ie (ИИ-ресепшн), heardly.io (поиск клиентов в соцсетях) и игрой Heardle.",
    "url": "https://heardly.pro/",
    "logo": {
     "@type": "ImageObject",
@@ -731,7 +729,7 @@ footer { border-top: 1px solid var(--line); padding: 32px 0 48px; font-size: 14p
    "applicationCategory": "BusinessApplication",
    "operatingSystem": "macOS 14 or later",
    "softwareRequirements": "Apple Silicon Mac (M1 or later), macOS 14 Sonoma or newer",
-   "description": "Heardly is a Mac menu bar app that turns speech into text on the computer itself: dictation into any app, live transcription of calls without a bot, and transcription of audio and video files. Audio never leaves the Mac. ||| Heardly — приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио и видео. Звук не уходит с компьютера.",
+   "description": "Heardly is a Mac menu bar app that turns speech into text on the computer itself: dictation into any app, live transcription of calls without a bot, and transcription of audio and video files. Audio never leaves the Mac. ||| Heardly: приложение для Mac в строке меню: диктовка в любое приложение, живая расшифровка звонков без бота и расшифровка аудио и видео. Звук не уходит с компьютера.",
    "featureList": [
     "Dictation into any app by hotkey",
     "Live call transcription from microphone and app audio, no bot joins the call",
@@ -1001,12 +999,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </div></div>
     </div>
     <div class="tour-steps">
-      <article class="step on"><span class="sn">01</span><h3><span lang="ru">Диктовка в&nbsp;любое&nbsp;приложение</span><span lang="en">Dictation into any app</span></h3>
+      <article class="step on"><h3><span lang="ru">Диктовка в&nbsp;любое&nbsp;приложение</span><span lang="en">Dictation into any app</span></h3>
         <p lang="ru">Зажмите горячую клавишу и&nbsp;говорите. Отпустите её, и&nbsp;текст появится там, где стоит курсор: в&nbsp;мессенджере, почте, заметках или коде.</p><p lang="en">Hold your hotkey and talk. Let go, and the text lands where your cursor is: in a messenger, email, notes or code.</p></article>
-      <article class="step"><span class="sn">02</span><h3><span lang="ru">Живой режим: звонки и&nbsp;звук с&nbsp;компьютера</span><span lang="en">Live mode: calls and computer audio</span></h3>
+      <article class="step"><h3><span lang="ru">Живой режим: звонки и&nbsp;звук с&nbsp;компьютера</span><span lang="en">Live mode: calls and computer audio</span></h3>
         <p lang="ru">Heardly слушает микрофон и&nbsp;звук из&nbsp;приложений одновременно и&nbsp;расшифровывает разговор по&nbsp;ходу. Бот в&nbsp;звонок не&nbsp;заходит.</p><p lang="en">Heardly listens to your mic and app audio at once and transcribes the conversation as it happens. No bot joins the call.</p>
         <p class="apps-s">Zoom, Google Meet, Telegram, Microsoft Teams, <span lang="ru">Яндекс Телемост, МТС Линк, </span>FaceTime</p></article>
-      <article class="step"><span class="sn">03</span><h3><span lang="ru">Расшифровка аудио и&nbsp;видео</span><span lang="en">Audio and video transcription</span></h3>
+      <article class="step"><h3><span lang="ru">Расшифровка аудио и&nbsp;видео</span><span lang="en">Audio and video transcription</span></h3>
         <p lang="ru">Перетащите запись в&nbsp;раздел «Файлы». Heardly расшифрует её в&nbsp;фоне, а&nbsp;готовый текст с&nbsp;таймкодами можно сохранить в&nbsp;DOCX, PDF, субтитры или таблицу.</p><p lang="en">Drop a recording into Files. Heardly transcribes it in the background, and you can save the timestamped text as DOCX, PDF, subtitles or a spreadsheet.</p></article>
     </div>
   </div>
@@ -1051,9 +1049,6 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <text class="i-lab m" x="30" y="72"><tspan class="ru">Я:</tspan><tspan class="en">Me:</tspan></text><rect class="i-bar" x="46" y="67" width="110" height="6" rx="3"/>
   <text class="i-lab a" x="30" y="87"><tspan class="ru">Компьютер:</tspan><tspan class="en">Computer:</tspan></text><rect class="i-bar" x="78" y="82" width="96" height="6" rx="3"/>
   <text class="i-lab m" x="30" y="102"><tspan class="ru">Я:</tspan><tspan class="en">Me:</tspan></text><rect class="i-bar t" x="46" y="97" width="0" height="6" rx="3"><animate attributeName="width" values="0;84;84" keyTimes="0;.6;1" dur="2.8s" repeatCount="indefinite"/></rect>
-  <rect class="i-badge" x="30" y="112" width="160" height="13" rx="6.5"/>
-  <use href="#i-lock" x="36" y="114.5" width="8" height="8" class="i-badge-ic"/>
-  <text class="i-badge-t" x="48" y="121.5"><tspan class="ru">расшифровка на этом компьютере</tspan><tspan class="en">transcribed on this computer</tspan></text>
 </g>
 <polygon class="i-srv s-y" points="494.2,365.0 598.1,425.0 598.1,451.0 494.2,391.0"/><polygon class="i-srv s-x" points="702.1,365.0 598.1,425.0 598.1,451.0 702.1,391.0"/><polygon class="i-srv s-t" points="598.1,305.0 702.1,365.0 598.1,425.0 494.2,365.0"/>
 <g transform="matrix(0.8660,0.5000,0,1,494.2,365.0)"><circle class="i-led" cx="14" cy="13" r="3"/><rect class="i-slot" x="26" y="11" width="56" height="4" rx="2"/></g>
@@ -1296,8 +1291,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <details><summary><span lang="ru">Какие файлы можно расшифровать?</span><span lang="en">Which files can it transcribe?</span></summary><p lang="ru">Аудио и&nbsp;видео: MP3, M4A, WAV, AIFF, MP4, MOV. Перетащите файл в&nbsp;«Историю транскрипций», и&nbsp;текст с&nbsp;таймкодами появится там&nbsp;же.</p><p lang="en">Audio and video: MP3, M4A, WAV, AIFF, MP4, MOV. Drop a file into Transcription History and the text with timestamps appears right there.</p></details>
       <details><summary><span lang="ru">Где хранятся расшифровки?</span><span lang="en">Where are my transcripts stored?</span></summary><p lang="ru">На&nbsp;вашем компьютере, в&nbsp;папке «<span class="noic">Документы → Heardly</span>». Папку можно сменить. Звук и&nbsp;текст на&nbsp;сервер не&nbsp;уходят.</p><p lang="en">On your computer, in <span class="noic">Documents → Heardly</span>. You can pick another folder. Audio and text never go to a server.</p></details>
       <details><summary><span lang="ru">Чем лучше встроенной диктовки macOS?</span><span lang="en">Why not built-in macOS dictation?</span></summary><p lang="ru">Встроенная диктовка не&nbsp;расшифровывает звонки и&nbsp;файлы. В&nbsp;Heardly диктовка, звонки и&nbsp;файлы собраны в&nbsp;одном приложении и&nbsp;работают без интернета.</p><p lang="en">Built-in dictation doesn't transcribe calls or files. Heardly does dictation, calls and files in one app, all offline.</p></details>
-      <details><summary><span lang="ru">Узнает ли собеседник, что я&nbsp;записываю?</span><span lang="en">Will the other person know?</span></summary><p lang="ru">В&nbsp;списке участников Heardly нет. Правила записи разговоров в&nbsp;разных странах разные, предупреждать собеседников — ваша ответственность.</p><p lang="en">Heardly isn't in the participant list. Recording laws differ by country; telling people is your responsibility.</p></details>
-      <details><summary><span lang="ru">На&nbsp;скольких компьютерах работает Pro?</span><span lang="en">How many computers can use Pro?</span></summary><p lang="ru">На&nbsp;любом числе. Первый подключается сам, каждый следующий — кодом из&nbsp;письма на&nbsp;вашу почту.</p><p lang="en">As many as you like. The first one connects on its own, each next one with a code sent to your email.</p></details>
+      <details><summary><span lang="ru">Узнает ли собеседник, что я&nbsp;записываю?</span><span lang="en">Will the other person know?</span></summary><p lang="ru">В&nbsp;списке участников Heardly нет. Правила записи разговоров в&nbsp;разных странах разные, предупреждать собеседников: это ваша ответственность.</p><p lang="en">Heardly isn't in the participant list. Recording laws differ by country; telling people is your responsibility.</p></details>
+      <details><summary><span lang="ru">На&nbsp;скольких компьютерах работает Pro?</span><span lang="en">How many computers can use Pro?</span></summary><p lang="ru">На&nbsp;любом числе. Первый подключается сам, каждый следующий подключается кодом из&nbsp;письма на&nbsp;вашу почту.</p><p lang="en">As many as you like. The first one connects on its own, each next one with a code sent to your email.</p></details>
       <details><summary><span lang="ru">Что будет после 14 дней?</span><span lang="en">What happens after 14 days?</span></summary><p lang="ru">Останется бесплатная версия: диктовка без&nbsp;лимита, 40&nbsp;минут звонков и&nbsp;40&nbsp;минут файлов в&nbsp;месяц, экспорт в&nbsp;TXT и&nbsp;SRT. Минуты обновляются раз в&nbsp;месяц. Безлимит и&nbsp;команда heardly остаются в&nbsp;Pro.</p><p lang="en">You keep the free version: unlimited dictation, 40 minutes of calls and 40 minutes of files a month, export to TXT and SRT. The minutes renew every month. Unlimited use and the heardly command are Pro.</p></details>
       <details><summary><span lang="ru">Что если минуты кончатся посреди звонка?</span><span lang="en">What if the minutes run out mid-call?</span></summary><p lang="ru">Запись не&nbsp;оборвётся: Heardly допишет ещё до&nbsp;20&nbsp;минут, а&nbsp;то, что вышло сверх лимита, вычтет из&nbsp;следующего месяца. С&nbsp;файлами так не&nbsp;получится: файл длиннее остатка минут бесплатно не&nbsp;расшифровать.</p><p lang="en">The recording won't stop: Heardly keeps going for up to 20 more minutes and takes them from next month. Files work differently: a file longer than the minutes you have left can't be transcribed on the free plan.</p></details>
       <details><summary><span lang="ru">Деньги спишутся автоматически?</span><span lang="en">Will I be charged automatically?</span></summary><p lang="ru">Нет. Вы платите российской картой один раз за&nbsp;месяц или год. Когда срок подойдёт к&nbsp;концу, Heardly напомнит, а&nbsp;продлите вы сами.</p><p lang="en">No. You pay once for a month or a year, by Russian bank card. Heardly reminds you near the end, and you renew yourself.</p></details>
@@ -1386,7 +1381,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   };
   const T = {
     ru: { refOk: (p, o) => "По приглашению: " + p + " вместо " + o + " за первую оплату.", refPay: p => "Оплатить " + p,
-          refNo: { self: "Пригласить самого себя нельзя.", same_device: "Пригласить самого себя нельзя.", already_used: "Скидка по приглашению — только на первую оплату.", not_first_payment: "Скидка по приглашению — только на первую оплату.", closed: "Программа приглашений закончилась.", unknown_code: "Код приглашения не найден." },
+          refNo: { self: "Пригласить самого себя нельзя.", same_device: "Пригласить самого себя нельзя.", already_used: "Скидка по приглашению действует только на первую оплату.", not_first_payment: "Скидка по приглашению действует только на первую оплату.", closed: "Программа приглашений закончилась.", unknown_code: "Код приглашения не найден." },
           refRejected: "Скидка не применилась. Нажмите ещё раз, чтобы оплатить по обычной цене.",
           refPh: "Код или email пригласившего", refAria: "Код приглашения",
           email: "Введите email: на него оформится подписка", fail: "Не получилось создать оплату. Попробуйте ещё раз или напишите в поддержку.", wait: "Создаём оплату…", agree: "Отметьте согласие на обработку персональных данных",
