@@ -50,6 +50,16 @@ Visitors read on a Mac (the only platform the app supports), often in a browser 
 - Quality bar named by the owner: Wispr Flow, Granola, Apple product pages, betterstack.com, lovable.dev, gradientshub.com, decimals.co, linearity.io, raycast.com/keyboard, router.com. Do not copy.
 - Landing form (owner, 2026-10-21): no page-wide metaphor. A high-end product landing that shows the real product and every feature working, with a full demo screen of dictation, live mode and file transcription, lots of air, moderate smooth motion. Metaphor directions (stenographer, court record) were rejected.
 
+## SEO Rollout Rules
+
+Protection against a site-wide Google penalty for mass-produced low-value pages (owner, 2026-12-27). Applies to every new SEO page: `vs/`, `use-cases/`, `guides/` and anything similar.
+
+- Publish in batches of 5–10 pages at most. Never dump a whole list of generated pages at once.
+- Every page is edited by hand before it goes live. It must carry real facts about Heardly from this file (modes, limits, prices, what goes online, macOS 14+ / Apple Silicon only). No invented numbers, testimonials, user counts or benchmarks; competitor facts only from their official sites with the check date.
+- A page that differs from its neighbours only by a swapped keyword or competitor name does not ship. Each page needs its own answer to its own query.
+- Two weeks after a batch goes live, open Search Console and check impressions for the whole site, not just the new pages. If site-wide impressions dropped, stop publishing, pull or rework the last batch, and only then continue.
+- Record per batch: date, page list, Search Console impressions before and after.
+
 ## Evidence on Hand
 
 Internal benchmarks exist (`.finetune-data/bench-2026-10-18/`) but are not used on the site; competitor facts verified on official sites 2026-10-21 (`landing-brain/sessions/heardly/competitors.md`); Apple notarization since v1.6.10. Absent and must not be invented: testimonials, user counts, customer logos, press.
