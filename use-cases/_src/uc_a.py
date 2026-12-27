@@ -108,8 +108,8 @@ PAGES["meeting-summary"] = {
              "Чат может перепутать «к среде» и «в среду». Прежде чем рассылать резюме, откройте запись и проверьте сроки по времени реплики.",
              "A chat can mix up “by Wednesday” and “on Wednesday”. Before you send the summary, open the recording and check the dates at the time of the line."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac: распознавание идёт локально. Текст звонка уходит туда, куда вы его отправили: в чат, в который вставили расшифровку, или — в варианте Б — на сервер-посредник Heardly и в подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
-             'Audio never leaves your Mac: recognition is local. The call text goes where you send it: to the chat you pasted it into or, in option B, to the Heardly relay and the connected chat. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
+             'Звук не покидает Mac: распознавание идёт локально. Текст звонка уходит туда, куда вы его отправили: в чат, в который вставили расшифровку, или — в варианте Б — на сервер Heardly и в подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
+             'Audio never leaves your Mac: recognition is local. The call text goes where you send it: to the chat you pasted it into or, in option B, to the Heardly server and the connected chat. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
         ])
     ),
 }
@@ -215,8 +215,8 @@ PAGES["catch-up-live"] = {
              "Реплики подписаны «Я» и «Компьютер» по источнику звука; голоса Heardly не различает. Чат узнаёт Андрея и Марину только по обращениям в разговоре.",
              "Lines are labelled “Me” and “Computer” by sound source; Heardly does not tell voices apart. The chat only learns who Andrew and Marina are from how people address each other."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             "Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка (не звук) каждые 1–2 секунды уходит на сервер-посредник Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Heardly никого не уведомляет о записи, поэтому предупредите участников. Подробнее — <a href=\"../docs/mcp-copilot.html#privacy\">о приватности</a>.",
-             "Audio never leaves your Mac. While “Live call in chats” is on, the call text (not the audio) goes to the Heardly relay and the connected chat every 1–2 seconds. Turn the switch off for sensitive calls. Heardly does not notify anyone about the recording, so tell the participants. Details are in <a href=\"../docs/mcp-copilot.html#privacy\">the privacy section</a>."),
+             "Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка (не звук) каждые 1–2 секунды уходит на сервер Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Heardly никого не уведомляет о записи, поэтому предупредите участников. Подробнее — <a href=\"../docs/mcp-copilot.html#privacy\">о приватности</a>.",
+             "Audio never leaves your Mac. While “Live call in chats” is on, the call text (not the audio) goes to the Heardly server and the connected chat every 1–2 seconds. Turn the switch off for sensitive calls. Heardly does not notify anyone about the recording, so tell the participants. Details are in <a href=\"../docs/mcp-copilot.html#privacy\">the privacy section</a>."),
         ])
     ),
 }
@@ -326,8 +326,8 @@ PAGES["foreign-language-call"] = {
              "Сильный акцент, плохая связь и перебивания снижают качество распознавания. Если чат переводит странную фразу, посмотрите оригинал в окне живой расшифровки.",
              "Strong accents, a bad connection and people talking over each other lower recognition quality. If the chat translates a strange sentence, look at the original in the live window."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             "Звук не покидает Mac, распознавание локальное. Текст звонка (не звук) уходит на сервер-посредник Heardly и в подключённый чат, пока включён «Живой звонок в чатах»; вставленный вручную текст уходит в тот чат, куда вы его вставили. Предупредите участников, что идёт запись: Heardly никого не уведомляет. Подробнее — <a href=\"../docs/mcp-copilot.html#privacy\">о приватности</a>.",
-             "Audio never leaves your Mac; recognition is local. The call text (not the audio) goes to the Heardly relay and the connected chat while “Live call in chats” is on; text you paste goes to the chat you paste it into. Tell participants the call is recorded: Heardly does not notify anyone. Details are in <a href=\"../docs/mcp-copilot.html#privacy\">the privacy section</a>."),
+             "Звук не покидает Mac, распознавание локальное. Текст звонка (не звук) уходит на сервер Heardly и в подключённый чат, пока включён «Живой звонок в чатах»; вставленный вручную текст уходит в тот чат, куда вы его вставили. Предупредите участников, что идёт запись: Heardly никого не уведомляет. Подробнее — <a href=\"../docs/mcp-copilot.html#privacy\">о приватности</a>.",
+             "Audio never leaves your Mac; recognition is local. The call text (not the audio) goes to the Heardly server and the connected chat while “Live call in chats” is on; text you paste goes to the chat you paste it into. Tell participants the call is recorded: Heardly does not notify anyone. Details are in <a href=\"../docs/mcp-copilot.html#privacy\">the privacy section</a>."),
         ])
     ),
 }

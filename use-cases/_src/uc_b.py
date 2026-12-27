@@ -120,11 +120,11 @@ PAGES["sales-copilot"] = {
              "Heardly показывает фразу, когда человек её закончил, и только потом чат решает, нужна ли подсказка. Между словом клиента и подсказкой проходит пауза, так что мгновенной реакции на возражение ждать не стоит. Помощник слушает звонок всё время, и на долгих звонках это может расходовать лимит вашей подписки на чат.",
              "Heardly shows a phrase once the person has finished it, and only then does the chat decide whether a hint is needed. There is a pause between the client’s words and the hint, so do not expect an instant reaction to an objection. The assistant listens for the whole call, and on long calls that can use up your chat subscription’s limit."),
             ("tip-verified", "Что проверено", "What is verified",
-             "Мы проверили Claude Code и Claude Desktop. Запуск фразой в ChatGPT описан по справке OpenAI, мы его не проверяли: пункты меню в вашей версии могут называться иначе. Если подсказки приходят не на том языке, добавьте в строку о клиенте, на каком языке писать.",
-             "We tested Claude Code and Claude Desktop. Starting by phrase in ChatGPT follows OpenAI’s help and we have not tested it, so menu items in your version may be named differently. If hints come in the wrong language, say in the client line which language to use."),
+             "Мы проверили Claude Code, Claude Desktop и ChatGPT. Названия пунктов меню в вашей версии могут отличаться. Если подсказки приходят не на том языке, добавьте в строку о клиенте, на каком языке писать.",
+             "We tested Claude Code, Claude Desktop and ChatGPT. Menu items in your version may be named differently. If hints come in the wrong language, say in the client line which language to use."),
             ("tip-privacy", "Что уходит в интернет и кому сказать", "What goes online and who to tell",
-             'Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка раз в одну-две секунды уходит на сервер-посредник Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Предупредите клиента, что вы записываете разговор: Heardly никого об этом не уведомляет. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
-             'Audio never leaves your Mac. While “Live call in chats” is on, the call text goes to the Heardly relay and the connected chat every second or two. Turn the switch off for sensitive calls. Tell the client you are recording: Heardly notifies nobody. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
+             'Звук не покидает Mac. Пока включён «Живой звонок в чатах», текст звонка раз в одну-две секунды уходит на сервер Heardly и в подключённый чат. Для чувствительных звонков выключите переключатель. Предупредите клиента, что вы записываете разговор: Heardly никого об этом не уведомляет. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
+             'Audio never leaves your Mac. While “Live call in chats” is on, the call text goes to the Heardly server and the connected chat every second or two. Turn the switch off for sensitive calls. Tell the client you are recording: Heardly notifies nobody. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
         ])
     ),
 }
@@ -193,8 +193,8 @@ PAGES["own-call-script"] = {
              "The title is up to 60 characters, on one line, with no straight double quotes, curly braces or backticks, and with a letter or a digit. The script is found and started by its title later."),
             ("Текст — до 12 000 знаков, меньше 20 знаков Heardly не примет. Всего можно хранить до 20 своих скриптов.",
              "The text is up to 12,000 characters; under 20 characters is not accepted. You can keep up to 20 of your own scripts."),
-            ("Не кладите в скрипт пароли, закрытые цены и персональные данные клиентов: скрипт хранится на сервере-посреднике Heardly за вашим аккаунтом.",
-             "Do not put passwords, confidential prices or clients’ personal data in a script: it is stored on the Heardly relay under your account."),
+            ("Не кладите в скрипт пароли, закрытые цены и персональные данные клиентов: скрипт хранится на сервере Heardly за вашим аккаунтом.",
+             "Do not put passwords, confidential prices or clients’ personal data in a script: it is stored on the Heardly server under your account."),
         ])
 
         + h2("save", "2. Сохраните его в чате", "2. Save it in the chat")
@@ -269,8 +269,8 @@ PAGES["own-call-script"] = {
              "Скрипт видят чаты, где вы вошли под этим же аккаунтом. Общих рабочих пространств для команды пока нет: если скрипт нужен нескольким менеджерам, им нужен общий аккаунт.",
              "Chats where you are signed in under the same account see the script. There are no shared team workspaces yet: if several managers need one script, they need a shared account."),
             ("tip-limits", "Нет файла со скриптом", "There is no script file",
-             "Файла со скриптом нет: он хранится на сервере-посреднике, а не на вашем Mac. Копию текста держите у себя, чтобы править его и заново отправлять в чат.",
-             "There is no script file: it is stored on the relay, not on your Mac. Keep a copy of the text yourself so you can edit it and send it to the chat again."),
+             "Файла со скриптом нет: он хранится на нашем сервере, а не на вашем Mac. Копию текста держите у себя, чтобы править его и заново отправлять в чат.",
+             "There is no script file: it is stored on our server, not on your Mac. Keep a copy of the text yourself so you can edit it and send it to the chat again."),
             ("tip-verified", "Что проверено", "What is verified",
              "Лимиты (20 скриптов, 12 000 знаков), сохранение под названием и удаление заданы на нашем сервере. Как команда своего скрипта выглядит в вашем клиенте, зависит от клиента. Звук не покидает Mac, а текст звонка во время подсказок уходит на наш сервер и в чат. Предупредите собеседника о записи.",
              "The limits (20 scripts, 12,000 characters), saving under a title and deleting are set on our server. How the command for your own script looks depends on your client. Audio never leaves your Mac, but during hints the call text goes to our server and the chat. Tell the other person about the recording."),
@@ -410,8 +410,8 @@ PAGES["follow-up-email"] = {
              "Heardly ничего не пишет в CRM и не отправляет писем, не знает ваш календарь и участников. Всё это делают коннекторы, которые вы подключили в чате сами. Без них путь один: копировать и вставлять.",
              "Heardly writes nothing into a CRM, sends no emails and does not know your calendar or participants. All of that is done by connectors you added in the chat yourself. Without them the path is copy and paste."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac. В варианте А текст звонка уходит туда, куда вы его вставили: к провайдеру чата. В варианте Б его раз в одну-две секунды получает сервер-посредник Heardly и подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>. Предупредите собеседника, что ведёте запись.',
-             'Audio never leaves your Mac. In option A the call text goes where you paste it: to the chat provider. In option B the Heardly relay and the connected chat receive it every second or two. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>. Tell the other person you are recording.'),
+             'Звук не покидает Mac. В варианте А текст звонка уходит туда, куда вы его вставили: к провайдеру чата. В варианте Б его раз в одну-две секунды получает сервер Heardly и подключённый чат. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>. Предупредите собеседника, что ведёте запись.',
+             'Audio never leaves your Mac. In option A the call text goes where you paste it: to the chat provider. In option B the Heardly server and the connected chat receive it every second or two. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>. Tell the other person you are recording.'),
         ])
     ),
 }
@@ -570,8 +570,8 @@ PAGES["proposal-from-call"] = {
              "Heardly размечает реплики по источнику звука, не по голосу: если рядом с вами говорят двое, обе реплики окажутся под «Я». В звонке по сети клиенты идут под «Компьютер». Кто из них что сказал, чат определит только по обращениям, поэтому на звонке называйте людей по имени.",
              "Heardly labels lines by the source of the sound, not by voice: if two people speak next to you, both lines land under “Me”. In an online call the client’s side comes under “Computer”. The chat can only tell who said what from how people address each other, so use first names on the call."),
             ("tip-privacy", "Что уходит в интернет", "What goes online",
-             'Звук не покидает Mac. Текст звонка уходит на сервер-посредник Heardly и в подключённый чат, а файлы проекта — к провайдеру чата. Для клиентов под NDA заранее сверьтесь с договором и условиями вашего чата. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
-             'Audio never leaves your Mac. The call text goes to the Heardly relay and the connected chat, and the project files go to the chat provider. For clients under NDA, check your contract and your chat’s terms beforehand. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
+             'Звук не покидает Mac. Текст звонка уходит на сервер Heardly и в подключённый чат, а файлы проекта — к провайдеру чата. Для клиентов под NDA заранее сверьтесь с договором и условиями вашего чата. Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.',
+             'Audio never leaves your Mac. The call text goes to the Heardly server and the connected chat, and the project files go to the chat provider. For clients under NDA, check your contract and your chat’s terms beforehand. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.'),
         ])
     ),
 }

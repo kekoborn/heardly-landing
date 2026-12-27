@@ -30,11 +30,11 @@ def video(slug: str, alt_ru: str, alt_en: str) -> str:
 
 
 NOT_VERIFIED_RU = (
-    "Мы проверили подключение Claude Code, Codex и Claude Desktop: вход, чтение звонка, завершение записи, отвязку. "
+    "Мы проверили подключение Claude Code, Codex, Claude Desktop и ChatGPT: вход, чтение звонка, завершение записи, отвязку. "
     "Названия пунктов меню в вашей версии приложения могут отличаться от тех, что здесь."
 )
 NOT_VERIFIED_EN = (
-    "We have tested the Claude Code, Codex and Claude Desktop connections: sign-in, reading a call, the end of a recording, unlinking. "
+    "We have tested the Claude Code, Codex, Claude Desktop and ChatGPT connections: sign-in, reading a call, the end of a recording, unlinking. "
     "Menu names in your version of the app may differ from the ones here."
 )
 
@@ -72,11 +72,11 @@ PAGES["mcp"] = {
 
     <h2 id="how"><span lang="ru">Как это устроено</span><span lang="en">How it works</span></h2>
     <div lang="ru">
-      <p>Распознавание, как и раньше, идёт на вашем Mac. Пока включена функция и идёт запись, Heardly раз в одну-две секунды отправляет на наш сервер-посредник <b>текст</b> звонка, не звук. Чат подключается к этому серверу по протоколу MCP и читает текст. Звонок остаётся доступным для вопросов и после остановки записи — последние три звонка.</p>
+      <p>Распознавание, как и раньше, идёт на вашем Mac. Пока включена функция и идёт запись, Heardly раз в одну-две секунды отправляет на наш сервер <b>текст</b> звонка, не звук. Чат подключается к этому серверу по протоколу MCP и читает текст. Звонок остаётся доступным для вопросов и после остановки записи — последние три звонка.</p>
       <p>Вход без почты и пароля: клиент показывает короткий код, а Heardly на Mac спрашивает, разрешить ли доступ. Подробности и приватность — на странице <a href="mcp-copilot.html#privacy">«Помощник на звонке»</a> и в разделе <a href="privacy.html">Что уходит в интернет</a>.</p>
     </div>
     <div lang="en">
-      <p>Recognition still happens on your Mac. While the feature is on and a call is recording, Heardly sends the call’s <b>text</b>, not audio, to our relay server once every second or two. The chat connects to that server over MCP and reads the text. A call stays available for questions after the recording stops — the last three calls.</p>
+      <p>Recognition still happens on your Mac. While the feature is on and a call is recording, Heardly sends the call’s <b>text</b>, not audio, to our server once every second or two. The chat connects to that server over MCP and reads the text. A call stays available for questions after the recording stops — the last three calls.</p>
       <p>Signing in needs no email or password: the client shows a short code and Heardly on the Mac asks whether to allow access. Details and privacy are on the <a href="mcp-copilot.html#privacy">Call copilot</a> page and in <a href="privacy.html">What leaves your Mac</a>.</p>
     </div>
 
@@ -244,7 +244,7 @@ PAGES["mcp-chatgpt"] = {
 
     <div class="note warn">
       <b><span lang="ru">Доступность зависит от вашего тарифа</span><span lang="en">Availability depends on your plan</span></b>
-      <p><span lang="ru">По справке OpenAI (проверено 8 декабря 2026), подключение своих MCP-серверов в ChatGPT доступно на тарифах Business и Enterprise/Edu; на Pro можно подключать свои MCP-серверы с правами только на чтение. Режим разработчика в актуальной версии включать не нужно: при добавлении вы подтверждаете предупреждение о рисках. Условия OpenAI меняются, поэтому сверяйтесь с их <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">справкой</a>. Мы подключение ChatGPT не проверяли.</span><span lang="en">According to OpenAI’s help (checked 8 December 2026), connecting your own MCP servers in ChatGPT is available on Business and Enterprise/Edu plans; on Pro you can connect custom MCP servers with read-only permissions. In the current version you do not need to turn Developer mode on: you acknowledge a risk warning when you add a server. OpenAI’s terms change, so check their <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">help article</a>. We have not tested the ChatGPT connection ourselves.</span></p>
+      <p><span lang="ru">По справке OpenAI (проверено 8 декабря 2026), подключение своих MCP-серверов в ChatGPT доступно на тарифах Business и Enterprise/Edu; на Pro можно подключать свои MCP-серверы с правами только на чтение. Режим разработчика в актуальной версии включать не нужно: при добавлении вы подтверждаете предупреждение о рисках. Условия OpenAI меняются, поэтому сверяйтесь с их <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">справкой</a>.</span><span lang="en">According to OpenAI’s help (checked 8 December 2026), connecting your own MCP servers in ChatGPT is available on Business and Enterprise/Edu plans; on Pro you can connect custom MCP servers with read-only permissions. In the current version you do not need to turn Developer mode on: you acknowledge a risk warning when you add a server. OpenAI’s terms change, so check their <a href="https://help.openai.com/en/articles/12584461-developer-mode-and-custom-mcp-connectors-for-chatgpt">help article</a>.</span></p>
     </div>
 
     <h2 id="add"><span lang="ru">Добавить коннектор</span><span lang="en">Add the connector</span></h2>
@@ -291,7 +291,7 @@ PAGES["mcp-chatgpt"] = {
     </ul>
     <div class="note warn">
       <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
-      <p><span lang="ru">Подключение ChatGPT у нас не проверялось: шаги собраны по справке OpenAI и могут отличаться в вашей версии интерфейса. {NOT_VERIFIED_RU}</span><span lang="en">We have not tested the ChatGPT connection: the steps follow OpenAI’s help and may differ in your version of the interface. {NOT_VERIFIED_EN}</span></p>
+      <p><span lang="ru">{NOT_VERIFIED_RU}</span><span lang="en">{NOT_VERIFIED_EN}</span></p>
     </div>
 """,
 }
@@ -354,7 +354,7 @@ PAGES["mcp-copilot"] = {
     </table>
     <div class="note warn">
       <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
-      <p><span lang="ru">Из таблицы мы проверили Claude Code, Codex и Claude Desktop. Названия пунктов меню в вашей версии могут отличаться.</span><span lang="en">From this table we tested Claude Code, Codex and Claude Desktop. Menu names in your version may differ.</span></p>
+      <p><span lang="ru">Из таблицы мы проверили Claude Code, Codex, Claude Desktop и ChatGPT. Названия пунктов меню в вашей версии могут отличаться.</span><span lang="en">From this table we tested Claude Code, Codex, Claude Desktop and ChatGPT. Menu names in your version may differ.</span></p>
     </div>
 
     <h2 id="loop"><span lang="ru">Как помощник слушает</span><span lang="en">How the assistant listens</span></h2>

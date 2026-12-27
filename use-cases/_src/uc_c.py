@@ -4,9 +4,9 @@ from ucparts import *
 
 PAGES = {}
 
-PRIV_RU = ('Звук не покидает Mac: распознавание идёт локально. Пока включён «Живой звонок в чатах», <b>текст</b> звонка (не звук) каждые 1–2 секунды уходит на сервер-посредник Heardly и в подключённый чат. '
+PRIV_RU = ('Звук не покидает Mac: распознавание идёт локально. Пока включён «Живой звонок в чатах», <b>текст</b> звонка (не звук) каждые 1–2 секунды уходит на сервер Heardly и в подключённый чат. '
            'Для чувствительных разговоров выключите переключатель в «Настройки → Система». Подробнее — в разделе <a href="../docs/mcp-copilot.html#privacy">о приватности</a>.')
-PRIV_EN = ('Audio never leaves your Mac: recognition is local. While “Live call in chats” is on, the call <b>text</b> (not audio) goes to the Heardly relay and to the connected chat every 1–2 seconds. '
+PRIV_EN = ('Audio never leaves your Mac: recognition is local. While “Live call in chats” is on, the call <b>text</b> (not audio) goes to the Heardly server and to the connected chat every 1–2 seconds. '
            'For sensitive conversations, turn the switch off in Settings → System. Details are in <a href="../docs/mcp-copilot.html#privacy">the privacy section</a>.')
 
 # ───────────────────────────────────────────── custdev-interview
@@ -65,8 +65,8 @@ PAGES["custdev-interview"] = {
                  "start the call assistant, custdev. An interview about weekly reporting at small agencies.",
                  "Запрос для ChatGPT", "Prompt for ChatGPT")
         + note("warn", "Проверено только в Claude Code", "Verified in Claude Code only",
-               "Мы проверили запуск в Claude Code, Codex и Claude Desktop. В других клиентах следуйте их справке: меню и названия могут отличаться.",
-               "We tested starting the assistant in Claude Code, Codex and Claude Desktop. In other clients follow their help: menus and names may differ.")
+               "Мы проверили запуск в Claude Code, Codex, Claude Desktop и ChatGPT. В других клиентах следуйте их справке: меню и названия могут отличаться.",
+               "We tested starting the assistant in Claude Code, Codex, Claude Desktop and ChatGPT. In other clients follow their help: menus and names may differ.")
 
         + h2("during", "3. Ведите интервью, глядя на карточку", "3. Run the interview and glance at the card")
         + p("Подсказка — две строки. В первой таймкод реплики респондента и вопрос, который можно сразу произнести. Во второй этап скрипта и зачем он нужен. Вот как это выглядит после ответа про отчёт:",
@@ -337,8 +337,8 @@ PAGES["hiring-interview"] = {
         + prompt("запусти помощника на звонке, interview. Позиция — продакт-менеджер. Важно: личный вклад, цифры, как принимает решения.",
                  "start the call assistant, interview. The role is product manager. What matters: personal contribution, numbers, how they make decisions.",
                  "Запрос для ChatGPT", "Prompt for ChatGPT")
-        + p("В claude.ai и Claude Desktop помощника выбирают в меню «+» → Heardly. Запуск мы проверили в Claude Code, Codex и Claude Desktop; в других клиентах следуйте их справке.",
-            "In claude.ai and Claude Desktop you pick the assistant from the “+” menu → Heardly. We tested starting it in Claude Code, Codex and Claude Desktop; in other clients follow their help.")
+        + p("В claude.ai и Claude Desktop помощника выбирают в меню «+» → Heardly. Запуск мы проверили в Claude Code, Codex, Claude Desktop и ChatGPT; в других клиентах следуйте их справке.",
+            "In claude.ai and Claude Desktop you pick the assistant from the “+” menu → Heardly. We tested starting it in Claude Code, Codex, Claude Desktop and ChatGPT; in other clients follow their help.")
         + fig("hiring-interview-card", "Карточка Heardly Live: кандидат сказал «мы запустили онбординг», подсказка — «А что делали лично вы в этом запуске?»",
               "The Heardly Live card: the candidate said “we launched onboarding” and the hint is “What did you personally do in that launch?”")
         + p("Встроенный сценарий идёт по блокам: знакомство, проекты, решения, работа в команде, мотивация, вопросы кандидата. На любое «мы» он советует уточнить «А что делали лично вы?», на общие слова просит пример и цифры. Он не подсказывает ответов и не оценивает вслух. Если блок не закрыт, напомнит о нём.",
