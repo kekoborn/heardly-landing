@@ -65,8 +65,8 @@ PAGES["custdev-interview"] = {
                  "start the call assistant, custdev. An interview about weekly reporting at small agencies.",
                  "Запрос для ChatGPT", "Prompt for ChatGPT")
         + note("warn", "Проверено только в Claude Code", "Verified in Claude Code only",
-               "Из способов запуска на живом сервере проверен только Claude Code. В других клиентах следуйте их справке: меню и названия могут отличаться.",
-               "Of the ways to start the assistant, only Claude Code was verified on the live server. In other clients follow their help: menus and names may differ.")
+               "Мы проверили запуск в Claude Code, Codex и Claude Desktop. В других клиентах следуйте их справке: меню и названия могут отличаться.",
+               "We tested starting the assistant in Claude Code, Codex and Claude Desktop. In other clients follow their help: menus and names may differ.")
 
         + h2("during", "3. Ведите интервью, глядя на карточку", "3. Run the interview and glance at the card")
         + p("Подсказка — две строки. В первой таймкод реплики респондента и вопрос, который можно сразу произнести. Во второй этап скрипта и зачем он нужен. Вот как это выглядит после ответа про отчёт:",
@@ -337,8 +337,8 @@ PAGES["hiring-interview"] = {
         + prompt("запусти помощника на звонке, interview. Позиция — продакт-менеджер. Важно: личный вклад, цифры, как принимает решения.",
                  "start the call assistant, interview. The role is product manager. What matters: personal contribution, numbers, how they make decisions.",
                  "Запрос для ChatGPT", "Prompt for ChatGPT")
-        + p("В claude.ai и Claude Desktop помощника выбирают в меню «+» → Heardly. Из способов запуска на живом сервере проверен только Claude Code, в других клиентах следуйте их справке.",
-            "In claude.ai and Claude Desktop you pick the assistant from the “+” menu → Heardly. Of the ways to start it, only Claude Code was verified on the live server; in other clients follow their help.")
+        + p("В claude.ai и Claude Desktop помощника выбирают в меню «+» → Heardly. Запуск мы проверили в Claude Code, Codex и Claude Desktop; в других клиентах следуйте их справке.",
+            "In claude.ai and Claude Desktop you pick the assistant from the “+” menu → Heardly. We tested starting it in Claude Code, Codex and Claude Desktop; in other clients follow their help.")
         + fig("hiring-interview-card", "Карточка Heardly Live: кандидат сказал «мы запустили онбординг», подсказка — «А что делали лично вы в этом запуске?»",
               "The Heardly Live card: the candidate said “we launched onboarding” and the hint is “What did you personally do in that launch?”")
         + p("Встроенный сценарий идёт по блокам: знакомство, проекты, решения, работа в команде, мотивация, вопросы кандидата. На любое «мы» он советует уточнить «А что делали лично вы?», на общие слова просит пример и цифры. Он не подсказывает ответов и не оценивает вслух. Если блок не закрыт, напомнит о нём.",

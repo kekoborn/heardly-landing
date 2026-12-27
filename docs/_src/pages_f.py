@@ -30,14 +30,12 @@ def video(slug: str, alt_ru: str, alt_en: str) -> str:
 
 
 NOT_VERIFIED_RU = (
-    "Проверено на живом сервере подключение Claude Code и Codex (вход, чтение звонка, завершение записи, отвязка). "
-    "Остальные команды и шаги собраны по справке самих клиентов и у нас не запускались: "
-    "названия пунктов меню в вашей версии приложения могут отличаться."
+    "Мы проверили подключение Claude Code, Codex и Claude Desktop: вход, чтение звонка, завершение записи, отвязку. "
+    "Названия пунктов меню в вашей версии приложения могут отличаться от тех, что здесь."
 )
 NOT_VERIFIED_EN = (
-    "On the live server we have verified the Claude Code and Codex connections (sign-in, reading a call, the end of a recording, unlinking). "
-    "The other commands and steps follow the clients' own help and have not been run by us: "
-    "menu names in your version of the app may differ."
+    "We have tested the Claude Code, Codex and Claude Desktop connections: sign-in, reading a call, the end of a recording, unlinking. "
+    "Menu names in your version of the app may differ from the ones here."
 )
 
 # ───────────────────────────────────────────────────────────── overview
@@ -103,8 +101,8 @@ PAGES["mcp"] = {
     </table>
 
     <div class="note warn">
-      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
-      <p><span lang="ru">{NOT_VERIFIED_RU} В Claude Desktop (чат) подключение не проверялось вовсе.</span><span lang="en">{NOT_VERIFIED_EN} In Claude Desktop (chat) the connection has not been tested at all.</span></p>
+      <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
+      <p><span lang="ru">{NOT_VERIFIED_RU}</span><span lang="en">{NOT_VERIFIED_EN}</span></p>
     </div>
 
     <h2 id="next"><span lang="ru">Дальше</span><span lang="en">Next</span></h2>
@@ -217,7 +215,7 @@ PAGES["mcp-claude"] = {
     <p lang="en" class="d-small">The images are drawn for the docs: the interface is simplified and the lines are made up.</p>
 
     <div class="note warn">
-      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
       <p><span lang="ru">{NOT_VERIFIED_RU}</span><span lang="en">{NOT_VERIFIED_EN}</span></p>
     </div>
 
@@ -292,7 +290,7 @@ PAGES["mcp-chatgpt"] = {
       <li><b>The card does not update.</b> Check that a recording is running in Heardly and the Mac is awake.</li>
     </ul>
     <div class="note warn">
-      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
+      <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
       <p><span lang="ru">Подключение ChatGPT у нас не проверялось: шаги собраны по справке OpenAI и могут отличаться в вашей версии интерфейса. {NOT_VERIFIED_RU}</span><span lang="en">We have not tested the ChatGPT connection: the steps follow OpenAI’s help and may differ in your version of the interface. {NOT_VERIFIED_EN}</span></p>
     </div>
 """,
@@ -355,8 +353,8 @@ PAGES["mcp-copilot"] = {
       <tr><td>ChatGPT</td><td><span lang="ru">Напишите: «запусти помощника на звонке, продажи».</span><span lang="en">Write: “start the call assistant, sales”.</span></td></tr>
     </table>
     <div class="note warn">
-      <b><span lang="ru">Что проверено, а что нет</span><span lang="en">What is verified and what is not</span></b>
-      <p><span lang="ru">Из таблицы на живом сервере проверены Claude Code и Codex. Остальные способы собраны по описанию клиентов и могут выглядеть иначе в вашей версии; Claude Desktop у нас не проверялся.</span><span lang="en">From this table Claude Code and Codex were verified on the live server. The other ways follow the clients’ descriptions and may look different in your version; Claude Desktop has not been tested by us.</span></p>
+      <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
+      <p><span lang="ru">Из таблицы мы проверили Claude Code, Codex и Claude Desktop. Названия пунктов меню в вашей версии могут отличаться.</span><span lang="en">From this table we tested Claude Code, Codex and Claude Desktop. Menu names in your version may differ.</span></p>
     </div>
 
     <h2 id="loop"><span lang="ru">Как помощник слушает</span><span lang="en">How the assistant listens</span></h2>
