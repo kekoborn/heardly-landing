@@ -18,7 +18,7 @@ def video(slug: str, alt_ru: str, alt_en: str) -> str:
     one = (
         '<figure class="vid" lang="{lang}">'
         '<video autoplay muted loop playsinline preload="metadata" poster="video/{base}.webp" '
-        'aria-label="{alt}" width="1230" height="705">'
+        'aria-label="{alt}" width="1230" height="708">'
         '<source src="video/{base}.mp4" type="video/mp4"></video>'
         '<figcaption>{cap}</figcaption></figure>'
     )
@@ -121,7 +121,7 @@ PAGES["mcp-claude"] = {
     "lede_ru": "Добавьте адрес Heardly в claude.ai, Claude Desktop или Claude Code, сверьте короткий код в окне на Mac — и можно писать @Heardly.",
     "lede_en": "Add the Heardly address to claude.ai, Claude Desktop or Claude Code, compare the short code in the window on your Mac, and you can type @Heardly.",
     "body": f"""
-    {video("mcp-claude", "Подключение Claude: добавить коннектор, вставить адрес, сверить код, разрешить в Heardly, написать @Heardly.", "Connecting Claude: add a connector, paste the address, compare the code, allow in Heardly, type @Heardly.")}
+    {video("mcp-claude", "Подключение Claude по шагам: Plugins → Add → Add custom connector, адрес, Connect, сверка кода, @Heardly в чате.", "Connecting Claude step by step: Plugins → Add → Add custom connector, the address, Connect, comparing the code, @Heardly in the chat.")}
 
     <div class="note pro">
       <b><span lang="ru">Перед началом</span><span lang="en">Before you start</span></b>
@@ -240,7 +240,7 @@ PAGES["mcp-chatgpt"] = {
     "lede_ru": "ChatGPT подключается к Heardly по адресу, как свой коннектор: пока Heardly не опубликован в каталоге ChatGPT, добавляйте его вручную.",
     "lede_en": "ChatGPT connects to Heardly by address as a custom connector: until Heardly is published in the ChatGPT catalog, you add it by hand.",
     "body": f"""
-    {video("mcp-chatgpt", "Подключение ChatGPT: свой коннектор, адрес, код, разрешить в Heardly, @Heardly.", "Connecting ChatGPT: a custom connector, the address, the code, allow in Heardly, @Heardly.")}
+    {video("mcp-chatgpt", "Подключение ChatGPT по шагам: Plugins → «+» → Add custom MCP server, адрес, Install, сверка кода, @Heardly в чате.", "Connecting ChatGPT step by step: Plugins → “+” → Add custom MCP server, the address, Install, comparing the code, @Heardly in the chat.")}
 
     <div class="note warn">
       <b><span lang="ru">Доступность зависит от вашего тарифа</span><span lang="en">Availability depends on your plan</span></b>
@@ -256,8 +256,8 @@ PAGES["mcp-chatgpt"] = {
       </li>
       <li>
         <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
-        <div lang="ru"><p>Название — Heardly, адрес — <code>{MCP_URL}</code>, авторизация — OAuth. Отметьте I understand and want to continue и нажмите Create as a plugin.</p></div>
-        <div lang="en"><p>Name it Heardly, use <code>{MCP_URL}</code> as the address and OAuth for authentication. Tick I understand and want to continue and press Create as a plugin.</p></div>
+        <div lang="ru"><p>Название — Heardly, адрес — <code>{MCP_URL}</code>, авторизация — OAuth. Отметьте I understand and want to continue и нажмите Create as a plugin, затем Install.</p></div>
+        <div lang="en"><p>Name it Heardly, use <code>{MCP_URL}</code> as the address and OAuth for authentication. Tick I understand and want to continue and press Create as a plugin, then Install.</p></div>
       </li>
       <li>
         <b><span lang="ru">Сверьте код</span><span lang="en">Compare the code</span></b>
