@@ -107,23 +107,23 @@
     <h2 id="web"><span lang="ru">claude.ai и Claude Desktop</span><span lang="en">claude.ai and Claude Desktop</span></h2>
     <ol class="steps">
       <li>
-        <b><span lang="ru">Откройте настройки коннекторов</span><span lang="en">Open the connector settings</span></b>
-        <div lang="ru"><p>Настройки → Коннекторы → «Добавить свой коннектор».</p></div>
-        <div lang="en"><p>Settings → Connectors → “Add custom connector”.</p></div>
+        <b><span lang="ru">Откройте добавление коннектора</span><span lang="en">Open the custom connector dialog</span></b>
+        <div lang="ru"><p>Слева откройте Plugins, нажмите Add → Add custom connector. Если вместо Plugins у вас Customize, откройте там Connectors.</p></div>
+        <div lang="en"><p>Open Plugins in the sidebar, press Add → Add custom connector. If you see Customize instead of Plugins, open Connectors there.</p></div>
       </li>
       <li>
         <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
-        <div lang="ru"><p>В поле «Название» напишите Heardly, в поле адреса вставьте <code>https://live.heardly.pro/mcp</code> и подтвердите.</p></div>
-        <div lang="en"><p>Type Heardly in the Name field, paste <code>https://live.heardly.pro/mcp</code> into the address field and confirm.</p></div>
+        <div lang="ru"><p>Вставьте <code>https://live.heardly.pro/mcp</code> и нажмите Continue. Проверьте название и способ входа OAuth, нажмите Add, затем Connect.</p></div>
+        <div lang="en"><p>Paste <code>https://live.heardly.pro/mcp</code> and press Continue. Check the name and the OAuth sign-in method, press Add, then Connect.</p></div>
       </li>
     </ol>
     <figure lang="ru">
-      <img src="img/mcp-claude-connector.png" alt="Окно «Добавить свой коннектор» в настройках Claude: название Heardly и вставленный адрес сервера">
-      <figcaption><span lang="ru">Окно добавления своего коннектора: название и адрес.</span><span lang="en">The custom connector dialog: a name and the address.</span></figcaption>
+      <img src="img/mcp-claude-connector.png" alt="Окно Add custom connector в Claude: адрес сервера, название Heardly и вход через OAuth">
+      <figcaption><span lang="ru">Окно добавления своего коннектора: адрес, название и способ входа.</span><span lang="en">The custom connector dialog: the address, the name and the sign-in method.</span></figcaption>
     </figure>
     <figure lang="en">
-      <img src="img/mcp-claude-connector-en.png" alt="The Add custom connector dialog in Claude settings: the name Heardly and the pasted server address">
-      <figcaption><span lang="ru">Окно добавления своего коннектора: название и адрес.</span><span lang="en">The custom connector dialog: a name and the address.</span></figcaption>
+      <img src="img/mcp-claude-connector-en.png" alt="The Add custom connector dialog in Claude: the server address, the name Heardly and OAuth sign-in">
+      <figcaption><span lang="ru">Окно добавления своего коннектора: адрес, название и способ входа.</span><span lang="en">The custom connector dialog: the address, the name and the sign-in method.</span></figcaption>
     </figure>
     <div lang="ru">
       <p>То же из терминала: <code>claude mcp add --web heardly https://live.heardly.pro/mcp</code> (нужен платный план Claude).</p>
@@ -200,15 +200,15 @@
       <figcaption><span lang="ru">Окно Heardly на Mac. Разрешайте, только если код совпадает.</span><span lang="en">The Heardly window on the Mac. Allow only if the code matches.</span></figcaption>
     </figure>
     <figure lang="ru">
-      <img src="img/mcp-live-card.png" alt="Чат: сообщение @Heardly и карточка Heardly Live со статусом записи, репликами и блоком подсказок">
+      <img src="img/mcp-live-card.png" alt="Чат: сообщение @Heardly и карточка Heardly Live со статусом записи и репликами">
       <figcaption><span lang="ru">Результат: карточка живого звонка прямо в чате.</span><span lang="en">The result: the live call card right in the chat.</span></figcaption>
     </figure>
     <figure lang="en">
-      <img src="img/mcp-live-card-en.png" alt="A chat with the message @Heardly and a Heardly Live card showing the recording status, call lines and a hints block">
+      <img src="img/mcp-live-card-en.png" alt="A chat with the message @Heardly and a Heardly Live card showing the recording status and call lines">
       <figcaption><span lang="ru">Результат: карточка живого звонка прямо в чате.</span><span lang="en">The result: the live call card right in the chat.</span></figcaption>
     </figure>
-    <p lang="ru" class="d-small">Снимки нарисованы для документации: интерфейс упрощён, реплики вымышлены.</p>
-    <p lang="en" class="d-small">The images are drawn for the docs: the interface is simplified and the lines are made up.</p>
+    <p lang="ru" class="d-small">Окна Claude, терминала и чата нарисованы и упрощены, реплики вымышлены. Окно Heardly и карточка звонка настоящие.</p>
+    <p lang="en" class="d-small">The Claude, terminal and chat windows are drawn and simplified, and the lines are made up. The Heardly window and the call card are real.</p>
 
     <div class="note warn">
       <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>

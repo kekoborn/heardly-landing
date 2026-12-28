@@ -99,7 +99,7 @@ SHELL = """<!doctype html>
 # Английские alt'ы к снимкам: русский текст в alt на английской странице читался бы
 # скринридером как мусор, поэтому у каждого кадра своя подпись.
 ALT_EN = {
-    "menubar-popup": "The Heardly menu bar panel: record button, microphone and app audio switches, word statistics and a file drop zone",
+    "menubar-popup": "The Heardly menu bar panel: record button, microphone and app audio switches, and a file drop zone",
     "settings-general": "The General section of Heardly settings: shortcut, dictation activation, microphone and recognition language",
     "settings-dictation": "The Dictation section: view, mini view position, replacement list and the Other apps’ sound row",
     "settings-recordings": "The Recordings section: the transcripts folder path and the button that opens History",
@@ -117,12 +117,12 @@ ALT_EN = {
     "onboarding-permissions": "The permissions step of onboarding: microphone, app audio and text insertion, each with its own Allow button",
     "export-panel": "The History window with the Export panel open: eight formats, switches for timecodes and source labels, and the Save as TXT button",
     "language-sheet": "The Recognition language sheet: an auto-detect switch, a search field and seventeen languages as cards",
-    "mcp-claude-connector": "The Add custom connector dialog in Claude settings: the name Heardly and the pasted server address",
-    "mcp-chatgpt-apps": "The new connector dialog in ChatGPT settings: the name Heardly, the server address and OAuth authentication",
+    "mcp-claude-connector": "The Add custom connector dialog in Claude: the server address, the name Heardly and OAuth sign-in",
+    "mcp-chatgpt-apps": "The Add custom MCP server dialog in ChatGPT: the name Heardly, the server address and the risk checkbox",
     "mcp-claude-code": "A terminal: the claude mcp add command, then /mcp with the Authenticate option for heardly",
     "mcp-browser-code": "The Confirm in Heardly page in a browser with a large code 7K4-M9X (the page is in Russian)",
     "mcp-allow": "The Heardly window on a Mac: Claude asks for access to live calls, code 7K4-M9X, Deny and Allow buttons",
-    "mcp-live-card": "A chat with the message @Heardly and a Heardly Live card showing the recording status, call lines and a hints block",
+    "mcp-live-card": "A chat with the message @Heardly and a Heardly Live card showing the recording status and call lines",
     "mcp-settings": "Heardly settings, the System section: the Live call in chats switch and the Unlink chats row",
     "mcp-copilot": "A chat: a request to start the sales call assistant and a Heardly Live card with a hint",
 }

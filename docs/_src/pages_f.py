@@ -93,8 +93,8 @@ PAGES["mcp"] = {
         <th><span lang="ru">Что сделать</span><span lang="en">What to do</span></th>
       </tr>
       <tr><td>Claude Code</td><td><code>claude mcp add --scope user --transport http heardly {MCP_URL}</code><p><span lang="ru">Затем <code>/mcp</code> → heardly → Authenticate. Без <code>--scope user</code> сервер появится только в текущей папке проекта. <a href="mcp-claude.html#code">Подробнее</a>.</span><span lang="en">Then <code>/mcp</code> → heardly → Authenticate. Without <code>--scope user</code> the server shows up only in the current project folder. <a href="mcp-claude.html#code">More</a>.</span></p></td></tr>
-      <tr><td>claude.ai, Claude Desktop</td><td><span lang="ru">Настройки → Коннекторы → добавить свой, вставить адрес; или <code>claude mcp add --web heardly {MCP_URL}</code> (платный план). <a href="mcp-claude.html#web">Подробнее</a>.</span><span lang="en">Settings → Connectors → add custom, paste the address; or <code>claude mcp add --web heardly {MCP_URL}</code> (paid plan). <a href="mcp-claude.html#web">More</a>.</span></td></tr>
-      <tr><td>ChatGPT</td><td><span lang="ru">Настройки → Приложения → добавить свой коннектор по адресу (до публикации в каталоге). <a href="mcp-chatgpt.html">Подробнее</a>.</span><span lang="en">Settings → Apps → add a custom connector by address (until it is published in the catalog). <a href="mcp-chatgpt.html">More</a>.</span></td></tr>
+      <tr><td>claude.ai, Claude Desktop</td><td><span lang="ru">Plugins → Add → Add custom connector, вставить адрес; или <code>claude mcp add --web heardly {MCP_URL}</code> (платный план). <a href="mcp-claude.html#web">Подробнее</a>.</span><span lang="en">Plugins → Add → Add custom connector, paste the address; or <code>claude mcp add --web heardly {MCP_URL}</code> (paid plan). <a href="mcp-claude.html#web">More</a>.</span></td></tr>
+      <tr><td>ChatGPT</td><td><span lang="ru">Plugins → «+» → Add custom MCP server, вставить адрес (до публикации в каталоге). <a href="mcp-chatgpt.html">Подробнее</a>.</span><span lang="en">Plugins → “+” → Add custom MCP server, paste the address (until it is published in the catalog). <a href="mcp-chatgpt.html">More</a>.</span></td></tr>
       <tr><td>Codex</td><td><code>codex mcp add heardly --url {MCP_URL} &amp;&amp; codex mcp login heardly</code></td></tr>
       <tr><td>Hermes</td><td><code>hermes mcp add heardly --url {MCP_URL} --auth oauth</code></td></tr>
       <tr><td>VS Code</td><td><code>code --add-mcp '{{"name":"heardly","type":"http","url":"{MCP_URL}"}}'</code></td></tr>
@@ -131,19 +131,19 @@ PAGES["mcp-claude"] = {
     <h2 id="web"><span lang="ru">claude.ai и Claude Desktop</span><span lang="en">claude.ai and Claude Desktop</span></h2>
     <ol class="steps">
       <li>
-        <b><span lang="ru">Откройте настройки коннекторов</span><span lang="en">Open the connector settings</span></b>
-        <div lang="ru"><p>Настройки → Коннекторы → «Добавить свой коннектор».</p></div>
-        <div lang="en"><p>Settings → Connectors → “Add custom connector”.</p></div>
+        <b><span lang="ru">Откройте добавление коннектора</span><span lang="en">Open the custom connector dialog</span></b>
+        <div lang="ru"><p>Слева откройте Plugins, нажмите Add → Add custom connector. Если вместо Plugins у вас Customize, откройте там Connectors.</p></div>
+        <div lang="en"><p>Open Plugins in the sidebar, press Add → Add custom connector. If you see Customize instead of Plugins, open Connectors there.</p></div>
       </li>
       <li>
         <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
-        <div lang="ru"><p>В поле «Название» напишите Heardly, в поле адреса вставьте <code>{MCP_URL}</code> и подтвердите.</p></div>
-        <div lang="en"><p>Type Heardly in the Name field, paste <code>{MCP_URL}</code> into the address field and confirm.</p></div>
+        <div lang="ru"><p>Вставьте <code>{MCP_URL}</code> и нажмите Continue. Проверьте название и способ входа OAuth, нажмите Add, затем Connect.</p></div>
+        <div lang="en"><p>Paste <code>{MCP_URL}</code> and press Continue. Check the name and the OAuth sign-in method, press Add, then Connect.</p></div>
       </li>
     </ol>
     <figure>
-      <img src="img/mcp-claude-connector.png" alt="Окно «Добавить свой коннектор» в настройках Claude: название Heardly и вставленный адрес сервера">
-      <figcaption><span lang="ru">Окно добавления своего коннектора: название и адрес.</span><span lang="en">The custom connector dialog: a name and the address.</span></figcaption>
+      <img src="img/mcp-claude-connector.png" alt="Окно Add custom connector в Claude: адрес сервера, название Heardly и вход через OAuth">
+      <figcaption><span lang="ru">Окно добавления своего коннектора: адрес, название и способ входа.</span><span lang="en">The custom connector dialog: the address, the name and the sign-in method.</span></figcaption>
     </figure>
     <div lang="ru">
       <p>То же из терминала: <code>claude mcp add --web heardly {MCP_URL}</code> (нужен платный план Claude).</p>
@@ -208,11 +208,11 @@ PAGES["mcp-claude"] = {
       <figcaption><span lang="ru">Окно Heardly на Mac. Разрешайте, только если код совпадает.</span><span lang="en">The Heardly window on the Mac. Allow only if the code matches.</span></figcaption>
     </figure>
     <figure>
-      <img src="img/mcp-live-card.png" alt="Чат: сообщение @Heardly и карточка Heardly Live со статусом записи, репликами и блоком подсказок">
+      <img src="img/mcp-live-card.png" alt="Чат: сообщение @Heardly и карточка Heardly Live со статусом записи и репликами">
       <figcaption><span lang="ru">Результат: карточка живого звонка прямо в чате.</span><span lang="en">The result: the live call card right in the chat.</span></figcaption>
     </figure>
-    <p lang="ru" class="d-small">Снимки нарисованы для документации: интерфейс упрощён, реплики вымышлены.</p>
-    <p lang="en" class="d-small">The images are drawn for the docs: the interface is simplified and the lines are made up.</p>
+    <p lang="ru" class="d-small">Окна Claude, терминала и чата нарисованы и упрощены, реплики вымышлены. Окно Heardly и карточка звонка настоящие.</p>
+    <p lang="en" class="d-small">The Claude, terminal and chat windows are drawn and simplified, and the lines are made up. The Heardly window and the call card are real.</p>
 
     <div class="note warn">
       <b><span lang="ru">Что мы проверили</span><span lang="en">What we have tested</span></b>
@@ -250,14 +250,14 @@ PAGES["mcp-chatgpt"] = {
     <h2 id="add"><span lang="ru">Добавить коннектор</span><span lang="en">Add the connector</span></h2>
     <ol class="steps">
       <li>
-        <b><span lang="ru">Откройте раздел приложений</span><span lang="en">Open the apps section</span></b>
-        <div lang="ru"><p>Настройки → Приложения. В новых версиях ChatGPT этот раздел может называться «Плагины» — ищите добавление своего коннектора.</p></div>
-        <div lang="en"><p>Settings → Apps. In newer ChatGPT versions this section may be called “Plugins” — look for the option to add a custom connector.</p></div>
+        <b><span lang="ru">Откройте добавление сервера</span><span lang="en">Open the custom server dialog</span></b>
+        <div lang="ru"><p>Слева откройте Plugins, нажмите «+» → Add custom MCP server. В старых версиях это Settings → Apps → Create.</p></div>
+        <div lang="en"><p>Open Plugins in the sidebar, press “+” → Add custom MCP server. In older versions it is Settings → Apps → Create.</p></div>
       </li>
       <li>
         <b><span lang="ru">Вставьте адрес</span><span lang="en">Paste the address</span></b>
-        <div lang="ru"><p>Название — Heardly, адрес — <code>{MCP_URL}</code>, авторизация — OAuth. Подтвердите предупреждение о рисках и создайте коннектор.</p></div>
-        <div lang="en"><p>Name it Heardly, use <code>{MCP_URL}</code> as the address and OAuth for authentication. Acknowledge the risk warning and create the connector.</p></div>
+        <div lang="ru"><p>Название — Heardly, адрес — <code>{MCP_URL}</code>, авторизация — OAuth. Отметьте I understand and want to continue и нажмите Create as a plugin.</p></div>
+        <div lang="en"><p>Name it Heardly, use <code>{MCP_URL}</code> as the address and OAuth for authentication. Tick I understand and want to continue and press Create as a plugin.</p></div>
       </li>
       <li>
         <b><span lang="ru">Сверьте код</span><span lang="en">Compare the code</span></b>
@@ -266,8 +266,8 @@ PAGES["mcp-chatgpt"] = {
       </li>
     </ol>
     <figure>
-      <img src="img/mcp-chatgpt-apps.png" alt="Окно нового коннектора в настройках ChatGPT: название Heardly, адрес сервера, авторизация OAuth">
-      <figcaption><span lang="ru">Окно нового коннектора. Подписи полей в вашей версии могут отличаться.</span><span lang="en">The new connector dialog. Field labels in your version may differ.</span></figcaption>
+      <img src="img/mcp-chatgpt-apps.png" alt="Окно Add custom MCP server в ChatGPT: название Heardly, адрес сервера и отметка о рисках">
+      <figcaption><span lang="ru">Окно нового подключения, нарисовано по справке OpenAI. Подписи полей в вашей версии могут отличаться.</span><span lang="en">The new connection dialog, drawn from OpenAI’s help. Field labels in your version may differ.</span></figcaption>
     </figure>
 
     <h2 id="use"><span lang="ru">Как пользоваться</span><span lang="en">Using it</span></h2>

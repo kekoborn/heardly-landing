@@ -12,7 +12,7 @@ PAGES["overview"] = {
                "whole calls and meetings, and audio and video files. Recognition runs on your own computer.",
     "body": """
     <figure>
-      <img src="img/menubar-popup.png" alt="Попап Heardly в строке меню: кнопка записи, переключатели микрофона и звука приложений, статистика, зона для файлов">
+      <img src="img/menubar-popup.png" alt="Попап Heardly в строке меню: кнопка записи, переключатели микрофона и звука приложений, зона для файлов">
       <figcaption><span lang="ru">Главное окно Heardly открывается щелчком по значку в строке меню.</span><span lang="en">The Heardly panel opens with a click on the menu bar icon.</span></figcaption>
     </figure>
 
