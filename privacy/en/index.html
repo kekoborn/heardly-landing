@@ -55,7 +55,7 @@ header{display:flex;align-items:center}
 <header><a href="/">‹ Heardly</a></header>
 <main>
 <h1>Privacy Policy and Personal Data Processing</h1>
-<p class="updated">Version of 24 December 2026</p>
+<p class="updated">Version of 30 December 2026</p>
 <p class="note" style="margin-bottom:2rem">This is a translation provided for convenience. If it differs from the <a href="/privacy/" hreflang="ru">Russian version</a>, the Russian version prevails.</p>
 
 <h2>1. Operator</h2>
@@ -79,7 +79,7 @@ header{display:flex;align-items:center}
 <h2 id="zoom">3. Zoom integration</h2>
 <p>The Zoom integration is optional. Heardly works without it. The facts below describe what the integration does.</p>
 <ul>
-<li><strong>Sign in with Zoom.</strong> Sign-in uses Zoom OAuth. Heardly requests only two scopes, <code>meeting:read:list_meetings</code> and <code>meeting:read:meeting</code>. They are used to find your currently running meeting and its ID and passcode.</li>
+<li><strong>Sign in with Zoom.</strong> Sign-in uses Zoom OAuth. Heardly requests only three scopes, <code>meeting:read:list_meetings</code>, <code>meeting:read:meeting</code> and <code>user:read:token</code>. The first two are used to find your currently running meeting and its ID and passcode. The third is used to request a short-lived On Behalf Of token right before the bot joins, which ties the bot to you as the user who is in that meeting. That token is kept in memory only and is not sent to our server.</li>
 <li><strong>Tokens.</strong> Our server (a Cloudflare Worker) exchanges the OAuth code for tokens using the app’s client secret. It keeps the tokens in temporary storage for at most 5 minutes, until the Heardly app collects them (single use), and then deletes them. After that the tokens are stored only in the macOS Keychain on your Mac. Our code does not store or log Zoom tokens, meeting IDs, passcodes, participant names or meeting content.</li>
 <li><strong>Meeting SDK token.</strong> After checking your Zoom access token, the server signs a short-lived Meeting SDK token (valid for 1 hour) for the bot.</li>
 <li><strong>The bot in your meeting.</strong> When you connect, a visible participant named “Heardly AI Notetaker · heardly.pro · live transcription” joins the meeting. It asks the host for recording permission. It joins muted and never speaks; it has no camera video of its own and shows only the Heardly logo as its picture. It receives each participant’s audio stream. The audio is transcribed locally on your Mac and is never sent to Heardly servers or to any third party by Heardly. Transcripts stay on your Mac.</li>
